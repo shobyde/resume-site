@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-10-24-a2ui-is-the-safer-trade-for-production-agent-surfaces/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>A2UI takes the opposite path. The model emits structured intent, and an approved component set renders it. That is less impressive in a demo and more honest in production. The component owns its own loading, error, and empty states. The theme comes from the design system, not from whatever CSS the model guessed. ARIA roles and keyboard behavior live where they belong, in the component, not in a prompt.</p>
 <p>The streaming guidance matters as much as the component mapping. Buffering before first paint, deferring code blocks until they are complete, a visible stop button, and ARIA live regions for status updates are not polish. They are what keeps an agent surface from feeling broken under real latency. I have added most of these retroactively to agent UIs I shipped, which is a worse place to discover them than before launch.</p>
 <p>The trade-off is real. A closed component set limits what the agent can express, and some tasks genuinely need novel layouts. But most agent surfaces are forms, lists, confirmations, and status cards. Constraining those to approved components is not a limitation. It is the point.</p>
-<p>Source: https://www.syncfusion.com/blogs/post/ai-streaming-ux-generative-ui</p>
+<p>Source: <a href="https://www.syncfusion.com/blogs/post/ai-streaming-ux-generative-ui" rel="noopener">https://www.syncfusion.com/blogs/post/ai-streaming-ux-generative-ui</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-17-submit-guards-move-browser-safety-out-of-the-model/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -255,7 +256,7 @@ h1, h2, h3, h4 {
 <p>The reason this matters is that prompt-level safety is unreliable in exactly the cases where it matters most. A model that is told "do not submit until confirmed" can still submit when the context window gets long, when a tool result looks like confirmation, or when the task framing makes submission feel implied. A guard in the tool layer does not care about framing. It checks a state and either allows or blocks.</p>
 <p>The trade-off is latency and friction. Every guard adds a step the agent cannot skip, which is the point, but it also slows down the flows that were never going to go wrong. In practice that is a cost worth paying for any action with side effects outside the browser session, like a purchase or a message sent. For read-only navigation the guard is overhead.</p>
 <p>The open question is whether guards like this become a standard part of MCP browser tools, or whether each vendor ships its own version with different semantics. Interoperability matters here because an agent that works across Chrome, Firefox, and Safari tools will need a consistent answer to "who is allowed to submit."</p>
-<p>Source: https://news.ycombinator.com/front?day=2026-11-16</p>
+<p>Source: <a href="https://news.ycombinator.com/front?day=2026-11-16" rel="noopener">https://news.ycombinator.com/front?day=2026-11-16</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

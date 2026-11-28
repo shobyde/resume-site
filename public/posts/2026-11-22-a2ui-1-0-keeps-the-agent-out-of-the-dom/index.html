@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-22-a2ui-1-0-keeps-the-agent-out-of-the-dom/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>The obvious alternative is generated code. An agent emits HTML or JSX, the host evals it, and you hope the sandbox holds. A2UI inverts that. The agent emits a declarative description; the renderer maps it onto components you already ship and already review. The agent never touches the DOM directly. That is a real architectural boundary, not a styling preference, and it is the part worth copying even if you never adopt A2UI itself.</p>
 <p>The cost is that you now own a rendering contract. Every component the agent can ask for has to exist in every renderer you support: React, Angular, Lit, Flutter, SwiftUI, Jetpack Compose. The protocol's value scales with how many of those you actually ship. For a single-platform app, much of the pitch evaporates.</p>
 <p>I have not built on A2UI yet, so treat this as a read of the spec and the adopter list (Atlassian, Bloomberg, ByteDance), not a production report. The open question for me is whether bidirectional function calls stay clean once the agent starts driving multi-step forms. That is where declarative UI descriptions usually get awkward.</p>
-<p>Source: https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/</p>
+<p>Source: <a href="https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/" rel="noopener">https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/</a></p>
 <p>"&lt;rfl:parameter name="</p>
     </div>
     <footer class="post-foot">

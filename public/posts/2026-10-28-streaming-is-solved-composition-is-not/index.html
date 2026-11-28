@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-10-28-streaming-is-solved-composition-is-not/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -255,7 +256,7 @@ h1, h2, h3, h4 {
 <p>I have hit this on agent UI work. Streaming lifecycle is a solved problem with well-known patterns: buffer tokens, defer code-block rendering until the closing fence, a stop button, ARIA live regions. None of that is where the hours go. The hours go to approval flows, reasoning traces, tool execution logs, and the question of where a custom control lives relative to a message. Those are composition questions, and most libraries answer them with escape hatches.</p>
 <p>The survey's greenfield-vs-brownfield lens is the part I would keep. On a greenfield project, a heavy framework's opinions accelerate you. On a brownfield product with an existing agent backend, a thin UI layer that imposes fewer opinions causes less friction. The lock-in types map onto that: architecture and ecosystem lock-in matter less when you are choosing everything fresh, and a lot more when the architecture already exists.</p>
 <p>One caution the survey underplays: accessibility is still treated as a README line item, and it is nearly impossible to bolt on after the fact. That is a composition problem too. If your component model does not make accessible structure the default, no amount of streaming polish fixes it.</p>
-<p>Source: https://alexander-lukashov.medium.com/the-overview-of-ui-libraries-for-ai-chat-interfaces-in-2026-146a1492114a</p>
+<p>Source: <a href="https://alexander-lukashov.medium.com/the-overview-of-ui-libraries-for-ai-chat-interfaces-in-2026-146a1492114a" rel="noopener">https://alexander-lukashov.medium.com/the-overview-of-ui-libraries-for-ai-chat-interfaces-in-2026-146a1492114a</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

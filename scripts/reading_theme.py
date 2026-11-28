@@ -217,6 +217,7 @@ def head(title, description, canonical, extra_css="", extra_head=""):
 <link rel="canonical" href="{canonical}" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 {FONT_LINK}
 {extra_head}
 <style>{BASE_CSS}{extra_css}</style>

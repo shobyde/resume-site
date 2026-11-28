@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-01-ag-ui-lets-agents-drive-the-browser-and-that-is-a-policy-pro/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>I have been building agent UIs that stream structured events through an adapter layer into reusable components, and the hardest part was never the transport. It was deciding which actions the agent is allowed to take on the user's behalf. A protocol that standardizes "agent drives browser" does not answer that question; it just makes the capability cheaper to ship. Cheaper capabilities tend to ship before the policy around them is settled.</p>
 <p>The useful framing is to treat front-end tool calls like any other privileged operation: scoped, logged, and gated on user confirmation for anything irreversible. Navigation reads are low risk. Form submission, purchases, and deletions are not. The protocol does not distinguish these; the application has to.</p>
 <p>One open question is whether front-end tool calls end up looking like browser automation with a chat layer on top, which is a different product category than a chat assistant. I think it does, and that is fine, but it should be named honestly rather than sold as conversation.</p>
-<p>Source: https://ridewithvia.com/resources/agent-user-interaction-protocol-when-the-frontend-got-an-ai-protocol</p>
+<p>Source: <a href="https://ridewithvia.com/resources/agent-user-interaction-protocol-when-the-frontend-got-an-ai-protocol" rel="noopener">https://ridewithvia.com/resources/agent-user-interaction-protocol-when-the-frontend-got-an-ai-protocol</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

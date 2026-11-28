@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-04-on-demand-agent-ui-is-a-sandbox-problem-not-a-rendering-one/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -253,7 +254,7 @@ h1, h2, h3, h4 {
       <p>The rendering story is mostly solved. Streaming a component tree into a page is a transport and reconciliation problem, and the AG-UI ecosystem already covers it. The harder question is what happens when the generated thing executes. A sandboxed iframe buys isolation, but it also creates a seam: the generated UI cannot touch your app's state, your auth, or your data without an explicit bridge, and every bridge is a new attack surface. So the real design decision is not which model generates the UI. It is which capabilities the generated code is allowed to reach, and how you revoke them.</p>
 <p>I have seen this trade-off before in smaller form. When I wired agent approval flows into my own apps, the approval was the easy part; deciding which tools the approved action could invoke was the part that took the weekend. On-demand UI scales that same decision up to a whole rendered surface.</p>
 <p>The sandbox is the product. Everything else is a demo.</p>
-<p>Source: https://www.copilotkit.ai/blog/introducing-open-intelligent-ui</p>
+<p>Source: <a href="https://www.copilotkit.ai/blog/introducing-open-intelligent-ui" rel="noopener">https://www.copilotkit.ai/blog/introducing-open-intelligent-ui</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

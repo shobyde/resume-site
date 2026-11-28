@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-10-29-streamed-props-are-the-real-interface-contract/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>The interesting design question is not whether the agent can emit a component name. It is what your component does when its props are partial. Does it reserve layout space? Does it show a skeleton tied to the schema, or a spinner? Does a streaming table append rows or re-render? These are UI state-machine questions, and they live in the component, not the agent.</p>
 <p>The reason this matters more than routing: the agent cannot reliably know your loading semantics. It knows intent. The component owns the semantics. So the contract should be props plus a stream lifecycle, not a component selector. Treating the selector as the contract is why so many generative UI demos look great and fall apart in real data.</p>
 <p>Tambo being SOC 2/HIPAA compliant is a separate claim about where this runs, not how it works. Worth noting it as a deployment constraint rather than a feature.</p>
-<p>Source: https://tambo.co/blog/posts/introducing-tambo-generative-ui</p>
+<p>Source: <a href="https://tambo.co/blog/posts/introducing-tambo-generative-ui" rel="noopener">https://tambo.co/blog/posts/introducing-tambo-generative-ui</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

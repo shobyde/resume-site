@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-09-copilotkit-s-vue-sdk-is-a-bet-on-the-protocol-layer/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>I have been circling this idea for a few weeks. The A2UI and AG-UI posts I wrote recently both land on the same point: the contract between agent and UI is the thing worth standardizing, and the component tree is secondary. CopilotKit's move is consistent with that. If the protocol carries typed state, tool calls, and interrupts, then a Vue team and a React team can share one agent without sharing a component library.</p>
 <p>The catch is portability of the components themselves. A protocol can be identical across frameworks and still leave every team rebuilding approval cards, tool-call lifecycle views, and streaming layouts in their own stack. That is where most of the work actually lives. The protocol saves you from rewriting the agent. It does not save you from rewriting the interface.</p>
 <p>So the real test is not whether one agent runs across four frameworks. It is whether the shared pieces, the approval flow and the tool-call card, survive the trip. If they do not, this is just a thinner SDK per framework with a common wire format, which is still useful but not the leap the headline implies.</p>
-<p>Source: https://copilotkit.ai/blog/introducing-copilotkit-vue</p>
+<p>Source: <a href="https://copilotkit.ai/blog/introducing-copilotkit-vue" rel="noopener">https://copilotkit.ai/blog/introducing-copilotkit-vue</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

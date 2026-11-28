@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-11-agent-memory-is-a-diff-problem-not-a-graph-problem/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -253,7 +254,7 @@ h1, h2, h3, h4 {
       <p>Glassbrain has agents write knowledge, plans, and memories as JSON graphs, rendered with a cose-bilkent layout and animated diffs so a human can see what the agent knows at a glance. The instinct is right: agent state is invisible, and that invisibility is where most debugging time goes. But the useful part is not the static graph. A graph of fifty nodes is already too dense to read, and agent memory grows fast. What is useful is the diff between turn N and turn N-1: which facts got added, which got contradicted, which plan step got dropped. That is a debugging artifact, and it belongs next to the trace, not in the product UI.</p>
 <p>There is also a design question the demo skips. Is the graph the agent's actual working memory, or a projection of something else? If it is the source of truth, you are committing to a graph store as the agent's state, with all the query and consistency questions that brings. If it is a projection, the graph is a view and the real work is keeping the projection honest. Either is defensible, but they are different engineering decisions and the post does not say which one Glassbrain makes.</p>
 <p>The honest framing: graph views of agent memory are a diagnostic, and the diff is the feature. Static visualization of a growing knowledge base is a demo, not a tool.</p>
-<p>Source: https://news.ycombinator.com/item?id=50423246</p>
+<p>Source: <a href="https://news.ycombinator.com/item?id=50423246" rel="noopener">https://news.ycombinator.com/item?id=50423246</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-10-30-cpu-cache-is-the-agent-isolation-boundary/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>We tend to treat sandboxing as a software contract: put the agent in a microVM, restrict its network, scope its filesystem, and call it contained. The cache side channel is a reminder that the boundary is physical. The CPU is a shared resource, and shared hardware has side effects that no hypervisor policy can fully hide.</p>
 <p>This matters for agent tooling more than for chat. A chat model that leaks across users is a privacy bug. An agent with tool access that leaks across tenants is a capability escalation, because the agent can act on what it learns. The blast radius is not data exposure. It is action.</p>
 <p>I don't think this means microVMs are useless. It means the threat model has to include the hardware layer, and that the honest answer to multi-tenant agent hosting is probably not better sandboxes but fewer tenants per box. That is a cost decision, not a security one, and it is the kind of trade-off that gets lost when isolation is marketed as a feature.</p>
-<p>Source: https://news.ycombinator.com/item?id=50251200</p>
+<p>Source: <a href="https://news.ycombinator.com/item?id=50251200" rel="noopener">https://news.ycombinator.com/item?id=50251200</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

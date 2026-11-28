@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-07-heretic-2-0-makes-model-modification-something-you-can-test/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -250,10 +251,10 @@ h1, h2, h3, h4 {
       <p class="post-lede">Heretic 2.0 replaces abliteration with Arbitrary-Rank Ablation and rebuilds model modification around a plugin pipeline you can test and repeat.</p>
     </header>
     <div class="prose">
-      <p>Heretic 2.0 came out this week, rebuilt around a plugin system and replacing abliteration with Arbitrary-Rank Ablation, plus non-interactive runs and tests. It reports 37k stars and 8.5k models processed. Source: https://reddit.com/r/LocalLLaMA/comments/1xl2tcm/heretic_20_released_model_modification_for/</p>
+      <p>Heretic 2.0 came out this week, rebuilt around a plugin system and replacing abliteration with Arbitrary-Rank Ablation, plus non-interactive runs and tests. It reports 37k stars and 8.5k models processed. Source: <a href="https://reddit.com/r/LocalLLaMA/comments/1xl2tcm/heretic_20_released_model_modification_for/" rel="noopener">https://reddit.com/r/LocalLLaMA/comments/1xl2tcm/heretic_20_released_model_modification_for/</a></p>
 <p>The part worth paying attention to is the pipeline, not the star count. Abliteration as commonly practiced removes a single refusal direction, ships the result, and finds out in production whether coherence survived. ARA plus a plugin architecture plus automated runs means the modification step becomes something you can iterate against a private eval suite before publishing a variant. That is the difference between a tool and a recipe.</p>
 <p>The 8.5k models figure is throughput, not quality. The same briefing had a community push for private benchmarks instead of tok/s chasing, and that is the right counterweight. Published counts are easy. Behavioral evals across quants are not. I would want a held-out refusal suite and a coherence check per quant before treating any ARA variant as a default.</p>
-<p>This connects to the license question I wrote about earlier. Open weights grants permission to modify, but the license says nothing about whether the modification is correct. The tooling is catching up to the permission. Source: https://reddit.com/r/LocalLLaMA/comments/1xlusil/proposal_a_community_revolution_for_private</p>
+<p>This connects to the license question I wrote about earlier. Open weights grants permission to modify, but the license says nothing about whether the modification is correct. The tooling is catching up to the permission. Source: <a href="https://reddit.com/r/LocalLLaMA/comments/1xlusil/proposal_a_community_revolution_for_private" rel="noopener">https://reddit.com/r/LocalLLaMA/comments/1xlusil/proposal_a_community_revolution_for_private</a></p>
 <p>The open question for me is whether ARA's rank choices stay stable across model families, or whether each family needs its own tuning. That is the kind of thing a repeatable pipeline with tests can actually answer.</p>
     </div>
     <footer class="post-foot">

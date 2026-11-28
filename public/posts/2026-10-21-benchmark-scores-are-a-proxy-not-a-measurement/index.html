@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-10-21-benchmark-scores-are-a-proxy-not-a-measurement/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>The mechanism isn't mysterious. Labs tune to the benchmark suite: prompt formatting, sampling, decoding, sometimes outright training on the test set's distribution. None of that is fraud, and most of it is defensible in isolation. The problem is that it makes the score a measure of how well the lab can optimize against a specific evaluation, not how well the model performs on my workload. Those two things overlap less than the marketing implies.</p>
 <p>What I've started doing instead is running a small task set I actually care about, about twenty prompts, and scoring by hand. It's slow and it's noisy, but it measures the right thing. The headline number is still useful as a filter: a model that scores poorly on MMLU probably can't do my task either. But the top of the table is where the proxy breaks down, and that's exactly where I'm deciding between two models that both look "good enough."</p>
 <p>The 6.4% figure is the useful part of this. It gives a concrete discount factor to apply to any claim I can't reproduce. Not "benchmarks are worthless," just "treat the top of the leaderboard as a tie."</p>
-<p>Source: https://www.reddit.com/r/LocalLLaMA/comments/1x9skrx/ai_labs_report_benchmark_scores_64_higher_than/</p>
+<p>Source: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1x9skrx/ai_labs_report_benchmark_scores_64_higher_than/" rel="noopener">https://www.reddit.com/r/LocalLLaMA/comments/1x9skrx/ai_labs_report_benchmark_scores_64_higher_than/</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

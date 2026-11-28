@@ -12,6 +12,7 @@ public/*
 !public/a2ui
 !public/posts
 !public/sitemap.xml
+!public/rss.xml
 !public/archive
 !public/_redirects
 scripts/__pycache__/

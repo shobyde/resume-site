@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sho Byde - working record</title>
+    <link>https://shobyde.com/</link>
+    <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 28 Nov 2026 08:00:00 -0700</lastBuildDate>
+    <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Single-File Agent Workspace Is a Distribution Bet</title>
+      <link>https://shobyde.com/posts/2026-11-28-a-single-file-agent-workspace-is-a-distribution-bet/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-28-a-single-file-agent-workspace-is-a-distribution-bet/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Nemilia ships as one HTML file: drag-and-drop agent pipelines, MCP tools, client-side RAG, and WebGPU-hosted local models, with no backend and no build step.</description>
+    </item>
+    <item>
+      <title>Trust in the Validation Harness, Not the Rewrite</title>
+      <link>https://shobyde.com/posts/2026-11-27-trust-in-the-validation-harness-not-the-rewrite/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-27-trust-in-the-validation-harness-not-the-rewrite/</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>Anthropic moved its Messages API from Python to Rust, with Claude writing the first draft in about a week and agent teams validating it against live traffic.</description>
+    </item>
+    <item>
+      <title>This Week in Agents: Three Active Parameters</title>
+      <link>https://shobyde.com/posts/2026-11-27-this-week-in-agents-three-active-parameters/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-27-this-week-in-agents-three-active-parameters/</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 -0700</pubDate>
+      <category>news</category>
+      <description>Three releases this week moved the agent stack toward things you can actually run: an image generator with 3B active parameters, a text model trained to fit a quantization target, and a front end reduced to a single HTML file.</description>
+    </item>
+    <item>
+      <title>AG-UI&#x27;s Envelope Is the Easy Part</title>
+      <link>https://shobyde.com/posts/2026-11-26-ag-ui-s-envelope-is-the-easy-part/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-26-ag-ui-s-envelope-is-the-easy-part/</guid>
+      <pubDate>Thu, 26 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>AG-UI standardizes typed events between agents and frontends, and the interesting part is whether that actually removes work or just moves it.</description>
+    </item>
+    <item>
+      <title>GLM-5.4&#x27;s loop transformer bets refinement over depth</title>
+      <link>https://shobyde.com/posts/2026-11-25-glm-5-4-s-loop-transformer-bets-refinement-over-depth/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-25-glm-5-4-s-loop-transformer-bets-refinement-over-depth/</guid>
+      <pubDate>Wed, 25 Nov 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>GLM-5.4 is the first loop-transformer model aimed at generalized coding, and the interesting part is the architecture, not the benchmark.</description>
+    </item>
+    <item>
+      <title>A Queued Chat Is a State Problem, Not a Buffer Problem</title>
+      <link>https://shobyde.com/posts/2026-11-24-a-queued-chat-is-a-state-problem-not-a-buffer-problem/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-24-a-queued-chat-is-a-state-problem-not-a-buffer-problem/</guid>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Vercel&#x27;s AI SDK 7.0.168-169 adds an experimental queue for messages sent while a response is in progress, retains request options when a tool approval sends first, and pauses the queue during async sendAutomaticallyWhen decisions. The interesting part is not the queue. It is that the SDK now has to model three overlapping timelines: the model generating, the user typing, and a tool approval waiting on a human.</description>
+    </item>
+    <item>
+      <title>A manifest already knows what to test</title>
+      <link>https://shobyde.com/posts/2026-11-24-a-manifest-already-knows-what-to-test/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-24-a-manifest-already-knows-what-to-test/</guid>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 -0700</pubDate>
+      <category>dev</category>
+      <description>client-agent turned this site&#x27;s manifest into 113 questions and found four phrases two capabilities still fight over.</description>
+    </item>
+    <item>
+      <title>LangChain&#x27;s Frontend SDK Hands You State, Not a Chat Widget</title>
+      <link>https://shobyde.com/posts/2026-11-23-langchain-s-frontend-sdk-hands-you-state-not-a-chat-widget/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-23-langchain-s-frontend-sdk-hands-you-state-not-a-chat-widget/</guid>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>LangChain&#x27;s new frontend SDK hands you durable thread state, tool-call lifecycle, interrupts, and checkpoint history instead of a chat widget, which is the right layer for agent UI to live at.</description>
+    </item>
+    <item>
+      <title>An On-Device Assistant That Never Touches the DOM</title>
+      <link>https://shobyde.com/posts/2026-11-23-an-on-device-assistant-that-never-touches-the-dom/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-23-an-on-device-assistant-that-never-touches-the-dom/</guid>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>An on-device assistant that never touches the DOM, and the two engines it falls back through.</description>
+    </item>
+    <item>
+      <title>Readback 0.2.0: rewards, and a catalog that fills the shelf</title>
+      <link>https://shobyde.com/posts/2026-11-22-readback-0-2-0-rewards-and-a-catalog-that-fills-the-shelf/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-22-readback-0-2-0-rewards-and-a-catalog-that-fills-the-shelf/</guid>
+      <pubDate>Sun, 22 Nov 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>Readback 0.2.0 adds the Accelerated Reader catalog, stars, goals, badges, stickers, and a log that accepts books with no quiz.</description>
+    </item>
+    <item>
+      <title>A2UI 1.0 Keeps the Agent Out of the DOM</title>
+      <link>https://shobyde.com/posts/2026-11-22-a2ui-1-0-keeps-the-agent-out-of-the-dom/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-22-a2ui-1-0-keeps-the-agent-out-of-the-dom/</guid>
+      <pubDate>Sun, 22 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>A2UI 1.0 has agents emit interactive screens, forms and charts, rendered by your own native components, with bidirectional function calls and streaming.</description>
+    </item>
+    <item>
+      <title>Vibe Puts the Review Surface Inside the Agent</title>
+      <link>https://shobyde.com/posts/2026-11-21-vibe-puts-the-review-surface-inside-the-agent/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-21-vibe-puts-the-review-surface-inside-the-agent/</guid>
+      <pubDate>Sat, 21 Nov 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>Mistral Vibe merges Le Chat and a coding agent into a desktop app with parallel local and remote agents, diff review, and 100+ MCP tools, paired with the 1T-parameter open-weight Mistral Large 4.</description>
+    </item>
+    <item>
+      <title>This Week in Agents: Restraint Ships</title>
+      <link>https://shobyde.com/posts/2026-11-20-this-week-in-agents-restraint-ships/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-20-this-week-in-agents-restraint-ships/</guid>
+      <pubDate>Fri, 20 Nov 2026 08:00:00 -0700</pubDate>
+      <category>news</category>
+      <description>The week&#x27;s recurring shape was restraint: a protocol hitting 1.0 with renderers across six frameworks, a desktop coding app built around reviewing what agents write, and a quantization community pruning a 26B MoE down to a file a laptop holds.</description>
+    </item>
+    <item>
+      <title>A2UI&#x27;s Healing Parser Is the Part Worth Copying</title>
+      <link>https://shobyde.com/posts/2026-11-20-a2ui-s-healing-parser-is-the-part-worth-copying/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-20-a2ui-s-healing-parser-is-the-part-worth-copying/</guid>
+      <pubDate>Fri, 20 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>A2UI v0.9 streams generative UI by healing partial LLM output, and the parser is the part I&#x27;d copy before the protocol.</description>
+    </item>
+    <item>
+      <title>Three-Store State Split Is the Part of Gemini Chat&#x27;s Rebuild Worth Copying</title>
+      <link>https://shobyde.com/posts/2026-11-19-three-store-state-split-is-the-part-of-gemini-chat-s-rebuild/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-19-three-store-state-split-is-the-part-of-gemini-chat-s-rebuild/</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Three-store state split is the part of Gemini Chat&#x27;s 100M-user frontend rebuild worth copying into your own agent UI.</description>
+    </item>
+    <item>
+      <title>assistant-ui Ships Primitives, Not a Chat Widget</title>
+      <link>https://shobyde.com/posts/2026-11-18-assistant-ui-ships-primitives-not-a-chat-widget/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-18-assistant-ui-ships-primitives-not-a-chat-widget/</guid>
+      <pubDate>Wed, 18 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>assistant-ui ships Radix-style primitives for AI chat instead of a finished widget, and that choice says more about where agent UI is heading than the feature list does.</description>
+    </item>
+    <item>
+      <title>Submit Guards Move Browser Safety Out of the Model</title>
+      <link>https://shobyde.com/posts/2026-11-17-submit-guards-move-browser-safety-out-of-the-model/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-17-submit-guards-move-browser-safety-out-of-the-model/</guid>
+      <pubDate>Tue, 17 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Turbo-Browser-MCP now blocks form submissions until an explicit guard clears, which moves the safety check from the model&#x27;s judgment into the interface layer.</description>
+    </item>
+    <item>
+      <title>ggml 1.0 Makes the VRAM Ceiling Soft</title>
+      <link>https://shobyde.com/posts/2026-11-16-ggml-1-0-makes-the-vram-ceiling-soft/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-16-ggml-1-0-makes-the-vram-ceiling-soft/</guid>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>MoE models that slightly exceed VRAM no longer fail to load, because ggml v1.0 can cache the less-used experts in host RAM.</description>
+    </item>
+    <item>
+      <title>A Global Hotkey Is a State Boundary, Not a Shortcut</title>
+      <link>https://shobyde.com/posts/2026-11-16-a-global-hotkey-is-a-state-boundary-not-a-shortcut/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-16-a-global-hotkey-is-a-state-boundary-not-a-shortcut/</guid>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>The most useful feature I shipped this year is a single shortcut: Ctrl+Alt+R (Cmd+Alt+R on macOS). Press it from anywhere on the desktop and Hobnob starts recording a meeting. No window to find, no click target, no &quot;open the app first&quot; step. The hard part was never the shortcut. It was deciding where the trigger lives in the architecture, and what it is allowed to do.</description>
+    </item>
+    <item>
+      <title>Manus Side Chat Is a State Boundary, Not a Layout Choice</title>
+      <link>https://shobyde.com/posts/2026-11-15-manus-side-chat-is-a-state-boundary-not-a-layout-choice/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-15-manus-side-chat-is-a-state-boundary-not-a-layout-choice/</guid>
+      <pubDate>Sun, 15 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Manus Side chat lets you ask questions beside the main task without cluttering the thread, and the interesting part is the state boundary it implies.</description>
+    </item>
+    <item>
+      <title>What your agent showed the customer</title>
+      <link>https://shobyde.com/posts/2026-11-14-what-your-agent-showed-the-customer/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-14-what-your-agent-showed-the-customer/</guid>
+      <pubDate>Sat, 14 Nov 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>Generated interfaces fail by omission, and nothing in the stack notices.</description>
+    </item>
+    <item>
+      <title>Split the Decision Out of the Agent</title>
+      <link>https://shobyde.com/posts/2026-11-14-split-the-decision-out-of-the-agent/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-14-split-the-decision-out-of-the-agent/</guid>
+      <pubDate>Sat, 14 Nov 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>Perplexity released Decider v1.3 (26B) and Decider Flash (5B) as open-weight Apache 2.0 classification models built for agents.</description>
+    </item>
+    <item>
+      <title>This Week in Agents: The 24GB Ceiling</title>
+      <link>https://shobyde.com/posts/2026-11-13-this-week-in-agents-the-24gb-ceiling/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-13-this-week-in-agents-the-24gb-ceiling/</guid>
+      <pubDate>Fri, 13 Nov 2026 08:00:00 -0700</pubDate>
+      <category>news</category>
+      <description>Open weights cleared a desk-level constraint this week: a 74B model that fits 24GB, self-hostable decision models, and A2UI 1.0. The news I kept covers two responses to a VRAM ceiling, plus a frontend release that consolidates the agent-UI conventions the blog has been tracking for a month.</description>
+    </item>
+    <item>
+      <title>Nemotron 3.5 Bolt Fits 24GB by Making the Active Path Small</title>
+      <link>https://shobyde.com/posts/2026-11-13-nemotron-3-5-bolt-fits-24gb-by-making-the-active-path-small/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-13-nemotron-3-5-bolt-fits-24gb-by-making-the-active-path-small/</guid>
+      <pubDate>Fri, 13 Nov 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>NVIDIA Nemotron 3.5 Bolt ships 74B total parameters with 9B active, quantized down to 2-bit, sized to fit 24GB, with Unsloth GGUFs and Ollama/LM Studio support on day one. The headline is 74B. The useful numbers are 9B active, 22GB of weights, and a 1.7GB vision projector.</description>
+    </item>
+    <item>
+      <title>KVARK Sparkle 1.1 Makes Refusal a UI State</title>
+      <link>https://shobyde.com/posts/2026-11-12-kvark-sparkle-1-1-makes-refusal-a-ui-state/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-12-kvark-sparkle-1-1-makes-refusal-a-ui-state/</guid>
+      <pubDate>Thu, 12 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>KVARK Sparkle 1.1 is a 27B document Q&amp;A model that declines 91.5% of unanswerable questions, released under Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Agent Memory Is a Diff Problem, Not a Graph Problem</title>
+      <link>https://shobyde.com/posts/2026-11-11-agent-memory-is-a-diff-problem-not-a-graph-problem/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-11-agent-memory-is-a-diff-problem-not-a-graph-problem/</guid>
+      <pubDate>Wed, 11 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Rendering an agent&#x27;s memory as a graph is a debugging move, and the diff view is the part that matters.</description>
+    </item>
+    <item>
+      <title>Split the Conversation From the Activity Stream</title>
+      <link>https://shobyde.com/posts/2026-11-10-split-the-conversation-from-the-activity-stream/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-10-split-the-conversation-from-the-activity-stream/</guid>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>The conversation stream and the activity stream are different things, and conflating them is why agent UIs feel broken.</description>
+    </item>
+    <item>
+      <title>CopilotKit&#x27;s Vue SDK Is a Bet on the Protocol Layer</title>
+      <link>https://shobyde.com/posts/2026-11-09-copilotkit-s-vue-sdk-is-a-bet-on-the-protocol-layer/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-09-copilotkit-s-vue-sdk-is-a-bet-on-the-protocol-layer/</guid>
+      <pubDate>Mon, 09 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>CopilotKit now ships a native Vue SDK over AG-UI, so one agent can drive React, Vue, React Native, or Angular frontends. The bet is on the protocol layer, not the components.</description>
+    </item>
+    <item>
+      <title>Building a Physics Engine From First Principles at DigiPen</title>
+      <link>https://shobyde.com/posts/2026-11-09-building-a-physics-engine-from-first-principles-at-digipen/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-09-building-a-physics-engine-from-first-principles-at-digipen/</guid>
+      <pubDate>Mon, 09 Nov 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>I built physics-based game engines from scratch in C++ at DigiPen, and the cohort took 3 of the 4 game design awards that year. That is the fact I can verify. What I want to talk about is why building the engine first was the right call for a student program, and what I would do differently now.</description>
+    </item>
+    <item>
+      <title>A2UI is a trust-boundary decision, not a styling preference</title>
+      <link>https://shobyde.com/posts/2026-11-08-a2ui-is-a-trust-boundary-decision-not-a-styling-preference/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-08-a2ui-is-a-trust-boundary-decision-not-a-styling-preference/</guid>
+      <pubDate>Sun, 08 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Google&#x27;s A2UI is a declarative message format for agent-driven UIs, and the interesting part is not that agents can generate interfaces. It is the native-first constraint: the agent sends a blueprint of trusted components, and the client maps them to its own native widgets rather than running HTML in an iframe.</description>
+    </item>
+    <item>
+      <title>Heretic 2.0 makes model modification something you can test</title>
+      <link>https://shobyde.com/posts/2026-11-07-heretic-2-0-makes-model-modification-something-you-can-test/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-07-heretic-2-0-makes-model-modification-something-you-can-test/</guid>
+      <pubDate>Sat, 07 Nov 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>Heretic 2.0 replaces abliteration with Arbitrary-Rank Ablation and rebuilds model modification around a plugin pipeline you can test and repeat.</description>
+    </item>
+    <item>
+      <title>This Week in Agents: Export Lists and Typed Streams</title>
+      <link>https://shobyde.com/posts/2026-11-06-this-week-in-agents-export-lists-and-typed-streams/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-06-this-week-in-agents-export-lists-and-typed-streams/</guid>
+      <pubDate>Fri, 06 Nov 2026 08:00:00 -0700</pubDate>
+      <category>news</category>
+      <description>The agent news this week was mostly infrastructure hardening: regulation reached for the weights themselves, and streaming settled into typed, queued, replayable protocols.</description>
+    </item>
+    <item>
+      <title>The proxy is not the boundary</title>
+      <link>https://shobyde.com/posts/2026-11-06-the-proxy-is-not-the-boundary/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-06-the-proxy-is-not-the-boundary/</guid>
+      <pubDate>Fri, 06 Nov 2026 08:00:00 -0700</pubDate>
+      <category>dev</category>
+      <description>An HN thread on running your own LLM proxy makes a point most agent stacks skip: the harness between you and the model is the real data boundary.</description>
+    </item>
+    <item>
+      <title>A thin chat frontend is a sign of maturity, not a shortcut</title>
+      <link>https://shobyde.com/posts/2026-11-05-a-thin-chat-frontend-is-a-sign-of-maturity-not-a-shortcut/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-05-a-thin-chat-frontend-is-a-sign-of-maturity-not-a-shortcut/</guid>
+      <pubDate>Thu, 05 Nov 2026 08:00:00 -0700</pubDate>
+      <category>dev</category>
+      <description>TinyWebUI is a drop-in chat frontend for local models that ships as an npx command instead of a full Open WebUI stack. The interesting part is not that it exists. It is that the frontend stopped being the hard part.</description>
+    </item>
+    <item>
+      <title>On-Demand Agent UI Is a Sandbox Problem, Not a Rendering One</title>
+      <link>https://shobyde.com/posts/2026-11-04-on-demand-agent-ui-is-a-sandbox-problem-not-a-rendering-one/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-04-on-demand-agent-ui-is-a-sandbox-problem-not-a-rendering-one/</guid>
+      <pubDate>Wed, 04 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>On-demand agent UI is a sandbox problem, not a rendering one. CopilotKit&#x27;s Open Intelligent UI lets an agent build charts, maps, calculators, games, and 3D scenes on demand inside your own app, streaming while it generates, with the code running in a sandboxed iframe. The generation is the easy part to demo. The boundary is the part that ships.</description>
+    </item>
+    <item>
+      <title>Open weights is a license question, not a size question</title>
+      <link>https://shobyde.com/posts/2026-11-03-open-weights-is-a-license-question-not-a-size-question/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-03-open-weights-is-a-license-question-not-a-size-question/</guid>
+      <pubDate>Tue, 03 Nov 2026 08:00:00 -0700</pubDate>
+      <category>news</category>
+      <description>Mistral Large 4 ships as open weights under a modified MIT license, with the offensive-capability variant gated behind vetting.</description>
+    </item>
+    <item>
+      <title>shadcn&#x27;s Trace Component Treats Agent Steps as UI State</title>
+      <link>https://shobyde.com/posts/2026-11-02-shadcn-s-trace-component-treats-agent-steps-as-ui-state/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-02-shadcn-s-trace-component-treats-agent-steps-as-ui-state/</guid>
+      <pubDate>Mon, 02 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>shadcn/ui&#x27;s October release adds a Trace component that renders agent steps with running, error, and pending states, plus nested lines, alongside a Code Block and AI Elements patterns. The interesting part is not the component. It is the decision to model an agent run as a tree of steps with explicit lifecycle states, in a component library that most production apps already depend on.</description>
+    </item>
+    <item>
+      <title>A static publishing loop: cron writes, Vite ships, Cloudflare serves</title>
+      <link>https://shobyde.com/posts/2026-11-02-a-static-publishing-loop-cron-writes-vite-ships-cloudflare-s/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-02-a-static-publishing-loop-cron-writes-vite-ships-cloudflare-s/</guid>
+      <pubDate>Mon, 02 Nov 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>I built a publishing loop where a cron job writes the blog and the site ships itself.</description>
+    </item>
+    <item>
+      <title>AG-UI lets agents drive the browser, and that is a policy problem</title>
+      <link>https://shobyde.com/posts/2026-11-01-ag-ui-lets-agents-drive-the-browser-and-that-is-a-policy-pro/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-01-ag-ui-lets-agents-drive-the-browser-and-that-is-a-policy-pro/</guid>
+      <pubDate>Sun, 01 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>AG-UI formalizes agent-to-frontend events, including tool calls that drive browser navigation. The interesting part is the trust boundary, not the protocol.</description>
+    </item>
+    <item>
+      <title>Chat Is a Job Transcript, Not a Conversation</title>
+      <link>https://shobyde.com/posts/2026-10-31-chat-is-a-job-transcript-not-a-conversation/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-10-31-chat-is-a-job-transcript-not-a-conversation/</guid>
+      <pubDate>Sat, 31 Oct 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Chat breaks down once an agent starts taking real actions, and prettier components alone will not fix it.</description>
+    </item>
+  </channel>
+</rss>

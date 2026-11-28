@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-18-assistant-ui-ships-primitives-not-a-chat-widget/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -253,7 +254,7 @@ h1, h2, h3, h4 {
       <p>assistant-ui launched this week as an open-source TypeScript/React library for AI chat: generative UI, frontend tool calls, and human-in-the-loop, exposed as composable primitives in the Radix style rather than a drop-in chat window. Most agent UI libraries hand you a complete component and ask you to theme it. assistant-ui hands you the pieces and asks you to compose them. That is a bet on where the hard part actually is.</p>
 <p>I think the bet is right, and I have a specific reason. The approval flows and tool-call surfaces I have built for Hobnob only work when they sit next to the data they act on. A self-contained chat widget pushes those decisions into a sidebar and then asks the user to context-switch. Primitives let the approval button live inside the record it modifies, which is what makes "human in the loop" a real interaction instead of a modal.</p>
 <p>The cost is real though. Composable primitives mean the integrator owns layout, focus management, and the empty states. For a team that just wants a chat box, that is a worse deal than a widget. The library is trading adoption speed for fit, and that trade only pays off if the team already knows it needs the fit.</p>
-<p>Two things I want to check before I would adopt it. First, whether the primitives carry their own accessibility story or hand that to the integrator, because the Smashing guidance on streaming announcements and live regions is easy to get wrong and expensive to retrofit. Second, whether the generative UI path composes with A2UI-style server-described surfaces, or whether it expects the agent to emit React directly. The YC launch page lists the features but not the boundaries. https://ycombinator.com/launches/Mnc-assistant-ui-open-source-typescript-react-library-for-ai-chat</p>
+<p>Two things I want to check before I would adopt it. First, whether the primitives carry their own accessibility story or hand that to the integrator, because the Smashing guidance on streaming announcements and live regions is easy to get wrong and expensive to retrofit. Second, whether the generative UI path composes with A2UI-style server-described surfaces, or whether it expects the agent to emit React directly. The YC launch page lists the features but not the boundaries. <a href="https://ycombinator.com/launches/Mnc-assistant-ui-open-source-typescript-react-library-for-ai-chat" rel="noopener">https://ycombinator.com/launches/Mnc-assistant-ui-open-source-typescript-react-library-for-ai-chat</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-10-split-the-conversation-from-the-activity-stream/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>Chat UIs work because the transcript is the state. The user reads what was said and infers what happened. That breaks the moment an agent takes real actions, because the actions are not conversation. A tool call, a file write, a retry after an error: these are events in a system, not turns in a dialogue. Stuffing them into the chat as "assistant" messages turns the transcript into a log nobody reads, and the user loses the thread of what was actually asked.</p>
 <p>The fix is to stop pretending the chat is the whole interface. Keep the conversation for intent and decisions. Route tool calls, progress, and side effects into a separate activity surface that can be collapsed, filtered, or expanded. The two surfaces share a session but not a rendering contract.</p>
 <p>This matches what I have seen building Hobnob's on-device pipeline. The transcript of what the user asked and the log of what the agent did diverged quickly, and mixing them made both harder to follow. Splitting them is not a visual preference. It is a data-model decision, and it has to be made before components get written.</p>
-<p>Source: https://fuselabcreative.com/ui-design-for-ai-agents/</p>
+<p>Source: <a href="https://fuselabcreative.com/ui-design-for-ai-agents/" rel="noopener">https://fuselabcreative.com/ui-design-for-ai-agents/</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

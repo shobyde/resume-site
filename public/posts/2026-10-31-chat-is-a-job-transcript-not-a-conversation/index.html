@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-10-31-chat-is-a-job-transcript-not-a-conversation/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -255,7 +256,7 @@ h1, h2, h3, h4 {
 <p>The fix people reach for is components. Render a card instead of a paragraph. That helps, but components are a presentation choice, not a model of what happened. What I actually want is an event stream I can reason about: typed events for "started tool X", "waiting on approval", "partial result", "completed". Then the UI decides how to render them. CopilotKit's declarative patterns (A2UI/Open-JSON-UI) and structured streaming are steps in that direction.</p>
 <p>The harder problem is state. A chat message is append-only and immutable; an agent step can be retried, amended, or rolled back. Until the UI primitive matches that, we are styling a transcript.</p>
 <p>So yes, chat is a terrible interface for agents. But "components instead of chat" restates the symptom. The work is defining the event contract first.</p>
-<p>Sources: https://hackernoon.com/chat-is-a-terrible-interface-for-agentsand-2026-will-prove-it and https://www.copilotkit.ai/blog/the-developer-s-guide-to-generative-ui-in-2026</p>
+<p>Sources: <a href="https://hackernoon.com/chat-is-a-terrible-interface-for-agentsand-2026-will-prove-it" rel="noopener">https://hackernoon.com/chat-is-a-terrible-interface-for-agentsand-2026-will-prove-it</a> and <a href="https://www.copilotkit.ai/blog/the-developer-s-guide-to-generative-ui-in-2026" rel="noopener">https://www.copilotkit.ai/blog/the-developer-s-guide-to-generative-ui-in-2026</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

@@ -10,4 +10,4 @@ Typed events make the UI a consumer of the agent's state machine instead of a re
 
 Two caveats. First, the proposal is still a proposal; the event set will grow, and every new event type is a new thing a frontend must handle. Second, typing the stream does not solve cancellation or backpressure. Those still need their own plumbing.
 
-Source: https://24-ai.news/en/news/2026-05-22/langchain-agent-streams-typed-channels-langgraph
+Source: https://docs.langchain.com/oss/python/langgraph/streaming

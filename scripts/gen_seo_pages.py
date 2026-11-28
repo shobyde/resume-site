@@ -34,6 +34,56 @@ def fmt_dt(date):
         return date
 
 
+_BARE_URL = re.compile(r"https?://[^\s<>\"'`]+", re.I)
+_TAG_SPLIT = re.compile(r"(<[^>]*>)")
+_VOID_SKIP = ("<a ", "<a>", "<code", "<pre")
+
+
+def _trim_url(u: str) -> str:
+    """Drop punctuation that belongs to the sentence, not the URL.
+
+    A bare link at the end of a line is written `... /path.` or `(see /path)`,
+    and the trailing period or paren is prose. Parens inside the path (Reddit
+    links, Wikipedia) are kept by only trimming the unbalanced closing one.
+    """
+    while u and u[-1] in ".,;:!?":
+        u = u[:-1]
+    while u.endswith(")") and u.count("(") < u.count(")"):
+        u = u[:-1]
+    return u
+
+
+def linkify_html(markup: str) -> str:
+    """Turn bare URLs into anchors, skipping tags, code and existing links.
+
+    Most post bodies end with `Source: https://...` and some link inline. The
+    inline() pass only converts `[text](url)`, so those URLs shipped as plain
+    text. Splitting on tags keeps `href`/`src` attributes and <code> samples
+    untouched, and the stack skips text already inside an anchor.
+    """
+    out, skip = [], 0
+    for part in _TAG_SPLIT.split(markup):
+        if part.startswith("<") and part.endswith(">"):
+            tag = part.lower()
+            if tag.startswith(_VOID_SKIP):
+                skip += 1
+            elif tag.startswith(("</a", "</code", "</pre")):
+                skip = max(0, skip - 1)
+            out.append(part)
+            continue
+        if skip or "http" not in part:
+            out.append(part)
+            continue
+
+        def repl(m):
+            url = _trim_url(m.group(0))
+            tail = m.group(0)[len(url):]
+            return f'<a href="{url}" rel="noopener">{url}</a>{tail}'
+
+        out.append(_BARE_URL.sub(repl, part))
+    return "".join(out)
+
+
 def md_to_html(md: str) -> str:
     return _md_to_html(md)
 
@@ -91,7 +141,7 @@ def _md_to_html(md: str) -> str:
             out.append(f"<p>{inline(line)}</p>")
     if in_list:
         out.append("</ul>")
-    return "\n".join(out)
+    return linkify_html("\n".join(out))
 
 
 def parse_post(text: str) -> dict:
@@ -180,6 +230,7 @@ def main() -> None:
     index = json.loads((POSTS / "index.json").read_text())
     known = {p["slug"] for p in index}
     urls = []
+    feed = []
     built = 0
     for p in sorted(POSTS.glob("*.md"), reverse=True):
         slug = p.stem
@@ -192,6 +243,7 @@ def main() -> None:
         (d / "index.html").write_text(build_page(slug, meta, body_html), encoding="utf-8")
         built += 1
         urls.append((slug, fmt_dt(slug[:10])))
+        feed.append((slug, fmt_dt(slug[:10]), meta))
 
     # prune stale generated dirs no longer backed by a post
     if (OUT / "posts").exists():
@@ -211,7 +263,46 @@ def main() -> None:
     sitemap.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
 
-    print(json.dumps({"static_pages": built, "sitemap_urls": len(urls) + 3}))
+    # The head of every generated page advertises /rss.xml, and it used to be a
+    # 404 that Pages answered with the SPA shell. Write a real feed so readers
+    # and aggregators get posts instead of HTML.
+    rfc822 = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+    months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+    def pubdate(iso: str) -> str:
+        d = datetime.strptime(iso[:10], "%Y-%m-%d")
+        return f"{rfc822[d.weekday()]}, {d.day:02d} {months[d.month - 1]} {d.year} 08:00:00 -0700"
+
+    items = []
+    for slug, dt, meta in feed[:40]:
+        link = f"{SITE}/posts/{slug}/"
+        desc = html.escape((meta.get("subtitle") or "").strip())
+        items.append(
+            "    <item>\n"
+            f"      <title>{html.escape(meta['title'])}</title>\n"
+            f"      <link>{link}</link>\n"
+            f"      <guid isPermaLink=\"true\">{link}</guid>\n"
+            f"      <pubDate>{pubdate(dt)}</pubDate>\n"
+            f"      <category>{html.escape(meta.get('tag') or 'log')}</category>\n"
+            f"      <description>{desc}</description>\n"
+            "    </item>"
+        )
+    rss = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        "    <title>Sho Byde - working record</title>\n"
+        f"    <link>{SITE}/</link>\n"
+        "    <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>\n"
+        "    <language>en-us</language>\n"
+        f"    <lastBuildDate>{pubdate(feed[0][1]) if feed else pubdate(datetime.now(timezone.utc).strftime('%Y-%m-%d'))}</lastBuildDate>\n"
+        f'    <atom:link href="{SITE}/rss.xml" rel="self" type="application/rss+xml" />\n'
+        + "\n".join(items)
+        + "\n  </channel>\n</rss>\n"
+    )
+    (OUT / "rss.xml").write_text(rss, encoding="utf-8")
+
+    print(json.dumps({"static_pages": built, "sitemap_urls": len(urls) + 3, "feed_items": min(len(feed), 40)}))
 
 
 if __name__ == "__main__":

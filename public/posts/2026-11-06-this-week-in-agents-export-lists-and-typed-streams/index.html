@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-06-this-week-in-agents-export-lists-and-typed-streams/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -253,7 +254,7 @@ h1, h2, h3, h4 {
       <h2>China wants to control agent architectures, not just chatbots</h2>
 <p>The <a href="https://hn.today/all/ai">export-control draft</a> MOFCOM and MOST published covers 23 technologies, and the list includes agent architectures and frontier model weights: capabilities on a controlled-goods list. Agent scaffolds deployed under permissive licenses could become an export problem mid-deployment, and I suspect most orgs shipping agent stacks haven't thought of them as an export-control surface at all. The comment window closes Nov 15, so the scope could shrink, but the category is real either way.</p>
 <h2>Kitten-TTS 2: ternary-quantized TTS on CPU</h2>
-<p>The <a href="https://redalert.cullison.org/r/LocalLLaMA">1.58-bit premise</a> pays for itself by giving up less capacity than you'd expect: TTS stays intelligible with most of the weights zeroed out, and you dequantize what remains on the fly while the consumer reads the next audio chunk. Real-time speech plus zero-shot voice cloning on a CPU is a genuinely useful target for GPU-poor setups. Worth checking the repo's own eval numbers carefully before trusting the voice quality, but the bandwidth math checks out.</p>
+<p>The <a href="https://www.reddit.com/r/LocalLLaMA/top/">1.58-bit premise</a> pays for itself by giving up less capacity than you'd expect: TTS stays intelligible with most of the weights zeroed out, and you dequantize what remains on the fly while the consumer reads the next audio chunk. Real-time speech plus zero-shot voice cloning on a CPU is a genuinely useful target for GPU-poor setups. Worth checking the repo's own eval numbers carefully before trusting the voice quality, but the bandwidth math checks out.</p>
 <h2>A2UI: declarative agent UI from Google</h2>
 <p><a href="https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/">A2UI</a> lets the model describe interface state as declarative data so it never emits executable markup, which sidesteps prompt-injection-through-rendered-UI cleanly. <a href="https://www.copilotkit.ai/blog/introducing-open-intelligent-ui">Generated charts and calculators</a> are nice, but having a schema is also the point. I don't love npm-sourcing UI from a model's suggestions yet; component catalogs need humans vetting what actually ships.</p>
     </div>

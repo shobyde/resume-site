@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-08-a2ui-is-a-trust-boundary-decision-not-a-styling-preference/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>The trade-off is real though. The client owns the catalog of trusted components, so the agent can only ask for what the client already knows how to render. That keeps the surface safe but limits how bespoke the result can be. A form with a date picker and a submit button is easy. A novel interaction pattern the client did not anticipate is not.</p>
 <p>Compare that to MCP Apps, which treat UI as a resource fetched into a sandboxed iframe. That model is simpler for the server and gives the agent more freedom, but the result rarely matches the host app and the boundary stays heavy. A2UI makes the opposite bet: less agent freedom, more native fidelity.</p>
 <p>I think the native-first bet wins for anything inside a real product, because users do not experience the agent. They experience your app. The cost is that every new component shape needs a client-side implementation before an agent can use it.</p>
-<p>Source: https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/</p>
+<p>Source: <a href="https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/" rel="noopener">https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

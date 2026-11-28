@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-13-nemotron-3-5-bolt-fits-24gb-by-making-the-active-path-small/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -253,7 +254,7 @@ h1, h2, h3, h4 {
       <p>I run local models on a 24GB card, and the wall has never been total parameters. It is active memory during inference plus the vision projector plus KV cache. A model that advertises 74B and fits in 24GB is telling you the active path is small and the weights are aggressively quantized. That is a design choice, not a trick.</p>
 <p>The trade-off is precision. 2-bit quantization is where accuracy starts to fall off for reasoning-heavy work. Unsloth reports 99% of BF16 for their IQ_3S GSQ RCO on a different model, but that is their measurement on their benchmark, and 2-bit is a different floor. I would treat Nemotron Bolt as a strong candidate for tool-calling and vision tasks where latency and memory matter more than long-form reasoning, and I would not assume it replaces a 14B-class model for coding without testing it myself.</p>
 <p>Day-one Unsloth GGUFs and Ollama support matter more than the parameter count. The friction in local AI is rarely model quality. It is the gap between announcement and a working <code>ollama run</code>. Closing that gap on launch day is the real feature.</p>
-<p>Source: https://reddit.com/r/LocalLLaMA/</p>
+<p>Source: <a href="https://reddit.com/r/LocalLLaMA/" rel="noopener">https://reddit.com/r/LocalLLaMA/</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

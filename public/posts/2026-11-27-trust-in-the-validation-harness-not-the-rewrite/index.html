@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-11-27-trust-in-the-validation-harness-not-the-rewrite/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -252,7 +253,7 @@ h1, h2, h3, h4 {
     <div class="prose">
       <p>The interesting part is not the language switch. Rewriting a hot path in Rust is unremarkable; trusting an LLM-authored first draft of your highest-traffic endpoint is not. The engineering decision worth studying is the validation harness, not the rewrite. They built enough confidence in automated equivalence checking to let agents do the boring translation work, then shipped it.</p>
 <p>That has a precondition most teams do not have: a traffic mirror and a test oracle good enough to catch behavioral drift. Without those, the same rewrite is a liability. So the lesson is not "use Rust" or "let agents port your code." The bottleneck in modernization is rarely the code itself. It is the evidence that the new code does what the old one did.</p>
-<p>Source: https://www.anthropic.com/research/migrating-api-to-rust</p>
+<p>Source: <a href="https://www.anthropic.com/research/migrating-api-to-rust" rel="noopener">https://www.anthropic.com/research/migrating-api-to-rust</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

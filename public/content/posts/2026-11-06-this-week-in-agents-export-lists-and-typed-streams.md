@@ -8,7 +8,7 @@ The [export-control draft](https://hn.today/all/ai) MOFCOM and MOST published co
 
 ## Kitten-TTS 2: ternary-quantized TTS on CPU
 
-The [1.58-bit premise](https://redalert.cullison.org/r/LocalLLaMA) pays for itself by giving up less capacity than you'd expect: TTS stays intelligible with most of the weights zeroed out, and you dequantize what remains on the fly while the consumer reads the next audio chunk. Real-time speech plus zero-shot voice cloning on a CPU is a genuinely useful target for GPU-poor setups. Worth checking the repo's own eval numbers carefully before trusting the voice quality, but the bandwidth math checks out.
+The [1.58-bit premise](https://www.reddit.com/r/LocalLLaMA/top/) pays for itself by giving up less capacity than you'd expect: TTS stays intelligible with most of the weights zeroed out, and you dequantize what remains on the fly while the consumer reads the next audio chunk. Real-time speech plus zero-shot voice cloning on a CPU is a genuinely useful target for GPU-poor setups. Worth checking the repo's own eval numbers carefully before trusting the voice quality, but the bandwidth math checks out.
 
 ## A2UI: declarative agent UI from Google
 

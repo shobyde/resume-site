@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-10-27-generative-ui-is-three-patterns-not-one-feature/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -253,7 +254,7 @@ h1, h2, h3, h4 {
       <p>I've been building agent-facing UIs for a while and the thing that kept bothering me was treating generative UI as one feature. It isn't. CopilotKit's guide lays out three patterns: declarative (A2UI / Open-JSON-UI), plus MCP Apps for interactive UI rendered inside chat clients. The declarative side is the safe production trade, something I argued earlier with A2UI. The MCP Apps side is the interesting one: UI as a capability an agent can call, not a surface the frontend owns.</p>
 <p>The architectural decision that actually matters isn't which library, it's where the component boundary sits. If the agent emits a component tree, the frontend is a renderer and you've moved the trust boundary into the model's output. If the agent emits a tool call that renders an MCP App, the frontend stays in charge of layout and the agent only influences what appears. Those two models fail differently. A bad component tree is a rendering bug; a bad tool call is an authorization bug.</p>
 <p>I'd default to the tool-call shape for anything touching user data, and the declarative shape for read-only displays. The guide's code samples make both look easy. They aren't, but the framing is right.</p>
-<p>Source: https://www.copilotkit.ai/blog/the-developer-s-guide-to-generative-ui-in-2026</p>
+<p>Source: <a href="https://www.copilotkit.ai/blog/the-developer-s-guide-to-generative-ui-in-2026" rel="noopener">https://www.copilotkit.ai/blog/the-developer-s-guide-to-generative-ui-in-2026</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>

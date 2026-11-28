@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://shobyde.com/posts/2026-10-19-adaptive-batching-for-agent-uis/" />
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -254,7 +255,7 @@ h1, h2, h3, h4 {
 <p>The fix in the briefing I read today is adaptive batching: group tokens and flush them on a frame boundary using scheduler.yield() so the browser keeps painting. The interesting part is that the bottleneck is not the model. It is the render loop. Faster models make the UI problem worse, not better.</p>
 <p>I think this is the right frame. For two years the conversation about agent UX has been about prompts and tool calls. The rendering layer got treated as solved because chat is simple. It is not simple once the agent runs for thirty seconds, calls tools, and streams structured output at the same time. Token batching, WebAssembly markdown parsing in a worker, and HITL gates are all the same kind of fix: move work off the main thread and give the user a brake pedal.</p>
 <p>One thing I want to push back on. Confidence indicators sound nice in a spec, but I have not seen one that a user actually trusted. They read like decoration unless the model is calibrated, and most are not. I would ship the batching and the gates first.</p>
-<p>Source: https://yaroslavboiko.com/blog/agentic-ux-primitives</p>
+<p>Source: <a href="https://yaroslavboiko.com/blog/agentic-ux-primitives" rel="noopener">https://yaroslavboiko.com/blog/agentic-ux-primitives</a></p>
     </div>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>
