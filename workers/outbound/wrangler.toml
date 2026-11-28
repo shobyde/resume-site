@@ -1,0 +1,18 @@
+name = "shobyde-outbound"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# One route, one purpose. Workers routes win over Pages for matching paths, so
+# shobyde.com/api/out is served by this worker and everything else stays static.
+routes = [
+  { pattern = "shobyde.com/api/out*", zone_name = "shobyde.com" }
+]
+
+# database_id is filled in by `wrangler d1 create outbound-clicks` (see README).
+[[d1_databases]]
+binding = "DB"
+database_name = "outbound-clicks"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[observability]
+enabled = true

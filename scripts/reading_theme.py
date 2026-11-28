@@ -218,6 +218,7 @@ def head(title, description, canonical, extra_css="", extra_head=""):
 <meta name="theme-color" content="#e9edf0" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
+<script defer src="/assets/outbound.js"></script>
 {FONT_LINK}
 {extra_head}
 <style>{BASE_CSS}{extra_css}</style>
