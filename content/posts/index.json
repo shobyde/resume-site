@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-11-28-a-single-file-agent-workspace-is-a-distribution-bet",
+    "date": "2026-11-28",
+    "title": "A Single-File Agent Workspace Is a Distribution Bet",
+    "tag": "ui-direction",
+    "excerpt": "Nemilia ships as one HTML file: drag-and-drop agent pipelines, MCP tools, client-side RAG, and WebGPU-hosted local models, with no backend and no build step.",
+    "words": 135,
+    "minutes": 1
+  },
+  {
     "slug": "2026-11-27-trust-in-the-validation-harness-not-the-rewrite",
     "date": "2026-11-27",
     "title": "Trust in the Validation Harness, Not the Rewrite",
