@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-11-30-accessibility-for-llm-chat-is-mostly-a-timing-problem",
+    "date": "2026-11-30",
+    "title": "Accessibility for LLM Chat Is Mostly a Timing Problem",
+    "tag": "ui-direction",
+    "excerpt": "Accessibility for LLM chat is mostly a timing problem, not an ARIA problem.",
+    "words": 214,
+    "minutes": 1
+  },
+  {
     "slug": "2026-11-29-generative-ui-moves-the-frontend-into-a-contract",
     "date": "2026-11-29",
     "title": "Generative UI Moves the Frontend Into a Contract",
