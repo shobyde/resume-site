@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Teaching Intro CS: What Worked, What Didn&#x27;t - Sho Byde</title>
+<meta name="description" content="Teaching intro CS to students with no prior experience: what worked, what didn&#x27;t, and the design choices behind it." />
+<link rel="canonical" href="https://shobyde.com/posts/2026-11-30-teaching-intro-cs-what-worked-what-didn-t/" />
+<meta name="theme-color" content="#e9edf0" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
+<script defer src="/assets/outbound.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<meta name="author" content="Sho Byde" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Teaching Intro CS: What Worked, What Didn&#x27;t" />
+<meta property="og:description" content="Teaching intro CS to students with no prior experience: what worked, what didn&#x27;t, and the design choices behind it." />
+<meta property="og:url" content="https://shobyde.com/posts/2026-11-30-teaching-intro-cs-what-worked-what-didn-t/" />
+<meta property="og:site_name" content="shobyde.com" />
+<meta property="article:published_time" content="2026-11-30T08:00:00-07:00" />
+<meta property="article:author" content="Sho Byde" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Teaching Intro CS: What Worked, What Didn&#x27;t" />
+<meta name="twitter:description" content="Teaching intro CS to students with no prior experience: what worked, what didn&#x27;t, and the design choices behind it." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Teaching Intro CS: What Worked, What Didn't",
+  "description": "Teaching intro CS to students with no prior experience: what worked, what didn&#x27;t, and the design choices behind it.",
+  "url": "https://shobyde.com/posts/2026-11-30-teaching-intro-cs-what-worked-what-didn-t/",
+  "datePublished": "2026-11-30T08:00:00-07:00",
+  "author": {"@type": "Person", "name": "Sho Byde", "url": "https://shobyde.com/"},
+  "keywords": "project"
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="https://shobyde.com/rss.xml" />
+<style>
+:root {
+  --canvas: #e9edf0;
+  --canvas-2: #f3f5f6;
+  --surface: #fbfcfc;
+  --ink: #0b1220;
+  --ink-2: #1b2635;
+  --dim: #46515f;
+  --mute: #5f6a76;
+  --line: #c4ccd4;
+  --line-strong: #8c97a3;
+  --cobalt: #1b3cff;
+  --cobalt-deep: #0d27c7;
+  --acid: #e4ff3d;
+  --acid-deep: #c6e600;
+  --ink-bg: #0b1220;
+  --ink-fg: #f4f6f7;
+  --ink-dim: #a9b4c1;
+  --display: 'Archivo', 'Arial Narrow', system-ui, sans-serif;
+  --sans: 'Archivo', system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --gutter: clamp(1.15rem, 4vw, 2.6rem);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { overflow-x: clip; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  background-color: var(--canvas);
+  background-image:
+    linear-gradient(to right, rgba(11, 18, 32, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 18, 32, 0.032) 1px, transparent 1px);
+  background-size: 64px 64px;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--acid); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 3px; }
+a { color: inherit; }
+img, svg { max-width: 100%; height: auto; }
+button, input, select { font: inherit; color: inherit; }
+.mono { font-family: var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.mark { background: var(--acid); color: var(--ink); padding: 0 0.06em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.wrap { width: min(1120px, calc(100% - (var(--gutter) * 2))); margin: 0 auto; }
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1.5px solid var(--ink);
+  margin-bottom: 2.2rem;
+}
+.back, .brand {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.back { color: var(--dim); }
+.back:hover { color: var(--cobalt); }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--display);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.03em;
+}
+.brand::before {
+  content: "SB";
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  background: var(--acid);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+h1, h2, h3, h4 {
+  font-family: var(--display);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+.lede { max-width: 58ch; color: var(--dim); font-size: 1rem; line-height: 1.6; }
+.tag {
+  display: inline-block;
+  border: 1px solid var(--line-strong);
+  padding: 0.1rem 0.34rem 0.13rem;
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dim);
+  line-height: 1.35;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: var(--ink); color: var(--ink-fg); }
+.footer {
+  margin-top: 3rem;
+  border-top: 1.5px solid var(--ink);
+  padding: 1rem 0 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1.2rem;
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+.footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
+.footer a:hover { color: var(--cobalt); }
+.prose { max-width: 68ch; font-size: 1.02rem; line-height: 1.75; color: var(--ink-2); }
+.prose p { margin-bottom: 1rem; }
+.prose h2 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 0.98;
+  margin: 2rem 0 0.7rem;
+  max-width: 26ch;
+}
+.prose h3 { font-size: 1.2rem; margin: 1.6rem 0 0.5rem; text-transform: none; letter-spacing: -0.02em; }
+.prose ul, .prose ol { margin: 0 0 1rem 1.1rem; display: grid; gap: 0.35rem; }
+.prose li { padding-left: 0.15rem; }
+.prose li::marker { color: var(--cobalt); }
+.prose strong { color: var(--ink); font-weight: 600; }
+.prose em { font-style: italic; }
+.prose a { color: var(--cobalt); text-decoration: none; border-bottom: 1px solid currentColor; }
+.prose a:hover { color: var(--cobalt-deep); }
+.prose code {
+  font-family: var(--mono);
+  font-size: 0.82em;
+  color: var(--cobalt-deep);
+  background: var(--canvas-2);
+  border: 1px solid var(--line);
+  padding: 0.05em 0.3em;
+}
+.prose pre {
+  background: var(--ink-bg);
+  color: var(--ink-fg);
+  border: 1px solid var(--ink);
+  padding: 0.85rem 0.95rem;
+  overflow-x: auto;
+  margin: 1.1rem 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.65;
+}
+.prose pre code { background: none; border: 0; color: inherit; padding: 0; font-size: inherit; }
+.prose img { border: 1px solid var(--line); margin: 1rem 0; }
+.prose blockquote {
+  margin: 1.2rem 0;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--dim);
+}
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  .top { margin-bottom: 1.6rem; }
+  .footer { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+.post-head { padding-bottom: 1.35rem; border-bottom: 1.5px solid var(--ink); margin-bottom: 1.6rem; }
+.post-meta { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.65rem; }
+.post-title { font-size: clamp(2.15rem, 5vw, 4rem); line-height: 0.9; letter-spacing: -0.05em; max-width: 24ch; }
+.post-lede { margin-top: 0.8rem; max-width: 60ch; color: var(--dim); font-size: 0.98rem; line-height: 1.6; }
+.post-foot { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1.4rem; font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.post-foot a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
+.post-foot a:hover { color: var(--cobalt); }
+@media (max-width: 620px) { .post-title { font-size: clamp(2rem, 10vw, 3rem); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Site">
+    <a class="back" href="/">&larr; shobyde.com</a>
+    <a class="brand" href="/">Sho Byde</a>
+  </nav>
+  <main>
+  <article>
+    <header class="post-head">
+      <p class="post-meta">2026-11-30 / project / by Sho Byde</p>
+      <h1 class="post-title">Teaching Intro CS: What Worked, What Didn&#x27;t</h1>
+      <p class="post-lede">Teaching intro CS to students with no prior experience: what worked, what didn&#x27;t, and the design choices behind it.</p>
+    </header>
+    <div class="prose">
+      <p>I taught an introductory computer science class first period, 7:30 to 8:25, for a full school year before my regular workday. The students had no prior programming experience. The constraint that shaped everything was not the curriculum; it was the fact that they were learning to think in a new notation before they had any intuition for what the notation was for.</p>
+<p>The first thing I got wrong was assuming syntax was the hard part. It is not. A student can memorize <code>for i in range(n)</code> in an afternoon. What takes months is understanding why a loop is the right shape for a problem, and why a nested loop is sometimes the wrong shape. So I stopped front-loading syntax and started front-loading reasoning: state-machine demos on the whiteboard, where the class walked through a small automaton by hand before anyone typed a line. The notation came after the idea it represented.</p>
+<p>The second thing I got wrong was hiding my mistakes. I started live-coding with my screen shared, and made a point of not cleaning up typos before the class saw them. The point was not performance; it was that mistakes are part of the process, and a student who has never seen an experienced programmer get stuck will assume getting stuck means they are not a programmer. That assumption kills more students than bad syntax ever did.</p>
+<p>The practical work was unglamorous. I partnered with IT to install VS Code and configure firewall rules, because in a rural community the students otherwise had no real coding access at all. The tooling mattered less than the access: a machine that could run a Python interpreter was worth more than a polished IDE they could not open.</p>
+<p>For project work, I pushed refactoring and upfront consideration of design patterns, but only after the students had written something that worked badly enough to feel the pain. Design patterns taught as vocabulary are memorized and forgotten. Design patterns taught as a fix for a specific mess the student just made tend to stick.</p>
+<p>What I would do differently: I would spend more time on reading code before writing it. My students could produce programs but struggled to read unfamiliar ones, which is the skill that actually transfers to a job. I would also shorten the gap between "this works" and "this is clean," because by the time cleanup felt urgent to them, the semester was over.</p>
+<p>The open question I left with: how do you teach flow reasoning to someone who has never debugged a program that ran at all? State machines helped, but I am not sure they scale to students who need concrete feedback faster than a whiteboard provides.</p>
+    </div>
+    <footer class="post-foot">
+      <a href="/">&larr; Back to shobyde.com</a>
+      <a href="/archive/">All writing</a>
+    </footer>
+  </article>
+  </main>
+</div>
+</body>
+</html>

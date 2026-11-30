@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-11-30-teaching-intro-cs-what-worked-what-didn-t",
+    "date": "2026-11-30",
+    "title": "Teaching Intro CS: What Worked, What Didn't",
+    "tag": "project",
+    "excerpt": "Teaching intro CS to students with no prior experience: what worked, what didn't, and the design choices behind it.",
+    "words": 450,
+    "minutes": 2
+  },
+  {
     "slug": "2026-11-30-accessibility-for-llm-chat-is-mostly-a-timing-problem",
     "date": "2026-11-30",
     "title": "Accessibility for LLM Chat Is Mostly a Timing Problem",
