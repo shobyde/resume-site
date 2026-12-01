@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-01-cognition-s-chat-rebuild-is-about-height-not-speed",
+    "date": "2026-12-01",
+    "title": "Cognition's Chat Rebuild Is About Height, Not Speed",
+    "tag": "ui-direction",
+    "excerpt": "Cognition rebuilt Devin's chat renderer around a two-stage fetch: skeleton outlines first, island loading second, cutting load time 70% and layout shift 86%.",
+    "words": 229,
+    "minutes": 1
+  },
+  {
     "slug": "2026-11-30-teaching-intro-cs-what-worked-what-didn-t",
     "date": "2026-11-30",
     "title": "Teaching Intro CS: What Worked, What Didn't",
