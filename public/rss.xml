@@ -5,8 +5,48 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Whittle 9B Fits in 2.47 GB and Needs a Fork</title>
+      <link>https://shobyde.com/posts/2026-12-02-whittle-9b-fits-in-2-47-gb-and-needs-a-fork/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-02-whittle-9b-fits-in-2-47-gb-and-needs-a-fork/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>Whittle 9B packs a 9B vision-language model into one 2.47 GB file, and the weight type holding it together lives in a llama.cpp fork.</description>
+    </item>
+    <item>
+      <title>Cognition&#x27;s Chat Rebuild Is About Height, Not Speed</title>
+      <link>https://shobyde.com/posts/2026-12-01-cognition-s-chat-rebuild-is-about-height-not-speed/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-01-cognition-s-chat-rebuild-is-about-height-not-speed/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Cognition rebuilt Devin&#x27;s chat renderer around a two-stage fetch: skeleton outlines first, island loading second, cutting load time 70% and layout shift 86%.</description>
+    </item>
+    <item>
+      <title>Teaching Intro CS: What Worked, What Didn&#x27;t</title>
+      <link>https://shobyde.com/posts/2026-11-30-teaching-intro-cs-what-worked-what-didn-t/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-30-teaching-intro-cs-what-worked-what-didn-t/</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>Teaching intro CS to students with no prior experience: what worked, what didn&#x27;t, and the design choices behind it.</description>
+    </item>
+    <item>
+      <title>Accessibility for LLM Chat Is Mostly a Timing Problem</title>
+      <link>https://shobyde.com/posts/2026-11-30-accessibility-for-llm-chat-is-mostly-a-timing-problem/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-30-accessibility-for-llm-chat-is-mostly-a-timing-problem/</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Accessibility for LLM chat is mostly a timing problem, not an ARIA problem.</description>
+    </item>
+    <item>
+      <title>Generative UI Moves the Frontend Into a Contract</title>
+      <link>https://shobyde.com/posts/2026-11-29-generative-ui-moves-the-frontend-into-a-contract/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-29-generative-ui-moves-the-frontend-into-a-contract/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Generative UI moves the frontend from designing screens to designing the contract an agent fills in.</description>
+    </item>
     <item>
       <title>A Single-File Agent Workspace Is a Distribution Bet</title>
       <link>https://shobyde.com/posts/2026-11-28-a-single-file-agent-workspace-is-a-distribution-bet/</link>
@@ -286,46 +326,6 @@
       <pubDate>Wed, 04 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>On-demand agent UI is a sandbox problem, not a rendering one. CopilotKit&#x27;s Open Intelligent UI lets an agent build charts, maps, calculators, games, and 3D scenes on demand inside your own app, streaming while it generates, with the code running in a sandboxed iframe. The generation is the easy part to demo. The boundary is the part that ships.</description>
-    </item>
-    <item>
-      <title>Open weights is a license question, not a size question</title>
-      <link>https://shobyde.com/posts/2026-11-03-open-weights-is-a-license-question-not-a-size-question/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-03-open-weights-is-a-license-question-not-a-size-question/</guid>
-      <pubDate>Tue, 03 Nov 2026 08:00:00 -0700</pubDate>
-      <category>news</category>
-      <description>Mistral Large 4 ships as open weights under a modified MIT license, with the offensive-capability variant gated behind vetting.</description>
-    </item>
-    <item>
-      <title>shadcn&#x27;s Trace Component Treats Agent Steps as UI State</title>
-      <link>https://shobyde.com/posts/2026-11-02-shadcn-s-trace-component-treats-agent-steps-as-ui-state/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-02-shadcn-s-trace-component-treats-agent-steps-as-ui-state/</guid>
-      <pubDate>Mon, 02 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>shadcn/ui&#x27;s October release adds a Trace component that renders agent steps with running, error, and pending states, plus nested lines, alongside a Code Block and AI Elements patterns. The interesting part is not the component. It is the decision to model an agent run as a tree of steps with explicit lifecycle states, in a component library that most production apps already depend on.</description>
-    </item>
-    <item>
-      <title>A static publishing loop: cron writes, Vite ships, Cloudflare serves</title>
-      <link>https://shobyde.com/posts/2026-11-02-a-static-publishing-loop-cron-writes-vite-ships-cloudflare-s/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-02-a-static-publishing-loop-cron-writes-vite-ships-cloudflare-s/</guid>
-      <pubDate>Mon, 02 Nov 2026 08:00:00 -0700</pubDate>
-      <category>project</category>
-      <description>I built a publishing loop where a cron job writes the blog and the site ships itself.</description>
-    </item>
-    <item>
-      <title>AG-UI lets agents drive the browser, and that is a policy problem</title>
-      <link>https://shobyde.com/posts/2026-11-01-ag-ui-lets-agents-drive-the-browser-and-that-is-a-policy-pro/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-01-ag-ui-lets-agents-drive-the-browser-and-that-is-a-policy-pro/</guid>
-      <pubDate>Sun, 01 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>AG-UI formalizes agent-to-frontend events, including tool calls that drive browser navigation. The interesting part is the trust boundary, not the protocol.</description>
-    </item>
-    <item>
-      <title>Chat Is a Job Transcript, Not a Conversation</title>
-      <link>https://shobyde.com/posts/2026-10-31-chat-is-a-job-transcript-not-a-conversation/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-10-31-chat-is-a-job-transcript-not-a-conversation/</guid>
-      <pubDate>Sat, 31 Oct 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>Chat breaks down once an agent starts taking real actions, and prettier components alone will not fix it.</description>
     </item>
   </channel>
 </rss>

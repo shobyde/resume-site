@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-02-whittle-9b-fits-in-2-47-gb-and-needs-a-fork",
+    "date": "2026-12-02",
+    "title": "Whittle 9B Fits in 2.47 GB and Needs a Fork",
+    "tag": "tools",
+    "excerpt": "Whittle 9B packs a 9B vision-language model into one 2.47 GB file, and the weight type holding it together lives in a llama.cpp fork.",
+    "words": 356,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-01-cognition-s-chat-rebuild-is-about-height-not-speed",
     "date": "2026-12-01",
     "title": "Cognition's Chat Rebuild Is About Height, Not Speed",

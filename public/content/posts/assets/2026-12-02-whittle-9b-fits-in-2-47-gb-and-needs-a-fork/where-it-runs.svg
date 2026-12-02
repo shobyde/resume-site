@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 486" width="880" height="486" role="img" aria-labelledby="wtTitle wtDesc">
+  <title id="wtTitle">Whittle 9B: a small file with a narrow runtime</title>
+  <desc id="wtDesc">Left panel: the Whittle 9B model file is 2.47 GB, compared against Qwen3.5-9B at 18.4 GB, about 13 percent of the original file, with 8-bit integer activations so each weight product is an exact sum. Right column: three runtimes that support it, a Chrome WebGPU browser tab, a Metal engine on Apple silicon, and a llama.cpp fork adding the WTG2_0 weight type; the fork is marked as fork-only. Below that, two gaps: upstream llama.cpp cannot load this GGUF, and CUDA and Vulkan have no WTG kernel so they fall back to the CPU.</desc>
+  <style>
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.14em; fill: #5f6a76; }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; fill: #0b1220; }
+    .dim-mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; fill: #46515f; }
+    .big { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 30px; font-weight: 800; letter-spacing: -0.03em; fill: #0b1220; }
+    .name { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 15px; font-weight: 700; letter-spacing: -0.02em; fill: #0b1220; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 12px; fill: #46515f; }
+    .note { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #5f6a76; }
+    .chip { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.08em; fill: #0b1220; }
+  </style>
+
+  <!-- left: the file -->
+  <rect class="panel" x="24" y="40" width="272" height="406" rx="12"/>
+  <text class="label" x="44" y="68">THE FILE</text>
+  <text class="mono" x="44" y="94">whittle-9b-WTG2_0</text>
+  <text class="mono" x="44" y="112">.whittlebin</text>
+  <text class="big" x="44" y="158">2.47 GB</text>
+  <text class="body" x="44" y="180">one file, one download</text>
+  <line x1="44" y1="198" x2="276" y2="198" stroke="#c4ccd4" stroke-width="1"/>
+
+  <text class="label" x="44" y="222">VS QWEN3.5-9B</text>
+  <text class="dim-mono" x="44" y="246">Qwen3.5-9B</text>
+  <rect x="44" y="252" width="232" height="13" fill="#c4ccd4"/>
+  <text class="dim-mono" x="44" y="286">18.4 GB</text>
+
+  <text class="dim-mono" x="44" y="314">Whittle 9B</text>
+  <rect x="44" y="320" width="31" height="13" fill="#1b3cff"/>
+  <text class="mono" x="44" y="354">2.47 GB</text>
+  <text class="note" x="44" y="376">13% of the Qwen3.5-9B file</text>
+
+  <line x1="44" y1="396" x2="276" y2="396" stroke="#c4ccd4" stroke-width="1"/>
+  <text class="note" x="44" y="418">8-bit integer activations, so</text>
+  <text class="note" x="44" y="434">each weight product is an exact sum.</text>
+
+  <!-- right: runtimes -->
+  <text class="label" x="320" y="28">WHERE IT RUNS</text>
+
+  <rect class="panel" x="320" y="40" width="536" height="104" rx="10"/>
+  <text class="name" x="340" y="68">In the browser</text>
+  <text class="label" x="340" y="88">CHROME + WEBGPU</text>
+  <text class="body" x="340" y="112">the download runs on the tab's GPU; tool calls execute in-tab</text>
+  <rect x="772" y="56" width="64" height="22" rx="6" fill="#f3f5f6" stroke="#c4ccd4"/>
+  <text class="chip" x="804" y="71" text-anchor="middle">SUPPORTED</text>
+
+  <rect class="panel" x="320" y="160" width="536" height="104" rx="10"/>
+  <text class="name" x="340" y="188">On Apple silicon</text>
+  <text class="label" x="340" y="208">METAL ENGINE</text>
+  <text class="body" x="340" y="232">an OpenAI-compatible server and a chat UI on M1 to M5</text>
+  <rect x="772" y="176" width="64" height="22" rx="6" fill="#f3f5f6" stroke="#c4ccd4"/>
+  <text class="chip" x="804" y="191" text-anchor="middle">SUPPORTED</text>
+
+  <rect class="panel" x="320" y="280" width="536" height="104" rx="10"/>
+  <text class="name" x="340" y="308">In llama.cpp</text>
+  <text class="label" x="340" y="328">THEIR FORK, WTG2_0</text>
+  <text class="body" x="340" y="352">llama-cli, -server and -bench load it like any GGUF</text>
+  <rect x="772" y="296" width="64" height="22" rx="6" fill="#e4ff3d"/>
+  <text class="chip" x="804" y="311" text-anchor="middle">FORK ONLY</text>
+
+  <!-- right: gaps -->
+  <text class="label" x="320" y="414">WHERE IT DOES NOT</text>
+  <rect x="320" y="424" width="9" height="9" rx="2" fill="#e4ff3d"/>
+  <text class="body" x="340" y="433">upstream llama.cpp cannot load this GGUF at all</text>
+  <rect x="320" y="450" width="9" height="9" rx="2" fill="#e4ff3d"/>
+  <text class="body" x="340" y="459">CUDA and Vulkan have no WTG kernel, so they fall back to the CPU</text>
+</svg>
