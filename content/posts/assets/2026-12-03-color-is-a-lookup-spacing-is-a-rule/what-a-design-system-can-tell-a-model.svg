@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">What a design system can and cannot tell a model</title>
+  <desc id="figDesc">Left panel: Supernova's test of Claude Design on one design system, with off-system colors falling from ten to zero and off-system components from thirteen to two when the tool was given token files instead of screenshots, while spacing declarations stayed off scale, from 28 percent to 13 percent, nineteen of one hundred forty two. Values the model wrote that the system does not have: 2, 10, 12, 18 and 20 pixels. Right panel: a horizontal bar chart of the spacing values used in this site's five stylesheets, the most common value one rem appearing 59 times, eight values covering 283 of 538 rem values, and 47 further distinct values of which 20 appear in exactly one declaration.</desc>
+  <style>
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: #5f6a76; }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #46515f; }
+    .num-a { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 18px; font-weight: 700; fill: #5f6a76; }
+    .num-b { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 18px; font-weight: 700; fill: #1b3cff; }
+    .arrow { font-family: 'Archivo', system-ui, sans-serif; font-size: 13px; fill: #46515f; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #46515f; }
+    .sub { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; fill: #5f6a76; }
+    .head { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #0b1220; }
+    .bar-label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; fill: #0b1220; }
+    .bar-count { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; fill: #46515f; }
+    .chip-text { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; fill: #0b1220; }
+    .label--cobalt { fill: #1b3cff; }
+  </style>
+  <rect x="0" y="0" width="960" height="540" fill="#e9edf0"/>
+
+  <!-- LEFT: Supernova's test -->
+  <rect class="panel" x="24" y="40" width="430" height="470" rx="12"/>
+  <text class="label" x="48" y="68">SUPERNOVA&#8217;S TEST</text>
+  <text class="body" x="48" y="88">one design system, two setups, three screens</text>
+
+  <text class="sub" x="295" y="114" text-anchor="middle">SCREENSHOTS</text>
+  <text class="sub" x="385" y="114" text-anchor="middle">TOKENS + CODE</text>
+  <line x1="48" y1="124" x2="430" y2="124" stroke="#c4ccd4" stroke-width="1"/>
+
+  <text class="metric" x="48" y="152">COLOURS OFF-SYSTEM</text>
+  <text class="num-a" x="295" y="156" text-anchor="middle">10</text>
+  <text class="arrow" x="340" y="156" text-anchor="middle">&#8594;</text>
+  <text class="num-b" x="385" y="156" text-anchor="middle">0</text>
+
+  <text class="metric" x="48" y="208">COMPONENTS OFF-SYSTEM</text>
+  <text class="num-a" x="295" y="212" text-anchor="middle">13</text>
+  <text class="arrow" x="340" y="212" text-anchor="middle">&#8594;</text>
+  <text class="num-b" x="385" y="212" text-anchor="middle">2</text>
+
+  <text class="metric" x="48" y="264">SPACING OFF-SCALE</text>
+  <text class="num-a" x="295" y="268" text-anchor="middle">28%</text>
+  <text class="arrow" x="340" y="268" text-anchor="middle">&#8594;</text>
+  <text class="num-b" x="385" y="268" text-anchor="middle">13%</text>
+  <text class="sub" x="48" y="288">55 of 193 declarations &#8594; 19 of 142</text>
+
+  <line x1="48" y1="312" x2="430" y2="312" stroke="#c4ccd4" stroke-width="1"/>
+
+  <text class="label label--cobalt" x="48" y="336">COLOUR LOOKED UP</text>
+  <text class="body" x="48" y="356">A token file names the colour and gives its value.</text>
+
+  <text class="label" x="48" y="386">SPACING INVENTED</text>
+  <text class="body" x="48" y="406">The rule sits in Sass and in habit, so the tool</text>
+  <text class="body" x="48" y="422">guessed. 19 of 142 declarations were off-scale.</text>
+
+  <text class="sub" x="48" y="452">VALUES IT WROTE THAT PROTOCOL DOES NOT HAVE</text>
+  <rect x="48" y="462" width="42" height="19" rx="5" fill="#f3f5f6" stroke="#c4ccd4"/>
+  <text class="chip-text" x="69" y="475" text-anchor="middle">2px</text>
+  <rect x="98" y="462" width="42" height="19" rx="5" fill="#f3f5f6" stroke="#c4ccd4"/>
+  <text class="chip-text" x="119" y="475" text-anchor="middle">10px</text>
+  <rect x="148" y="462" width="42" height="19" rx="5" fill="#f3f5f6" stroke="#c4ccd4"/>
+  <text class="chip-text" x="169" y="475" text-anchor="middle">12px</text>
+  <rect x="198" y="462" width="42" height="19" rx="5" fill="#f3f5f6" stroke="#c4ccd4"/>
+  <text class="chip-text" x="219" y="475" text-anchor="middle">18px</text>
+  <rect x="248" y="462" width="42" height="19" rx="5" fill="#f3f5f6" stroke="#c4ccd4"/>
+  <text class="chip-text" x="269" y="475" text-anchor="middle">20px</text>
+
+  <!-- RIGHT: this site's own spacing values -->
+  <rect class="panel" x="478" y="40" width="458" height="470" rx="12"/>
+  <text class="label" x="502" y="68">THIS SITE&#8217;S STYLESHEETS</text>
+  <text class="body" x="502" y="88">literal margin, padding and gap values in src/styles</text>
+
+  <text class="sub" x="554" y="114" text-anchor="end">REM VALUE</text>
+  <text class="sub" x="912" y="114" text-anchor="end">DECLARATIONS</text>
+  <line x1="502" y1="124" x2="912" y2="124" stroke="#c4ccd4" stroke-width="1"/>
+
+  <text class="bar-label" x="554" y="140" text-anchor="end">1.00rem</text>
+  <rect x="566" y="131" width="300" height="11" fill="#1b3cff"/>
+  <text class="bar-count" x="912" y="140" text-anchor="end">59</text>
+
+  <text class="bar-label" x="554" y="162" text-anchor="end">0.80rem</text>
+  <rect x="566" y="153" width="193" height="11" fill="#1b3cff"/>
+  <text class="bar-count" x="912" y="162" text-anchor="end">38</text>
+
+  <text class="bar-label" x="554" y="184" text-anchor="end">0.70rem</text>
+  <rect x="566" y="175" width="188" height="11" fill="#1b3cff"/>
+  <text class="bar-count" x="912" y="184" text-anchor="end">37</text>
+
+  <text class="bar-label" x="554" y="206" text-anchor="end">0.45rem</text>
+  <rect x="566" y="197" width="168" height="11" fill="#1b3cff"/>
+  <text class="bar-count" x="912" y="206" text-anchor="end">33</text>
+
+  <text class="bar-label" x="554" y="228" text-anchor="end">0.50rem</text>
+  <rect x="566" y="219" width="168" height="11" fill="#1b3cff"/>
+  <text class="bar-count" x="912" y="228" text-anchor="end">33</text>
+
+  <text class="bar-label" x="554" y="250" text-anchor="end">0.55rem</text>
+  <rect x="566" y="241" width="147" height="11" fill="#1b3cff"/>
+  <text class="bar-count" x="912" y="250" text-anchor="end">29</text>
+
+  <text class="bar-label" x="554" y="272" text-anchor="end">0.30rem</text>
+  <rect x="566" y="263" width="142" height="11" fill="#1b3cff"/>
+  <text class="bar-count" x="912" y="272" text-anchor="end">28</text>
+
+  <text class="bar-label" x="554" y="294" text-anchor="end">0.90rem</text>
+  <rect x="566" y="285" width="132" height="11" fill="#1b3cff"/>
+  <text class="bar-count" x="912" y="294" text-anchor="end">26</text>
+
+  <text class="bar-label" x="554" y="316" text-anchor="end">0.35rem</text>
+  <rect x="566" y="307" width="127" height="11" fill="#8c97a3"/>
+  <text class="bar-count" x="912" y="316" text-anchor="end">25</text>
+
+  <text class="bar-label" x="554" y="338" text-anchor="end">0.40rem</text>
+  <rect x="566" y="329" width="117" height="11" fill="#8c97a3"/>
+  <text class="bar-count" x="912" y="338" text-anchor="end">23</text>
+
+  <line x1="502" y1="356" x2="912" y2="356" stroke="#c4ccd4" stroke-width="1"/>
+
+  <text class="head" x="502" y="380">Eight values cover 283 of 538 numbers.</text>
+  <text class="body" x="502" y="400">47 more distinct values. 20 of them appear in</text>
+  <text class="body" x="502" y="416">exactly one declaration, and nobody named them.</text>
+
+  <rect x="502" y="424" width="132" height="26" rx="7" fill="#e4ff3d"/>
+  <text class="chip-text" x="568" y="441" text-anchor="middle" font-weight="600">20 VALUES USED ONCE</text>
+
+  <line x1="502" y1="464" x2="912" y2="464" stroke="#c4ccd4" stroke-width="1"/>
+  <text class="sub" x="502" y="484">Counted from src/styles/*.css on 3 December 2026.</text>
+</svg>

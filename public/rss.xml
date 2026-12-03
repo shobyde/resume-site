@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Color Is a Lookup, Spacing Is a Rule</title>
+      <link>https://shobyde.com/posts/2026-12-03-color-is-a-lookup-spacing-is-a-rule/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-03-color-is-a-lookup-spacing-is-a-rule/</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Tokens fixed Claude Design&#x27;s colors and left its spacing alone, and the same gap is sitting in my own stylesheets.</description>
+    </item>
     <item>
       <title>Whittle 9B Fits in 2.47 GB and Needs a Fork</title>
       <link>https://shobyde.com/posts/2026-12-02-whittle-9b-fits-in-2-47-gb-and-needs-a-fork/</link>
@@ -318,14 +326,6 @@
       <pubDate>Thu, 05 Nov 2026 08:00:00 -0700</pubDate>
       <category>dev</category>
       <description>TinyWebUI is a drop-in chat frontend for local models that ships as an npx command instead of a full Open WebUI stack. The interesting part is not that it exists. It is that the frontend stopped being the hard part.</description>
-    </item>
-    <item>
-      <title>On-Demand Agent UI Is a Sandbox Problem, Not a Rendering One</title>
-      <link>https://shobyde.com/posts/2026-11-04-on-demand-agent-ui-is-a-sandbox-problem-not-a-rendering-one/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-04-on-demand-agent-ui-is-a-sandbox-problem-not-a-rendering-one/</guid>
-      <pubDate>Wed, 04 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>On-demand agent UI is a sandbox problem, not a rendering one. CopilotKit&#x27;s Open Intelligent UI lets an agent build charts, maps, calculators, games, and 3D scenes on demand inside your own app, streaming while it generates, with the code running in a sandboxed iframe. The generation is the easy part to demo. The boundary is the part that ships.</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-03-color-is-a-lookup-spacing-is-a-rule",
+    "date": "2026-12-03",
+    "title": "Color Is a Lookup, Spacing Is a Rule",
+    "tag": "ui-direction",
+    "excerpt": "Tokens fixed Claude Design's colors and left its spacing alone, and the same gap is sitting in my own stylesheets.",
+    "words": 409,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-02-whittle-9b-fits-in-2-47-gb-and-needs-a-fork",
     "date": "2026-12-02",
     "title": "Whittle 9B Fits in 2.47 GB and Needs a Fork",
