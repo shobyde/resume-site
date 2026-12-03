@@ -15,7 +15,7 @@ const { knowledge, answers } = createAssistantKnowledge({ posts: postList });
 
 // The page the panel would read; contact details live only in the DOM.
 const PAGE =
-  'Contact. Email contact@shobyde.com or find him at https://www.linkedin.com/in/sho-byde-556954138/. ' +
+  'Contact. Email inquiry@shobyde.com or find him at https://www.linkedin.com/in/sho-byde-556954138/. ' +
   DATA.projects.map((project) => project.summary).join(' ');
 
 export { answers };
@@ -54,7 +54,7 @@ const handlers = {
     posts: postList.length,
     newest: postList.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)))[0]?.title,
   }),
-  'contact.copy_email': async () => ({ copied: 'contact@shobyde.com' }),
+  'contact.copy_email': async () => ({ copied: 'inquiry@shobyde.com' }),
   'contact.open_linkedin': async () => ({ opened: 'https://www.linkedin.com/in/sho-byde-556954138/' }),
   'github.activity': async (args = {}) => {
     const requested = args.repo || 'all';

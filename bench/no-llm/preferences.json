@@ -91,7 +91,7 @@
       "id": "p14",
       "session": ["keep it short"],
       "q": "what is his email",
-      "expect": { "register": "terse", "must": ["contact@shobyde.com"], "sentences": [1, 2] }
+      "expect": { "register": "terse", "must": ["inquiry@shobyde.com"], "sentences": [1, 2] }
     },
     {
       "id": "p15",

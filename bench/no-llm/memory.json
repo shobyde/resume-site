@@ -86,7 +86,7 @@
       "turns": ["which projects use python", "what is his email"],
       "tasks": [
         { "id": "c1", "at": 1, "kind": "coverage-query", "expect": { "coverageQuery": false } },
-        { "id": "c2", "at": 1, "kind": "answer-names", "expect": { "names": "contact@shobyde.com" } }
+        { "id": "c2", "at": 1, "kind": "answer-names", "expect": { "names": "inquiry@shobyde.com" } }
       ]
     }
   ]

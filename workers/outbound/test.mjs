@@ -60,7 +60,7 @@ async function run() {
   const rejected = [
     { l: 'https://shobyde.com/posts/y/' },
     { l: 'https://www.shobyde.com/x' },
-    { l: 'mailto:contact@shobyde.com' },
+    { l: 'mailto:inquiry@shobyde.com' },
     { l: 'javascript:alert(1)' },
     { l: 'not a url' },
     {},

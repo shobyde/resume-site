@@ -242,7 +242,7 @@ async function runNaive(task) {
   else if (/\b(blog|log|writing)\b/.test(say)) await evaluate(`location.hash='#blog'`);
   else if (/boaz/.test(say)) await evaluate(`location.href='/boaz/'`);
   else if (/newest|latest/.test(say)) await evaluate(`location.href='/posts/'`);
-  else if (/email/.test(say)) await evaluate(`navigator.clipboard.writeText('contact@shobyde.com')`);
+  else if (/email/.test(say)) await evaluate(`navigator.clipboard.writeText('inquiry@shobyde.com')`);
   else if (/resume|print/.test(say)) await evaluate(`window.print()`);
   else await evaluate(`(()=>{const i=document.querySelector('.agent__input');
     if(!i) return; i.value=${JSON.stringify(task.say)}; i.dispatchEvent(new Event('input',{bubbles:true}));
