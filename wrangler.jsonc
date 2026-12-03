@@ -3,6 +3,16 @@
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "single-page-application"
-  }
+    "not_found_handling": "single-page-application",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/circlosion/beta"
+    ]
+  },
+  "main": "workers/circlosion-beta.js",
+  "d1_databases": [
+    {
+      "binding": "CIRCLOSION_BETA"
+    }
+  ]
 }

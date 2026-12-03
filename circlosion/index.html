@@ -26,8 +26,16 @@
       <p class="tagline">Spin your phone.<br><em>Break the ring.</em></p>
       <p class="description">Turn your phone or swipe to spin the arena. Your paddle stays at the bottom of the screen. Catch the ball, split it in two, and break every ring.</p>
       <div id="beta" class="beta">
-        <a class="cta" href="mailto:shobyde@gmail.com?subject=Circlosion%20Android%20beta&amp;body=I%27d%20like%20to%20join%20the%20Circlosion%20Android%20beta.">Sign up for beta access</a>
-        <p>Opens an email draft to request an invite.</p>
+        <form id="beta-form" action="/api/circlosion/beta" method="post">
+          <label for="beta-email">Email address</label>
+          <div class="signup-fields">
+            <input id="beta-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="beta-note">
+            <button type="submit" class="cta">Sign up for beta access</button>
+          </div>
+          <div hidden><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+          <p id="beta-note">Your email is used to send your Circlosion beta invite.</p>
+          <p id="beta-status" role="status"></p>
+        </form>
       </div>
     </section>
     <figure class="trailer">
@@ -39,5 +47,6 @@
       <figcaption>Gameplay teaser · 15 seconds</figcaption>
     </figure>
   </main>
+  <script type="module" src="./signup.js"></script>
 </body>
 </html>

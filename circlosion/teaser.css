@@ -92,3 +92,24 @@ figcaption { margin-top: .8rem; text-align: center; color: var(--muted); }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .trailer { margin-inline: 0; }
 }
+.beta label { display: block; margin-bottom: .4rem; font-weight: 750; }
+.signup-fields { display: flex; flex-wrap: wrap; gap: .5rem; }
+.signup-fields input {
+  min-width: 0;
+  flex: 1 1 12rem;
+  padding: .75rem;
+  font: inherit;
+  color: inherit;
+  background: #111b21;
+  border: 1px solid #78949e;
+}
+.signup-fields button {
+  border: 0;
+  font: inherit;
+  font-weight: 850;
+  cursor: pointer;
+}
+.signup-fields button:disabled { cursor: wait; opacity: .75; }
+.signup-fields :focus-visible { outline: 3px solid var(--ice); outline-offset: 3px; }
+.beta #beta-status { color: var(--ice); }
+#beta-status:empty { margin: 0; }
