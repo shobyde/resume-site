@@ -141,7 +141,7 @@ async function run(system) {
     // same question twice: a real system must not wobble
     const again = await system.answer({ question: probe.questions[0], intent: probe.intent, facts });
     const fidelityHits = answers.filter(({ text }) => must.every((needle) => norm(text).includes(norm(needle))));
-    // Mask the facts themselves: two answers sharing "shobyde@gmail.com" are not
+    // Mask the facts themselves: two answers sharing "contact@shobyde.com" are not
     // templated, they are correct. What is compared is the words around them.
     const mask = (text) => must.reduce((out, needle) => out.split(needle).join('{fact}'), text);
     const sims = [];

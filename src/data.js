@@ -206,7 +206,8 @@ export const DATA = {
     { group: 'Other', tags: ['Game Dev (C++ physics)', 'IMS/SMS compliance', 'Client-facing apps'] },
   ],
   contact: {
-    email: 'shobyde@gmail.com',
+    email: 'contact@shobyde.com',
+    inquiryEmail: 'inquiry@shobyde.com',
     linkedin: 'https://www.linkedin.com/in/sho-byde-556954138/',
   },
 };

@@ -13,7 +13,7 @@ export async function loadFacts() {
     data: DATA,
     name: DATA.hero.name,
     role: strip(DATA.hero.role),
-    email: 'shobyde@gmail.com',
+    email: 'contact@shobyde.com',
     linkedin: 'https://www.linkedin.com/in/sho-byde-556954138/',
     projects: DATA.projects.map((project) => ({
       title: project.title,

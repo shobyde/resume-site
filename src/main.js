@@ -384,6 +384,7 @@ function buildPage() {
             </div>
             <dl class="contact__table" aria-label="Contact details">
               <div class="contact__row"><dt>Email</dt><dd><a href="mailto:${DATA.contact.email}">${DATA.contact.email}</a></dd></div>
+              <div class="contact__row"><dt>Work inquiries</dt><dd><a href="mailto:${DATA.contact.inquiryEmail}">${DATA.contact.inquiryEmail}</a></dd></div>
               <div class="contact__row"><dt>LinkedIn</dt><dd><a href="${DATA.contact.linkedin}" target="_blank" rel="noopener">in/sho-byde</a></dd></div>
               <div class="contact__row"><dt>Based</dt><dd>Pacific Northwest</dd></div>
               <div class="contact__row"><dt>Status</dt><dd>Open to conversations</dd></div>
