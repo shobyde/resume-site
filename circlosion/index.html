@@ -42,10 +42,13 @@
       <figure class="hero-art">
         <div class="orbit-stage">
           <div class="orbital-track" aria-hidden="true"></div>
-          <img class="arena" src="./arena.webp" alt="Armored orange brick rings surround a glowing blue paddle and ball" width="752" height="752" fetchpriority="high">
+          <video id="arena-loop" class="arena" muted loop playsinline preload="none" poster="./arena.webp" width="720" height="720" aria-hidden="true"></video>
           <div class="orbital-halo" aria-hidden="true"></div>
         </div>
-        <figcaption>Boss arena / Gameplay capture</figcaption>
+        <figcaption>
+          <span>The paddle sweeps the rim to return the ball.</span>
+          <button type="button" id="arena-motion" aria-controls="arena-loop" hidden>Play arena animation</button>
+        </figcaption>
       </figure>
     </section>
 

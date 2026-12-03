@@ -76,11 +76,12 @@ h2 em, .feature h3 em { color: var(--cobalt); font-style: normal; }
 .play-symbol { display: inline-block; width: .7em; height: .8em; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
 .hero-art { min-width: 0; text-align: center; }
 .orbit-stage { display: grid; place-items: center; position: relative; width: min(100%, 35rem); aspect-ratio: 1; margin-inline: auto; isolation: isolate; overflow: clip; }
-.arena { width: 80%; height: auto; border-radius: 50%; border: 1px solid var(--line-strong); }
+video.arena { display: block; width: 80%; height: auto; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--line-strong); }
 .orbital-track, .orbital-halo { position: absolute; pointer-events: none; border-radius: 50%; }
 .orbital-track { inset: 4%; border: 1px solid var(--line-strong); }
 .orbital-halo { inset: 0; border: 1px solid var(--line); z-index: -1; }
 .hero-art figcaption { margin-top: 1.2rem; color: var(--dim); font-size: .9rem; }
+#arena-motion { display: block; min-height: 44px; margin: 0 auto; border: 0; background: transparent; color: var(--cobalt-deep); cursor: pointer; font: 500 .82rem var(--mono); text-decoration: underline; text-underline-offset: .25em; }
 .cinema { color: var(--ink-fg); background: var(--ink-bg); }
 .cinema-inner { display: grid; grid-template-columns: 1fr .8fr; align-items: center; gap: clamp(2rem, 8vw, 8rem); padding-block: clamp(3rem, 7vw, 6.5rem); }
 .cinema h2 { max-width: 10ch; }
@@ -102,7 +103,7 @@ video { width: 100%; height: auto; display: block; aspect-ratio: 9 / 16; border:
 .in-view .is-roll .model-paddle { animation: roll-demo 3.1s ease-in-out both; }
 .in-view .is-swipe .model-ring { animation: swipe-demo 3.1s ease-out both; }
 .feature { display: grid; grid-template-columns: minmax(0,.75fr) minmax(0,1fr); align-items: center; gap: clamp(1.5rem,7vw,7rem); border-top: 1px solid var(--line); margin-top: clamp(1.5rem,5vw,4rem); padding-top: clamp(2rem,5vw,4.5rem); }
-.feature img { width: min(100%, 24rem); border-radius: 50%; }
+.feature img { width: min(100%, 24rem); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
 .beta { background: var(--acid); border-block: 1px solid var(--ink); }
 .beta .eyebrow, .beta h2 em, .beta #beta-status { color: var(--ink); }
 .beta-inner { display: grid; grid-template-columns: .85fr 1fr; align-items: center; gap: clamp(1rem, 4vw, 4rem); padding-block: clamp(2.8rem,7vw,5.5rem); }

@@ -1,3 +1,5 @@
+import arenaLoopUrl from './arena-loop.mp4';
+
 const form = document.querySelector('#beta-form');
 const button = form.querySelector('button');
 const status = document.querySelector('#beta-status');
@@ -34,7 +36,30 @@ trailerButton.addEventListener('click', () => {
 trailer.addEventListener('play', () => { trailerButton.hidden = true; });
 trailer.addEventListener('pause', () => { trailerButton.hidden = false; });
 
-if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+const arena = document.querySelector('#arena-loop');
+const arenaButton = document.querySelector('#arena-motion');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+function playArena() {
+  if (!arena.hasAttribute('src')) arena.src = arenaLoopUrl;
+  arena.play().catch(() => {
+    // The poster remains visible if the browser blocks automatic playback.
+  });
+}
+
+arenaButton.hidden = false;
+arenaButton.addEventListener('click', () => {
+  if (arena.paused) playArena();
+  else arena.pause();
+});
+arena.addEventListener('play', () => { arenaButton.textContent = 'Pause arena animation'; });
+arena.addEventListener('pause', () => { arenaButton.textContent = 'Play arena animation'; });
+reducedMotion.addEventListener('change', (event) => {
+  if (event.matches) arena.pause();
+});
+
+if (!reducedMotion.matches) {
+  playArena();
   const cards = document.querySelector('.guide-grid');
   const observer = new IntersectionObserver(([entry]) => {
     if (entry.isIntersecting) {
