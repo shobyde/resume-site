@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Circlosion | Android Beta</title>
   <meta name="description" content="Turn your phone or swipe to catch the ball in Circlosion, a circular brick breaker for Android.">
-  <meta name="theme-color" content="#f4ede1">
+  <meta name="theme-color" content="#e9edf0">
   <meta property="og:title" content="Circlosion | Android Beta">
   <meta property="og:description" content="Turn your phone. Catch the ball. Break every ring.">
   <meta property="og:url" content="https://shobyde.com/circlosion/">
@@ -13,24 +13,26 @@
   <link rel="icon" href="./icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./teaser.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead shell">
-    <a class="wordmark" href="/circlosion/" aria-label="Circlosion home"><img src="./icon.png" alt="" width="42" height="42"> Circlosion</a>
-    <nav aria-label="Page">
-      <a class="nav-link" href="#how-to-play">How to play</a>
-      <a class="button button-small" href="#beta">Join the Android beta</a>
-    </nav>
+  <header class="masthead">
+    <div class="masthead-inner shell">
+      <a class="wordmark" href="/circlosion/" aria-label="Circlosion home"><img src="./icon.png" alt="" width="42" height="42"> Circlosion</a>
+      <nav aria-label="Page">
+        <a class="nav-link" href="#how-to-play">How to play</a>
+        <a class="button button-small" href="#beta">Join the Android beta</a>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
     <section class="hero shell" aria-labelledby="title">
       <div class="hero-copy">
         <p class="eyebrow">A circular brick breaker for Android</p>
-        <h1 id="title">Turn your phone.<br><em>Break the ring.</em></h1>
+        <h1 id="title">Turn your phone.<br><span class="hero-mark">Break the ring.</span></h1>
         <p class="lede">The paddle is your only wall. Roll your phone or swipe to catch the ball before it escapes, then send it back through the bricks.</p>
         <div class="actions">
           <a class="button" href="#beta">Sign up for beta access</a>
@@ -39,18 +41,18 @@
       </div>
       <figure class="hero-art">
         <div class="orbit-stage">
-          <div class="orbital-track" aria-hidden="true"><i></i></div>
+          <div class="orbital-track" aria-hidden="true"></div>
           <img class="arena" src="./arena.webp" alt="Armored orange brick rings surround a glowing blue paddle and ball" width="752" height="752" fetchpriority="high">
           <div class="orbital-halo" aria-hidden="true"></div>
         </div>
-        <figcaption>Boss arena · Captured in game</figcaption>
+        <figcaption>Boss arena / Gameplay capture</figcaption>
       </figure>
     </section>
 
     <section class="cinema" id="trailer" aria-labelledby="trailer-title">
       <div class="cinema-inner shell">
         <div class="cinema-copy">
-          <p class="eyebrow">Gameplay trailer · 18 seconds</p>
+          <p class="eyebrow">Gameplay trailer / 18 seconds</p>
           <h2 id="trailer-title">See the ring <em>in motion.</em></h2>
           <p class="lede">Watch a full phone turn, a swipe, and a late-game boss rally. The arena may be round, but only the paddle can save you.</p>
           <button type="button" class="button button-light" id="play-trailer" hidden><span class="play-symbol" aria-hidden="true"></span> Play trailer</button>

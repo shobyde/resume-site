@@ -3,7 +3,7 @@
 The resume site is a cold working record: graphite canvas, ink, cobalt
 interaction, one acid highlight, Archivo and IBM Plex Mono. These pages are
 generated as standalone HTML, so the tokens live here and are mirrored in
-src/styles/main.css.
+src/styles/tokens.css.
 """
 
 FONT_LINK = (

@@ -1,0 +1,27 @@
+:root {
+  --canvas: #e9edf0;
+  --canvas-2: #f3f5f6;
+  --surface: #fbfcfc;
+  --ink: #0b1220;
+  --ink-2: #1b2635;
+  --dim: #46515f;
+  --mute: #5f6a76;
+  --line: #c4ccd4;
+  --line-strong: #8c97a3;
+  --cobalt: #1b3cff;
+  --cobalt-deep: #0d27c7;
+  --acid: #e4ff3d;
+  --acid-deep: #c6e600;
+  --ink-bg: #0b1220;
+  --ink-fg: #f4f6f7;
+  --ink-dim: #a9b4c1;
+  --on-ink-acid: #e4ff3d;
+
+  --display: 'Archivo', 'Arial Narrow', system-ui, sans-serif;
+  --sans: 'Archivo', system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  --rail: 236px;
+  --gutter: clamp(1.15rem, 3.2vw, 2.8rem);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

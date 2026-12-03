@@ -5,7 +5,7 @@ this document and the code disagree, treat the document as the decision and the
 code as an unfinished ticket, unless a section explicitly marks the doc as
 pending.
 
-Values are defined in `src/styles/main.css` `:root`. The generated reading pages
+Values are defined in `src/styles/tokens.css`. The generated reading pages
 mirror those tokens in `scripts/reading_theme.py`; change both together.
 
 ## 1. Identity
