@@ -4,33 +4,102 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Circlosion | Android Beta</title>
-  <meta name="description" content="Spin your phone or swipe to catch the ball in Circlosion, a circular brick breaker for Android.">
-  <meta name="theme-color" content="#0a1014">
+  <meta name="description" content="Turn your phone or swipe to catch the ball in Circlosion, a circular brick breaker for Android.">
+  <meta name="theme-color" content="#f4ede1">
   <meta property="og:title" content="Circlosion | Android Beta">
-  <meta property="og:description" content="Spin your phone. Catch the ball. Break every ring.">
+  <meta property="og:description" content="Turn your phone. Catch the ball. Break every ring.">
   <meta property="og:url" content="https://shobyde.com/circlosion/">
   <link rel="canonical" href="https://shobyde.com/circlosion/">
   <link rel="icon" href="./icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./teaser.css">
 </head>
 <body>
-  <header class="masthead">
-    <a href="/">Sho Byde</a>
-    <a href="#beta">Android beta</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead shell">
+    <a class="wordmark" href="/circlosion/" aria-label="Circlosion home"><img src="./icon.png" alt="" width="42" height="42"> Circlosion</a>
+    <nav aria-label="Page">
+      <a class="nav-link" href="#how-to-play">How to play</a>
+      <a class="button button-small" href="#beta">Join the Android beta</a>
+    </nav>
   </header>
-  <main class="hero">
-    <section class="pitch" aria-labelledby="title">
-      <img class="mark" src="./icon.png" alt="" width="104" height="104">
-      <p class="eyebrow">Circular breakout for Android</p>
-      <h1 id="title">Circlosion</h1>
-      <p class="tagline">Spin your phone.<br><em>Break every ring.</em></p>
-      <p class="description">Roll your phone or swipe to steer. Catch the ball before it escapes, unleash multiball, and take on armored boss rings.</p>
-      <div id="beta" class="beta">
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">A circular brick breaker for Android</p>
+        <h1 id="title">Turn your phone.<br><em>Break the ring.</em></h1>
+        <p class="lede">The paddle is your only wall. Roll your phone or swipe to catch the ball before it escapes, then send it back through the bricks.</p>
+        <div class="actions">
+          <a class="button" href="#beta">Sign up for beta access</a>
+          <a class="text-link" href="#trailer"><span class="play-symbol" aria-hidden="true"></span> Watch the trailer</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <div class="orbit-stage">
+          <div class="orbital-track" aria-hidden="true"><i></i></div>
+          <img class="arena" src="./arena.webp" alt="Armored orange brick rings surround a glowing blue paddle and ball" width="752" height="752" fetchpriority="high">
+          <div class="orbital-halo" aria-hidden="true"></div>
+        </div>
+        <figcaption>Boss arena · Captured in game</figcaption>
+      </figure>
+    </section>
+
+    <section class="cinema" id="trailer" aria-labelledby="trailer-title">
+      <div class="cinema-inner shell">
+        <div class="cinema-copy">
+          <p class="eyebrow">Gameplay trailer · 18 seconds</p>
+          <h2 id="trailer-title">See the ring <em>in motion.</em></h2>
+          <p class="lede">Watch a full phone turn, a swipe, and a late-game boss rally. The arena may be round, but only the paddle can save you.</p>
+          <button type="button" class="button button-light" id="play-trailer" hidden><span class="play-symbol" aria-hidden="true"></span> Play trailer</button>
+        </div>
+        <figure class="trailer">
+          <video id="gameplay-video" controls playsinline preload="metadata" poster="./poster.webp" width="1080" height="1920" aria-label="Circlosion beta trailer">
+            <source src="./circlosion-beta-teaser.mp4" type="video/mp4">
+            <track kind="captions" src="./teaser.en.vtt?no-inline" srclang="en" label="English">
+            <a href="./circlosion-beta-teaser.mp4">Download the Circlosion trailer</a>
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <section id="how-to-play" class="guide shell" aria-labelledby="guide-title">
+      <p class="eyebrow">How to play</p>
+      <h2 id="guide-title">One paddle. <em>Two ways to steer.</em></h2>
+      <div class="guide-grid">
+        <article class="control-card">
+          <div class="control-model is-roll" aria-hidden="true"><div class="model-ring"></div><div class="model-paddle"></div><div class="model-ball"></div></div>
+          <div><h3>Roll your phone</h3><p>Hold your phone upright and turn it to move the paddle around the rim. Line up the catch as the ball comes back out.</p></div>
+        </article>
+        <article class="control-card">
+          <div class="control-model is-swipe" aria-hidden="true"><div class="model-ring"></div><div class="model-paddle"></div><div class="model-ball"></div></div>
+          <div><h3>Swipe to steer</h3><p>Drag left or right to turn the arena under the paddle. Flick to keep the ring moving after you lift your finger.</p></div>
+        </article>
+      </div>
+      <article class="feature">
+        <img src="./multiball.webp" loading="lazy" width="752" height="752" alt="Two balls in play between the paddle and a partially broken brick ring">
+        <div>
+          <p class="eyebrow">Multiball and boss rings</p>
+          <h3>Keep both <em>in play.</em></h3>
+          <p class="lede">A split pod puts two balls in flight. Keep the rally going as the rings stack up and armored bosses close in.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="beta" id="beta" aria-labelledby="beta-title">
+      <div class="beta-inner shell">
+        <div>
+          <p class="eyebrow">Android beta</p>
+          <h2 id="beta-title">Play <em>Circlosion.</em></h2>
+          <p class="lede">Leave your email to request a beta invite.</p>
+        </div>
         <form id="beta-form" action="/api/circlosion/beta" method="post">
           <label for="beta-email">Email address</label>
           <div class="signup-fields">
-            <input id="beta-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="beta-note">
-            <button type="submit" class="cta">Sign up for beta access</button>
+            <input id="beta-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="beta-note" placeholder="you@example.com">
+            <button type="submit" class="button">Sign up for beta access</button>
           </div>
           <div hidden><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
           <p id="beta-note">Your email is used to send your Circlosion beta invite.</p>
@@ -38,15 +107,12 @@
         </form>
       </div>
     </section>
-    <figure class="trailer">
-      <video controls playsinline preload="metadata" poster="./poster.webp" width="1080" height="1920" aria-label="Circlosion beta teaser">
-        <source src="./circlosion-beta-teaser.mp4" type="video/mp4">
-        <track kind="captions" src="./teaser.en.vtt?no-inline" srclang="en" label="English">
-        <a href="./circlosion-beta-teaser.mp4">Download the Circlosion teaser</a>
-      </video>
-      <figcaption>Gameplay teaser · 18 seconds</figcaption>
-    </figure>
   </main>
+
+  <footer class="footer shell">
+    <a class="wordmark" href="/circlosion/"><img src="./icon.png" alt="" width="36" height="36"> Circlosion</a>
+    <a href="/">A game by Sho Byde</a>
+  </footer>
   <script type="module" src="./signup.js"></script>
 </body>
 </html>
