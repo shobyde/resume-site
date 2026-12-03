@@ -1,0 +1,94 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #f5eddf;
+  background: #0a1014;
+  --ice: #a6e4ef;
+  --ember: #f6ad66;
+  --muted: #bdc8cb;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-width: 0;
+  min-height: 100svh;
+  background: radial-gradient(ellipse at 76% 45%, #19272d 0%, #0a1014 59%);
+}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--ice); outline-offset: 5px; }
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 1.4rem clamp(1.25rem, 5vw, 3.5rem);
+  border-bottom: 1px solid #2c3f49;
+}
+.masthead a { color: var(--ice); text-underline-offset: .3em; }
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 6rem);
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 5rem) clamp(1.25rem, 5vw, 3.5rem);
+}
+.mark { display: block; object-fit: contain; margin: 0 0 1rem -.8rem; }
+.eyebrow, figcaption {
+  color: var(--ice);
+  font: .875rem/1.5 ui-monospace, monospace;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+h1 {
+  margin: .15em 0 .3em;
+  font-size: clamp(2.55rem, 7.8vw, 6.85rem);
+  line-height: .95;
+  letter-spacing: -.075em;
+  text-transform: uppercase;
+  font-weight: 950;
+  font-style: italic;
+}
+.tagline {
+  margin: 0;
+  font-size: clamp(1.65rem, 4vw, 3rem);
+  line-height: 1;
+  letter-spacing: -.045em;
+  font-weight: 850;
+}
+.tagline em { color: var(--ember); }
+.description {
+  max-width: 36ch;
+  margin: 1.25rem 0 1.6rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.cta {
+  display: inline-block;
+  padding: .85rem 1.2rem;
+  background: var(--ember);
+  color: #161c20;
+  font-weight: 850;
+  text-decoration: none;
+}
+.cta:hover { background: #ffd29f; }
+.beta p { margin: .6rem 0 0; color: var(--muted); font-size: .875rem; }
+.trailer { width: min(100%, 24rem); min-width: 0; margin: 0 auto; }
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  background: #0a1014;
+  border: 1px solid #46606a;
+  border-radius: 1.1rem;
+  box-shadow: 0 1rem 3rem #05090b;
+}
+figcaption { margin-top: .8rem; text-align: center; color: var(--muted); }
+@media (max-width: 48rem) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .trailer { margin-inline: 0; }
+}

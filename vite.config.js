@@ -36,6 +36,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
+        circlosion: resolve(__dirname, 'circlosion/index.html'),
         // The conversation page. The landing record opens it with ?q=...
         thread: resolve(__dirname, 'thread/index.html'),
         // The boaz page runs the engine live, so it is a Vite entry
