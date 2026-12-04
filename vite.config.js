@@ -56,6 +56,12 @@ export default defineConfig({
         // The index of the exhibits. A Vite entry, not public/: public/ is
         // generated, so anything hand-written there never reaches the build.
         labs: resolve(__dirname, 'labs/index.html'),
+        // Circlosion's legal pages, next to the landing page above. They share
+        // circlosion/legal.css, carry no JavaScript, and exist because Google Play
+        // needs a public privacy policy URL and the app needs somewhere to point.
+        'circlosion-privacy': resolve(__dirname, 'circlosion/privacy/index.html'),
+        'circlosion-terms': resolve(__dirname, 'circlosion/terms/index.html'),
+        'circlosion-support': resolve(__dirname, 'circlosion/support/index.html'),
       },
     },
   },

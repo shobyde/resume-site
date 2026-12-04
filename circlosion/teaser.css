@@ -115,6 +115,13 @@ video { width: 100%; height: auto; display: block; aspect-ratio: 9 / 16; border:
 #beta-status:empty { margin: 0; }
 .footer { padding-block: 1.4rem; }
 .footer > a:last-child { color: var(--dim); }
+/* The legal pages have to be reachable from here: the Play listing points at them. */
+.footer-legal { display: flex; flex-wrap: wrap; gap: .5rem clamp(.9rem, 2.4vw, 1.7rem); }
+.footer-legal a {
+  font: 500 .72rem var(--mono); text-transform: uppercase; letter-spacing: .04em;
+  color: var(--dim); text-decoration: none; text-underline-offset: .28em;
+}
+.footer-legal a:hover { color: var(--ink); text-decoration: underline; }
 @keyframes roll-demo { 0%, 100% { transform: rotate(0); } 52% { transform: rotate(110deg); } }
 @keyframes swipe-demo { from { transform: rotate(0); } to { transform: rotate(-135deg); } }
 @media (max-width: 53rem) {
@@ -130,6 +137,9 @@ video { width: 100%; height: auto; display: block; aspect-ratio: 9 / 16; border:
   .wordmark { font-size: 1rem; }
   .button-small { font-size: .7rem; }
   .feature img { width: min(83%, 19rem); }
+  /* Three footer items cannot share one row on a phone. Policies get their own. */
+  .footer { flex-wrap: wrap; gap: .7rem 1.2rem; }
+  .footer-legal { order: 3; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }

@@ -258,6 +258,8 @@ def main() -> None:
     sitemap.append(f"<url><loc>{SITE}/</loc><lastmod>{latest}</lastmod></url>")
     sitemap.append(f"<url><loc>{SITE}/archive/</loc><lastmod>{latest}</lastmod></url>")
     sitemap.append(f"<url><loc>{SITE}/boaz/</loc><lastmod>{latest}</lastmod></url>")
+    for page in ("circlosion", "circlosion/privacy", "circlosion/terms", "circlosion/support"):
+        sitemap.append(f"<url><loc>{SITE}/{page}/</loc><lastmod>{latest}</lastmod></url>")
     for slug, dt in urls:
         sitemap.append(f"<url><loc>{SITE}/posts/{slug}/</loc><lastmod>{dt}</lastmod></url>")
     sitemap.append("</urlset>")
@@ -302,7 +304,7 @@ def main() -> None:
     )
     (OUT / "rss.xml").write_text(rss, encoding="utf-8")
 
-    print(json.dumps({"static_pages": built, "sitemap_urls": len(urls) + 3, "feed_items": min(len(feed), 40)}))
+    print(json.dumps({"static_pages": built, "sitemap_urls": len(urls) + 3 + 4, "feed_items": min(len(feed), 40)}))
 
 
 if __name__ == "__main__":

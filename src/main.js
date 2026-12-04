@@ -403,8 +403,8 @@ function buildPage() {
             <a href="/boaz/">Boaz</a>
             <a href="/archive/">Writing archive</a>
             <a href="/labs/">Labs</a>
-            <a href="/circlosion/">Circlosion</a>
             <a href="/thread/">Thread</a>
+            <a href="/circlosion/">Circlosion</a>
             <a href="https://github.com/shobyde">GitHub</a>
           </nav>
           <div class="footer__meta">
