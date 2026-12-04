@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Voice Agents Break Where the Record Gets Written</title>
+      <link>https://shobyde.com/posts/2026-12-04-voice-agents-break-where-the-record-gets-written/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-04-voice-agents-break-where-the-record-gets-written/</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Across 213 voice-agent scenarios in nine languages, every system scored lower outside English and the errors clustered in the record.</description>
+    </item>
     <item>
       <title>Color Is a Lookup, Spacing Is a Rule</title>
       <link>https://shobyde.com/posts/2026-12-03-color-is-a-lookup-spacing-is-a-rule/</link>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 06 Nov 2026 08:00:00 -0700</pubDate>
       <category>dev</category>
       <description>An HN thread on running your own LLM proxy makes a point most agent stacks skip: the harness between you and the model is the real data boundary.</description>
-    </item>
-    <item>
-      <title>A thin chat frontend is a sign of maturity, not a shortcut</title>
-      <link>https://shobyde.com/posts/2026-11-05-a-thin-chat-frontend-is-a-sign-of-maturity-not-a-shortcut/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-05-a-thin-chat-frontend-is-a-sign-of-maturity-not-a-shortcut/</guid>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 -0700</pubDate>
-      <category>dev</category>
-      <description>TinyWebUI is a drop-in chat frontend for local models that ships as an npx command instead of a full Open WebUI stack. The interesting part is not that it exists. It is that the frontend stopped being the hard part.</description>
     </item>
   </channel>
 </rss>
