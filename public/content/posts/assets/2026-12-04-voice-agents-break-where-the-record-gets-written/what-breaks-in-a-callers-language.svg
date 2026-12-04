@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">What breaks in a caller's language, and what it costs</title>
+  <desc id="figDesc">Top panel: three language-specific failure classes from ServiceNow's EVA-Multilingual voice-agent benchmark, each with the metric it damages. In Japanese the letter Q and the digit 9 are both read kyuu, so a caller who spells a diagnostic code and marks each character as a letter or a digit has the agent write the digit, damaging task completion and conversation progression. A French agent configured with a female speaking persona answers in the masculine, damaging faithfulness. A caller spells the name Datadog in Hindi letter names and the conversion to a Latin-script field adds an extra I, so the lookup fails, damaging task completion and faithfulness. Bottom panel: a bar chart of the average drop with English per metric over 48 system-language pairs. Conversation progression falls 9.0 points, faithfulness 8.5, task completion 8.3, speech fidelity 4.0, conciseness 2.2, and turn taking only 0.7. Accuracy pass at 1 sits 17 points below English across systems and languages. Experience sits 11 below.</desc>
+  <style>
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .card { fill: #f3f5f6; stroke: #c4ccd4; stroke-width: 1; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: #5f6a76; }
+    .label--cobalt { fill: #1b3cff; }
+    .head { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #0b1220; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #46515f; }
+    .note { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 10.5px; fill: #5f6a76; }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #0b1220; }
+    .mech { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 10.5px; fill: #46515f; }
+    .chip-text { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #0b1220; }
+    .chip-text--ink { fill: #0b1220; font-weight: 600; }
+  </style>
+  <rect x="0" y="0" width="960" height="600" fill="#e9edf0"/>
+
+  <!-- TOP PANEL: the three failure classes -->
+  <rect class="panel" x="24" y="40" width="912" height="268" rx="12"/>
+  <text class="label" x="48" y="68">WHAT BREAKS IN A CALLER&#8217;S LANGUAGE</text>
+  <text class="label" x="912" y="68" text-anchor="end">SERVICENOW AI RESEARCH &#183; 2 DEC 2026</text>
+  <text class="body" x="48" y="86">Three language-specific failure classes, and the metric each one damages</text>
+
+  <!-- card 1 -->
+  <rect class="card" x="48" y="100" width="264" height="186" rx="10"/>
+  <rect x="48" y="100" width="264" height="4" rx="2" fill="#1b3cff"/>
+  <text class="label label--cobalt" x="64" y="128">ENTITY RECOGNITION</text>
+  <text class="body" x="64" y="168">In Japanese, the letter Q and the digit 9</text>
+  <text class="body" x="64" y="184">are both read ky&#363;. A caller spells a</text>
+  <text class="body" x="64" y="200">diagnostic code and marks each character</text>
+  <text class="body" x="64" y="216">as a letter or a digit. The agent writes</text>
+  <text class="body" x="64" y="232">the digit, so the record updates wrong.</text>
+  <rect x="64" y="256" width="106" height="20" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="117" y="270" text-anchor="middle">TASK COMPLETION</text>
+  <rect x="178" y="256" width="87" height="20" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="221" y="270" text-anchor="middle">CONVERSATION</text>
+
+  <!-- card 2 -->
+  <rect class="card" x="348" y="100" width="264" height="186" rx="10"/>
+  <rect x="348" y="100" width="264" height="4" rx="2" fill="#1b3cff"/>
+  <text class="label label--cobalt" x="364" y="128">AGREEMENT AND FORMALITY</text>
+  <text class="body" x="364" y="168">A French agent is configured with a</text>
+  <text class="body" x="364" y="184">female speaking persona. It answers</text>
+  <text class="body" x="364" y="200">in the masculine. The task completes,</text>
+  <text class="body" x="364" y="216">and the caller hears a mistake that</text>
+  <text class="body" x="364" y="232">native speakers spot immediately.</text>
+  <rect x="364" y="256" width="87" height="20" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="407" y="270" text-anchor="middle">FAITHFULNESS</text>
+
+  <!-- card 3 -->
+  <rect class="card" x="648" y="100" width="264" height="186" rx="10"/>
+  <rect x="648" y="100" width="264" height="4" rx="2" fill="#1b3cff"/>
+  <text class="label label--cobalt" x="664" y="128">CROSS-LANGUAGE BOUNDARIES</text>
+  <text class="body" x="664" y="168">A caller spells &#8220;Datadog&#8221; in Hindi</text>
+  <text class="body" x="664" y="184">letter names. Converting it to the</text>
+  <text class="body" x="664" y="200">Latin field adds an extra I and the</text>
+  <text class="body" x="664" y="216">lookup fails. The code-switching was</text>
+  <text class="body" x="664" y="232">not the error; the letter names were.</text>
+  <rect x="664" y="256" width="106" height="20" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="717" y="270" text-anchor="middle">TASK COMPLETION</text>
+  <rect x="778" y="256" width="87" height="20" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="821" y="270" text-anchor="middle">FAITHFULNESS</text>
+  <!-- BOTTOM PANEL: what falls -->
+  <rect class="panel" x="24" y="328" width="912" height="228" rx="12"/>
+  <text class="label" x="48" y="352">WHAT FALLS WITH THE LANGUAGE</text>
+  <text class="body" x="48" y="370">Average drop with English per metric, over 48 system-language pairs</text>
+
+  <text class="metric" x="48" y="412">CONVERSATION PROGRESSION</text>
+  <text class="mech" x="250" y="412">an identifier it keeps mishearing stalls the call</text>
+  <rect x="560" y="403" width="260" height="11" fill="#1b3cff"/>
+  <text class="metric" x="912" y="412" text-anchor="end">&#8722;9.0</text>
+
+  <text class="metric" x="48" y="436">FAITHFULNESS</text>
+  <text class="mech" x="250" y="436">a digit for a letter, an altered name</text>
+  <rect x="560" y="427" width="245" height="11" fill="#1b3cff"/>
+  <text class="metric" x="912" y="436" text-anchor="end">&#8722;8.5</text>
+
+  <text class="metric" x="48" y="460">TASK COMPLETION</text>
+  <text class="mech" x="250" y="460">the record gets the wrong value</text>
+  <rect x="560" y="451" width="240" height="11" fill="#1b3cff"/>
+  <text class="metric" x="912" y="460" text-anchor="end">&#8722;8.3</text>
+
+  <text class="metric" x="48" y="484">SPEECH FIDELITY</text>
+  <text class="mech" x="250" y="484">synthesis reads identifiers less reliably</text>
+  <rect x="560" y="475" width="116" height="11" fill="#1b3cff"/>
+  <text class="metric" x="912" y="484" text-anchor="end">&#8722;4.0</text>
+
+  <text class="metric" x="48" y="508">CONCISENESS</text>
+  <text class="mech" x="250" y="508">politeness, honorifics, sentence length</text>
+  <rect x="560" y="499" width="64" height="11" fill="#1b3cff"/>
+  <text class="metric" x="912" y="508" text-anchor="end">&#8722;2.2</text>
+
+  <rect x="48" y="521" width="91" height="20" rx="6" fill="#e4ff3d"/>
+  <text class="chip-text chip-text--ink" x="93" y="535" text-anchor="middle">TURN TAKING</text>
+  <text class="mech" x="250" y="535">the realtime layer barely moves</text>
+  <rect x="560" y="526" width="20" height="11" fill="#8c97a3"/>
+  <text class="metric" x="912" y="535" text-anchor="end">&#8722;0.7</text>
+
+  <text class="note" x="48" y="552">Accuracy pass at 1 sits 17 points below English across systems and languages. Experience sits 11 below.</text>
+</svg>
