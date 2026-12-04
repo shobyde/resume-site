@@ -9,6 +9,15 @@
     "minutes": 2
   },
   {
+    "slug": "2026-12-04-this-week-in-agents-one-uri-per-agent",
+    "date": "2026-12-04",
+    "title": "This Week in Agents: One URI Per Agent",
+    "tag": "news",
+    "excerpt": "Open weights and agent tooling dominated the week, and both moved in the same direction: models with less active overhead, and harnesses that surface what an agent is actually permitted to do.",
+    "words": 523,
+    "minutes": 3
+  },
+  {
     "slug": "2026-12-03-color-is-a-lookup-spacing-is-a-rule",
     "date": "2026-12-03",
     "title": "Color Is a Lookup, Spacing Is a Rule",

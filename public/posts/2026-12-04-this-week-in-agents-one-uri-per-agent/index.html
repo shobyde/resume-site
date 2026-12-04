@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>This Week in Agents: One URI Per Agent - Sho Byde</title>
+<meta name="description" content="Open weights and agent tooling moved the same way this week: less active overhead per model, and harnesses that surface what an agent may actually do." />
+<link rel="canonical" href="https://shobyde.com/posts/2026-12-04-this-week-in-agents-one-uri-per-agent/" />
+<meta name="theme-color" content="#e9edf0" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
+<script defer src="/assets/outbound.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<meta name="author" content="Sho Byde" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="This Week in Agents: One URI Per Agent" />
+<meta property="og:description" content="Open weights and agent tooling moved the same way this week: less active overhead per model, and harnesses that surface what an agent may actually do." />
+<meta property="og:url" content="https://shobyde.com/posts/2026-12-04-this-week-in-agents-one-uri-per-agent/" />
+<meta property="og:site_name" content="shobyde.com" />
+<meta property="article:published_time" content="2026-12-04T08:00:00-07:00" />
+<meta property="article:author" content="Sho Byde" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="This Week in Agents: One URI Per Agent" />
+<meta name="twitter:description" content="Open weights and agent tooling moved the same way this week: less active overhead per model, and harnesses that surface what an agent may actually do." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "This Week in Agents: One URI Per Agent",
+  "description": "Open weights and agent tooling moved the same way this week: less active overhead per model, and harnesses that surface what an agent may actually do.",
+  "url": "https://shobyde.com/posts/2026-12-04-this-week-in-agents-one-uri-per-agent/",
+  "datePublished": "2026-12-04T08:00:00-07:00",
+  "author": {"@type": "Person", "name": "Sho Byde", "url": "https://shobyde.com/"},
+  "keywords": "news"
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="https://shobyde.com/rss.xml" />
+<style>
+:root {
+  --canvas: #e9edf0;
+  --canvas-2: #f3f5f6;
+  --surface: #fbfcfc;
+  --ink: #0b1220;
+  --ink-2: #1b2635;
+  --dim: #46515f;
+  --mute: #5f6a76;
+  --line: #c4ccd4;
+  --line-strong: #8c97a3;
+  --cobalt: #1b3cff;
+  --cobalt-deep: #0d27c7;
+  --acid: #e4ff3d;
+  --acid-deep: #c6e600;
+  --ink-bg: #0b1220;
+  --ink-fg: #f4f6f7;
+  --ink-dim: #a9b4c1;
+  --display: 'Archivo', 'Arial Narrow', system-ui, sans-serif;
+  --sans: 'Archivo', system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --gutter: clamp(1.15rem, 4vw, 2.6rem);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { overflow-x: clip; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  background-color: var(--canvas);
+  background-image:
+    linear-gradient(to right, rgba(11, 18, 32, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 18, 32, 0.032) 1px, transparent 1px);
+  background-size: 64px 64px;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--acid); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 3px; }
+a { color: inherit; }
+img, svg { max-width: 100%; height: auto; }
+button, input, select { font: inherit; color: inherit; }
+.mono { font-family: var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.mark { background: var(--acid); color: var(--ink); padding: 0 0.06em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.wrap { width: min(1120px, calc(100% - (var(--gutter) * 2))); margin: 0 auto; }
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1.5px solid var(--ink);
+  margin-bottom: 2.2rem;
+}
+.back, .brand {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.back { color: var(--dim); }
+.back:hover { color: var(--cobalt); }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--display);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.03em;
+}
+.brand::before {
+  content: "SB";
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  background: var(--acid);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+h1, h2, h3, h4 {
+  font-family: var(--display);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+.lede { max-width: 58ch; color: var(--dim); font-size: 1rem; line-height: 1.6; }
+.tag {
+  display: inline-block;
+  border: 1px solid var(--line-strong);
+  padding: 0.1rem 0.34rem 0.13rem;
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dim);
+  line-height: 1.35;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: var(--ink); color: var(--ink-fg); }
+.footer {
+  margin-top: 3rem;
+  border-top: 1.5px solid var(--ink);
+  padding: 1rem 0 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1.2rem;
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+.footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
+.footer a:hover { color: var(--cobalt); }
+.prose { max-width: 68ch; font-size: 1.02rem; line-height: 1.75; color: var(--ink-2); }
+.prose p { margin-bottom: 1rem; }
+.prose h2 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 0.98;
+  margin: 2rem 0 0.7rem;
+  max-width: 26ch;
+}
+.prose h3 { font-size: 1.2rem; margin: 1.6rem 0 0.5rem; text-transform: none; letter-spacing: -0.02em; }
+.prose ul, .prose ol { margin: 0 0 1rem 1.1rem; display: grid; gap: 0.35rem; }
+.prose li { padding-left: 0.15rem; }
+.prose li::marker { color: var(--cobalt); }
+.prose strong { color: var(--ink); font-weight: 600; }
+.prose em { font-style: italic; }
+.prose a { color: var(--cobalt); text-decoration: none; border-bottom: 1px solid currentColor; }
+.prose a:hover { color: var(--cobalt-deep); }
+.prose code {
+  font-family: var(--mono);
+  font-size: 0.82em;
+  color: var(--cobalt-deep);
+  background: var(--canvas-2);
+  border: 1px solid var(--line);
+  padding: 0.05em 0.3em;
+}
+.prose pre {
+  background: var(--ink-bg);
+  color: var(--ink-fg);
+  border: 1px solid var(--ink);
+  padding: 0.85rem 0.95rem;
+  overflow-x: auto;
+  margin: 1.1rem 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.65;
+}
+.prose pre code { background: none; border: 0; color: inherit; padding: 0; font-size: inherit; }
+.prose img { border: 1px solid var(--line); margin: 1rem 0; }
+.prose blockquote {
+  margin: 1.2rem 0;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--dim);
+}
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  .top { margin-bottom: 1.6rem; }
+  .footer { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+.post-head { padding-bottom: 1.35rem; border-bottom: 1.5px solid var(--ink); margin-bottom: 1.6rem; }
+.post-meta { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.65rem; }
+.post-title { font-size: clamp(2.15rem, 5vw, 4rem); line-height: 0.9; letter-spacing: -0.05em; max-width: 24ch; }
+.post-lede { margin-top: 0.8rem; max-width: 60ch; color: var(--dim); font-size: 0.98rem; line-height: 1.6; }
+.post-foot { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1.4rem; font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.post-foot a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
+.post-foot a:hover { color: var(--cobalt); }
+@media (max-width: 620px) { .post-title { font-size: clamp(2rem, 10vw, 3rem); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Site">
+    <a class="back" href="/">&larr; shobyde.com</a>
+    <a class="brand" href="/">Sho Byde</a>
+  </nav>
+  <main>
+  <article>
+    <header class="post-head">
+      <p class="post-meta">2026-12-04 / news / by Sho Byde</p>
+      <h1 class="post-title">This Week in Agents: One URI Per Agent</h1>
+      <p class="post-lede">Open weights and agent tooling moved the same way this week: less active overhead per model, and harnesses that surface what an agent may actually do.</p>
+    </header>
+    <div class="prose">
+      <h2>Qwen4-35B-A3B: Apache 2.0, 1M context, one GPU</h2>
+<p><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B</a> is the first open Qwen 4: roughly 35B parameters with about 3.8B active per token, a 1M-token context, and day-zero support in llama.cpp, vLLM, MLX and Ollama. Day-one caveats are real: no technical report, no training data, and every benchmark claim (beats dense Qwen3.8-27B, matches the much larger Qwen3.8-Flash-Next at a third of the size) is Alibaba evaluating its own model. I would want an independent eval before treating the scores as anything more than a claim. The details I find more informative than the headline are the memory split: a 20.5B per-layer n-gram embedding table, and hybrid attention where three of four layers use fixed-size Gated DeltaNet state and only one does Qwen Sparse Attention to reach back into the full window. Architecture is absorbing the long-context cost in places you can see and delete. The Apache 2.0 license is the real announcement: the most permissive terms of the current open-weight wave on a 1M-context multimodal model make it the presumptive local-first candidate.</p>
+<h2>Codex CLI 0.174.0: the task list docks beside the conversation</h2>
+<p><a href="https://learn.chatgpt.com/docs/changelog">Codex CLI 0.174.0</a> added a dockable, resizable task list beside a full-screen chat, <code>/diff</code> with file citations that highlight the exact cited line range, and a <code>/status</code> tab that shows live usage, rate limits, and confirmed permissions. Two things in this release are genuinely new patterns rather than polish. Confirmed permissions sitting next to usage numbers answers the question every agent surface eventually faces: what did this thing get approval for, and how much did it cost. Reasoning summaries becoming a user setting (Auto, Concise, Detailed, None) is a small admission that transcript-real-estate and reasoning visibility are trade-offs users should control. The split-panel terminal is converging on a standard shape, and every team building a dev-facing agent UI will get compared against it whether they copy it or not.</p>
+<h2>Figma: "give my agent this URI" is one endpoint away</h2>
+<p><a href="https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/">How Figma secures its multiplayer agent platform</a> is one of the few production-grade permission designs for shared-canvas agents published anywhere, and the core rules are refreshingly dull: keep every agent's authority narrow, keep it isolated, and enforce the limits outside the sandbox. The last one is the whole post. Credentials an agent holds, what it can read, and where data can flow are never the agent's own decision, and collaborators' authority stays separate from each other's. Nimbus backs this with one sandbox per editor per file, at tens of thousands of sandboxes in production. Sandboxing untrusted code is easy; granting it authority to act for a user inside a shared file is the actual problem, and publishing the policy instead of the marketing is worth more than any agent feature shipped this week. What I would want next: how Nimbus sandboxes are provisioned and torn down, and what happens when an agent needs to cross a file boundary, which the post does not cover.</p>
+<p>The strongest signal across all three is that harness discipline and weight efficiency are outpacing raw model scores this week: the interesting deltas moved from parameter counts into what a runtime permits, costs, and runs on.</p>
+    </div>
+    <footer class="post-foot">
+      <a href="/">&larr; Back to shobyde.com</a>
+      <a href="/archive/">All writing</a>
+    </footer>
+  </article>
+  </main>
+</div>
+</body>
+</html>
