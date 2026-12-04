@@ -232,6 +232,11 @@ h1, h2, h3, h4 {
 .post-meta { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.65rem; }
 .post-title { font-size: clamp(2.15rem, 5vw, 4rem); line-height: 0.9; letter-spacing: -0.05em; max-width: 24ch; }
 .post-lede { margin-top: 0.8rem; max-width: 60ch; color: var(--dim); font-size: 0.98rem; line-height: 1.6; }
+.beta-cta { margin: 2.6rem 0 1.4rem; padding: 1.15rem 1.25rem; border: 1.5px solid var(--ink); background: #f3f5f6; }
+.beta-eyebrow { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.45rem; }
+.beta-line { font-size: 0.95rem; line-height: 1.5; max-width: 48ch; }
+.beta-button { display: inline-block; margin-top: 0.85rem; padding: 0.55rem 0.9rem; background: var(--ink); color: #e9edf0; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+.beta-button:hover { background: var(--cobalt); color: #fff; }
 .post-foot { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1.4rem; font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.05em; text-transform: uppercase; }
 .post-foot a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
 .post-foot a:hover { color: var(--cobalt); }
@@ -255,6 +260,11 @@ h1, h2, h3, h4 {
       <p>ggml hitting 1.0 is a milestone worth marking, but the feature that matters to me is MoE expert caching in host RAM. The headline numbers in the release are FP8 support, YaRN truncation controls, and FlashAttention across CUDA, Metal, Vulkan, OpenCL, SYCL, and WebGPU. Those are real, but they are the kind of feature list that gets announced. The expert-caching change is different: it removes a hard failure mode. Before this, a model whose expert weights slightly exceeded VRAM either failed to load or forced a swap that destroyed throughput. Now the slow experts move to host RAM and the hot ones stay on the device. That is a graceful degradation path, and it changes how I size local models. I used to treat VRAM as a hard ceiling and shop for smaller quantizations. Now the ceiling is soft, and the question becomes which experts are actually hot for my workload, which is a measurement I do not currently have. The honest caveat: caching less-used experts in host RAM only helps if the routing is skewed enough that most tokens hit a small subset. For a model with uniform routing the cache thrashes and you are worse off than just picking a smaller model. I have not measured this, and the release does not give numbers. So my takeaway is conditional. If the routing is skewed, this is the most practical local-inference change in a while. If it is not, it is a feature that looks good in a changelog. Worth a benchmark before I trust it.</p>
 <p>Source: <a href="https://github.com/ggml-org/ggml/releases/tag/v1.0.0">ggml v1.0 release</a></p>
     </div>
+    <aside class="beta-cta">
+      <p class="beta-eyebrow">Also from me</p>
+      <p class="beta-line">Circlosion is a circular brick breaker for Android. You turn the phone, the ring turns with you, and the paddle is the only wall.</p>
+      <a class="beta-button" href="/circlosion/?src=blog">Join the Android beta</a>
+    </aside>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>
       <a href="/archive/">All writing</a>

@@ -232,6 +232,11 @@ h1, h2, h3, h4 {
 .post-meta { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.65rem; }
 .post-title { font-size: clamp(2.15rem, 5vw, 4rem); line-height: 0.9; letter-spacing: -0.05em; max-width: 24ch; }
 .post-lede { margin-top: 0.8rem; max-width: 60ch; color: var(--dim); font-size: 0.98rem; line-height: 1.6; }
+.beta-cta { margin: 2.6rem 0 1.4rem; padding: 1.15rem 1.25rem; border: 1.5px solid var(--ink); background: #f3f5f6; }
+.beta-eyebrow { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.45rem; }
+.beta-line { font-size: 0.95rem; line-height: 1.5; max-width: 48ch; }
+.beta-button { display: inline-block; margin-top: 0.85rem; padding: 0.55rem 0.9rem; background: var(--ink); color: #e9edf0; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+.beta-button:hover { background: var(--cobalt); color: #fff; }
 .post-foot { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1.4rem; font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.05em; text-transform: uppercase; }
 .post-foot a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
 .post-foot a:hover { color: var(--cobalt); }
@@ -260,6 +265,11 @@ h1, h2, h3, h4 {
 <p><a href="https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/">How Figma secures its multiplayer agent platform</a> is one of the few production-grade permission designs for shared-canvas agents published anywhere, and the core rules are refreshingly dull: keep every agent's authority narrow, keep it isolated, and enforce the limits outside the sandbox. The last one is the whole post. Credentials an agent holds, what it can read, and where data can flow are never the agent's own decision, and collaborators' authority stays separate from each other's. Nimbus backs this with one sandbox per editor per file, at tens of thousands of sandboxes in production. Sandboxing untrusted code is easy; granting it authority to act for a user inside a shared file is the actual problem, and publishing the policy instead of the marketing is worth more than any agent feature shipped this week. What I would want next: how Nimbus sandboxes are provisioned and torn down, and what happens when an agent needs to cross a file boundary, which the post does not cover.</p>
 <p>The strongest signal across all three is that harness discipline and weight efficiency are outpacing raw model scores this week: the interesting deltas moved from parameter counts into what a runtime permits, costs, and runs on.</p>
     </div>
+    <aside class="beta-cta">
+      <p class="beta-eyebrow">Also from me</p>
+      <p class="beta-line">Circlosion is a circular brick breaker for Android. You turn the phone, the ring turns with you, and the paddle is the only wall.</p>
+      <a class="beta-button" href="/circlosion/?src=blog">Join the Android beta</a>
+    </aside>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>
       <a href="/archive/">All writing</a>

@@ -24,6 +24,9 @@ async function signUp(request, db) {
 
   const fields = new URLSearchParams(await request.text());
   const email = (fields.get('email') || '').trim().toLowerCase();
+  // Which link brought them here. Not required, not trusted: reduced to a short
+  // slug so it can never carry anything but a channel name.
+  const source = (fields.get('src') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
   if (email.length > 254 || !emailPattern.test(email)) {
     return reply('Enter a valid email address.', 400);
   }
@@ -33,10 +36,16 @@ async function signUp(request, db) {
       await db.prepare(`
           CREATE TABLE IF NOT EXISTS beta_signups (
             email TEXT PRIMARY KEY,
-            requested_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+            requested_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+            source TEXT
           )
       `).run();
-      await db.prepare('INSERT INTO beta_signups (email) VALUES (?) ON CONFLICT(email) DO NOTHING').bind(email).run();
+      // Tables created before attribution existed still need the column; SQLite
+      // has no IF NOT EXISTS for ADD COLUMN, so the failure is the normal case.
+      try {
+        await db.prepare('ALTER TABLE beta_signups ADD COLUMN source TEXT').run();
+      } catch {}
+      await db.prepare('INSERT INTO beta_signups (email, source) VALUES (?, ?) ON CONFLICT(email) DO NOTHING').bind(email, source || null).run();
     }
     return reply('You’re on the list. Watch for a beta invite by email.', 200);
   } catch {

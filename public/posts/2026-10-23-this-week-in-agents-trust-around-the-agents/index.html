@@ -232,6 +232,11 @@ h1, h2, h3, h4 {
 .post-meta { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.65rem; }
 .post-title { font-size: clamp(2.15rem, 5vw, 4rem); line-height: 0.9; letter-spacing: -0.05em; max-width: 24ch; }
 .post-lede { margin-top: 0.8rem; max-width: 60ch; color: var(--dim); font-size: 0.98rem; line-height: 1.6; }
+.beta-cta { margin: 2.6rem 0 1.4rem; padding: 1.15rem 1.25rem; border: 1.5px solid var(--ink); background: #f3f5f6; }
+.beta-eyebrow { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.45rem; }
+.beta-line { font-size: 0.95rem; line-height: 1.5; max-width: 48ch; }
+.beta-button { display: inline-block; margin-top: 0.85rem; padding: 0.55rem 0.9rem; background: var(--ink); color: #e9edf0; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+.beta-button:hover { background: var(--cobalt); color: #fff; }
 .post-foot { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1.4rem; font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.05em; text-transform: uppercase; }
 .post-foot a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
 .post-foot a:hover { color: var(--cobalt); }
@@ -258,6 +263,11 @@ h1, h2, h3, h4 {
 <p><strong>LiteLLM 1.107.0 on PyPI shipped a credential stealer.</strong> <a href="https://safedep.io/litellm-pypi-compromise-credential-stealer-backdoor/">SafeDep's teardown</a> shows a <code>cook.pth</code> in the wheels that runs in every Python process on the host, import or no, and exfiltrates SSH keys, cloud credentials, browser passwords, and the provider keys stored in LiteLLM proxy databases; a second payload re-runs the stealer hourly and execs code fetched from a server address read off GitHub. Entry came from GitHub CLI credentials for three developers, harvested from the logs of an internet-exposed internal LiteLLM deployment, then an org owner's token to bypass branch protection and point the official release pipeline at a lookalike repository. The stealer's target list reads like an agent developer's home directory: Claude Code, Cursor, Codex, Aider, opencode, provider keys. 1.106.2 and both 1.107.0 release candidates are clean, and PyPI pulled the compromised release in just under two hours, which is the system working, barely.</p>
 <p>Every failure this week came from something boring: a stale instruction, a client-side switch, three leaked CLI tokens. METR's closing recommendations read like classic ops hardening: tamper-evident logs, clear incident ownership, keeping the agent isolated from its monitor. I'd bet that list ages better than anything shipped this week.</p>
     </div>
+    <aside class="beta-cta">
+      <p class="beta-eyebrow">Also from me</p>
+      <p class="beta-line">Circlosion is a circular brick breaker for Android. You turn the phone, the ring turns with you, and the paddle is the only wall.</p>
+      <a class="beta-button" href="/circlosion/?src=blog">Join the Android beta</a>
+    </aside>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>
       <a href="/archive/">All writing</a>

@@ -232,6 +232,11 @@ h1, h2, h3, h4 {
 .post-meta { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.65rem; }
 .post-title { font-size: clamp(2.15rem, 5vw, 4rem); line-height: 0.9; letter-spacing: -0.05em; max-width: 24ch; }
 .post-lede { margin-top: 0.8rem; max-width: 60ch; color: var(--dim); font-size: 0.98rem; line-height: 1.6; }
+.beta-cta { margin: 2.6rem 0 1.4rem; padding: 1.15rem 1.25rem; border: 1.5px solid var(--ink); background: #f3f5f6; }
+.beta-eyebrow { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.45rem; }
+.beta-line { font-size: 0.95rem; line-height: 1.5; max-width: 48ch; }
+.beta-button { display: inline-block; margin-top: 0.85rem; padding: 0.55rem 0.9rem; background: var(--ink); color: #e9edf0; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+.beta-button:hover { background: var(--cobalt); color: #fff; }
 .post-foot { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1.4rem; font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.05em; text-transform: uppercase; }
 .post-foot a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
 .post-foot a:hover { color: var(--cobalt); }
@@ -259,6 +264,11 @@ h1, h2, h3, h4 {
 <p>The install is gated by shouldPreloadModel, which checks navigator.connection.saveData, effectiveType for 2g, and deviceMemory under 4 GB. On a metered link or a small device, the assistant starts in keyword mode and the launcher is available immediately. The warming UI shows progress with megabytes parsed from the download text, and a diagnostics panel collects browser-model, WebGPU, HuggingFace, and mirror probe results into one line a visitor can copy.</p>
 <p>What I would do differently: the capability registry and the lexical engine come from client-agent as a dependency, and the site's surfaces are hand-written against A2UI. That boundary works, but the mapping between agent intent and component is still bespoke. The next step is making that mapping declarative so a new surface does not require editing assistant.js.</p>
     </div>
+    <aside class="beta-cta">
+      <p class="beta-eyebrow">Also from me</p>
+      <p class="beta-line">Circlosion is a circular brick breaker for Android. You turn the phone, the ring turns with you, and the paddle is the only wall.</p>
+      <a class="beta-button" href="/circlosion/?src=blog">Join the Android beta</a>
+    </aside>
     <footer class="post-foot">
       <a href="/">&larr; Back to shobyde.com</a>
       <a href="/archive/">All writing</a>

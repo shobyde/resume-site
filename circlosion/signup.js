@@ -1,6 +1,14 @@
 import arenaLoopUrl from './arena-loop.mp4';
 
 const form = document.querySelector('#beta-form');
+
+// The link that brought someone here is the only way to know which channel
+// works. It rides along as a hidden field the signup worker stores.
+const sourceField = document.querySelector('#beta-src');
+if (sourceField) {
+  const from = new URLSearchParams(location.search).get('src') || '';
+  sourceField.value = from.replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
+}
 const button = form.querySelector('button');
 const status = document.querySelector('#beta-status');
 
