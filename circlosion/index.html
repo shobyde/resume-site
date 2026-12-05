@@ -107,15 +107,15 @@
         <div>
           <p class="eyebrow">Android beta</p>
           <h2 id="beta-title">Play <em>Circlosion.</em></h2>
-          <p class="lede">Join the tester group, then opt in on Google Play with the same Google account you use on your phone.</p>
+          <p class="lede">Join the tester group, then opt in on Google Play with the same Google account you use on your phone. No email request is needed.</p>
         </div>
         <div class="beta-access">
           <ol class="beta-steps" aria-label="How to join the Android beta">
             <li>
-              <a class="beta-step-link" href="mailto:circlosion+subscribe@googlegroups.com?subject=Join%20Circlosion%20testers">
+              <a class="beta-step-link" href="https://groups.google.com/g/circlosion" target="_blank" rel="noopener noreferrer">
                 <span class="beta-step-number">01</span>
-                <span class="beta-step-copy"><strong>Email to join the tester group</strong><small>Send from your Google Play account, then confirm Google’s email.</small></span>
-                <span class="beta-step-arrow" aria-hidden="true">✉</span>
+                <span class="beta-step-copy"><strong>Join the tester group</strong><small>Use the Google account you’ll use for the test.</small></span>
+                <span class="beta-step-arrow" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
@@ -126,21 +126,7 @@
               </a>
             </li>
           </ol>
-          <p class="beta-note">After confirming your group membership, open the Play link with that same account. If the test isn’t available yet, wait a moment and try again.</p>
-          <details class="beta-email">
-            <summary>Prefer to request an invite by email?</summary>
-            <form id="beta-form" action="/api/circlosion/beta" method="post">
-              <label for="beta-email">Email address</label>
-              <div class="signup-fields">
-                <input id="beta-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="beta-email-note" placeholder="you@example.com">
-                <button type="submit" class="button">Request an invite</button>
-              </div>
-              <div hidden><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-              <input type="hidden" name="src" id="beta-src" value="">
-              <p id="beta-email-note">Your email will be used to send your Circlosion beta invite.</p>
-              <p id="beta-status" role="status"></p>
-            </form>
-          </details>
+          <p class="beta-note">After joining the group, open the Play link with that same account. If the test isn’t available yet, wait a moment and try again.</p>
         </div>
       </div>
     </section>

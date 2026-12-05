@@ -1,37 +1,5 @@
 import arenaLoopUrl from './arena-loop.mp4';
 
-const form = document.querySelector('#beta-form');
-
-// The link that brought someone here is the only way to know which channel
-// works. It rides along as a hidden field the signup worker stores.
-const sourceField = document.querySelector('#beta-src');
-if (sourceField) {
-  const from = new URLSearchParams(location.search).get('src') || '';
-  sourceField.value = from.replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
-}
-const button = form.querySelector('button');
-const status = document.querySelector('#beta-status');
-
-form.addEventListener('submit', async (event) => {
-  event.preventDefault();
-  button.disabled = true;
-  status.textContent = 'Joining the beta list…';
-
-  try {
-    const response = await fetch(form.action, {
-      method: 'POST',
-      body: new URLSearchParams(new FormData(form)),
-    });
-    const { message } = await response.json();
-    status.textContent = message;
-    if (response.ok) form.reset();
-  } catch {
-    status.textContent = 'Signup is temporarily unavailable. Please try again later.';
-  } finally {
-    button.disabled = false;
-  }
-});
-
 const trailerButton = document.querySelector('#play-trailer');
 const trailer = document.querySelector('#gameplay-video');
 trailerButton.hidden = false;

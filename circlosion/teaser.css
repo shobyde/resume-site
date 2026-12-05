@@ -105,7 +105,7 @@ video { width: 100%; height: auto; display: block; aspect-ratio: 9 / 16; border:
 .feature { display: grid; grid-template-columns: minmax(0,.75fr) minmax(0,1fr); align-items: center; gap: clamp(1.5rem,7vw,7rem); border-top: 1px solid var(--line); margin-top: clamp(1.5rem,5vw,4rem); padding-top: clamp(2rem,5vw,4.5rem); }
 .feature img { width: min(100%, 24rem); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
 .beta { background: var(--acid); border-block: 1px solid var(--ink); }
-.beta .eyebrow, .beta h2 em, .beta #beta-status { color: var(--ink); }
+.beta .eyebrow, .beta h2 em { color: var(--ink); }
 .beta-inner { display: grid; grid-template-columns: .85fr 1fr; align-items: center; gap: clamp(1rem, 4vw, 4rem); padding-block: clamp(2.8rem,7vw,5.5rem); }
 .beta-access { min-width: 0; }
 .beta-steps { display: grid; gap: .7rem; margin: 0; padding: 0; list-style: none; }
@@ -118,15 +118,6 @@ video { width: 100%; height: auto; display: block; aspect-ratio: 9 / 16; border:
 .beta-step-link:hover .beta-step-copy small { color: var(--ink-dim); }
 .beta-step-arrow { margin-left: auto; font-size: 1.1rem; }
 .beta-note { margin-top: .75rem; color: var(--dim); font-size: .88rem; line-height: 1.5; }
-.beta-email { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--ink); }
-.beta-email summary { min-height: 2.75rem; font: 500 .78rem var(--mono); text-transform: uppercase; cursor: pointer; }
-.beta-email form { padding-top: .6rem; }
-.signup-fields { display: flex; flex-wrap: wrap; gap: .65rem; }
-.signup-fields input { flex: 1 1 11rem; min-width: 0; padding: .8rem 1rem; border: 1px solid var(--ink); font: inherit; color: var(--ink); background: var(--surface); }
-.beta label { display: block; font-weight: 700; margin-bottom: .4rem; }
-.beta form p { margin-top: .65rem; color: var(--dim); font-size: .9rem; }
-.beta #beta-status { color: var(--ink); font-weight: 650; }
-#beta-status:empty { margin: 0; }
 .footer { padding-block: 1.4rem; }
 .footer > a:last-child { color: var(--dim); }
 /* The legal pages have to be reachable from here: the Play listing points at them. */
