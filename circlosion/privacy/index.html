@@ -32,7 +32,7 @@
     <p class="stamps">
       <span>App <b>Circlosion</b> · <b>com.shobyde.circlosion</b></span>
       <span>Version <b>1.0</b></span>
-      <span>Effective <b>4 December 2026</b></span>
+      <span>Effective <b>7 December 2026</b></span>
     </p>
   </header>
 
@@ -63,7 +63,7 @@
         <h2>The short version</h2>
         <div class="callout">
           <span class="label">If you read one paragraph</span>
-          <p>Your settings and progress are saved in one file on your phone and nowhere else. There is no Circlosion account to delete because there is no account. Two Google services are involved: AdMob serves the optional rewarded ad that grants a revive, and Google Play Billing takes payment for in-app purchases. Each collects what Google's own privacy documentation lists, which is described in full below. The game contains no analytics SDK, no crash reporting SDK, no social SDK and no location, camera, microphone or contact access.</p>
+          <p>Your settings and progress are saved in one file on your phone and nowhere else. There is no Circlosion account to delete because there is no account. Two Google services are involved: AdMob serves an interstitial ad between runs, and Google Play Billing takes payment for in-app purchases. Each collects what Google's own privacy documentation lists, which is described in full below. The game contains no analytics SDK, no crash reporting SDK, no social SDK and no location, camera, microphone or contact access.</p>
         </div>
         <p>This policy covers the Circlosion Android app, package <code>com.shobyde.circlosion</code>, published on Google Play. It does not cover <a href="https://shobyde.com/">this website</a> or any other app.</p>
       </section>
@@ -85,7 +85,7 @@
         <ul>
           <li>How you play: control scheme, turn mode (paddle or ring), tilt direction, sound and haptics.</li>
           <li>Which palettes you own and which one is selected.</li>
-          <li>Whether the ads have been removed, and how many rewarded revives you have used on this install.</li>
+          <li>Whether you have bought the option to remove ads.</li>
         </ul>
         <p>Google's system-level Android backup is switched off for this app, so this file is not copied to your Google Drive by the operating system.</p>
         <p>To delete it, uninstall the app, or open <strong>Settings → Apps → Circlosion → Storage</strong> and choose <strong>Clear data</strong>. Either action removes the file permanently, and a reinstall starts from a clean state. Because purchases are tied to your Google Play account rather than to your phone, they come back after a reinstall, which is the only reason the game reads the Play store at launch.</p>
@@ -106,7 +106,7 @@
 
       <section id="ads">
         <h2>Advertising</h2>
-        <p>The game uses the Google Mobile Ads SDK, also known as AdMob, and shows exactly one format: a <strong>rewarded ad</strong>. It is never shown on its own. It appears only when you lose all your balls and choose to watch one in exchange for a single revive, and declining costs you nothing but the revive. There are no banners, no interstitials, and no ads before, during or after a game.</p>
+        <p>The game uses Google's Mobile Ads SDK, also known as AdMob, to show one format: a <strong>full-screen interstitial ad between runs</strong>. It may appear after a run ends when you choose to start another run. Ads are not required to play, and the Remove Ads purchase suppresses them. The game does not use banners or rewarded ads.</p>
         <p>Google states that the SDK collects and shares the following automatically, for advertising, analytics and fraud prevention:</p>
         <div class="kv">
           <div><dt>IP address</dt><dd>Collected with each ad request. Google may use it to estimate the general location of the device.</dd></div>
@@ -116,7 +116,7 @@
         </div>
         <p>Google states that this data is encrypted in transit using TLS. In the Google Play Data safety form, the app declares these four categories as collected and shared, for advertising, analytics and fraud prevention, which matches the list above.</p>
         <h3>Consent and personalised ads</h3>
-        <p>Where the law requires it, meaning the European Economic Area, the United Kingdom and Switzerland, Google's consent management form is shown before the first ad request and you can accept or refuse personalised advertising. Refusing still lets you watch an ad; it is simply not tailored to you. Outside those regions the ad may be personalised unless you turn that off.</p>
+        <p>Before requesting ads, the app uses Google's User Messaging Platform (UMP) to check consent requirements. Where a consent message is required and configured in AdMob, Google shows it before the first ad request. If AdMob requires a privacy choices form for your region, an <strong>Ad Privacy</strong> option appears in the game's Settings. The choices available depend on your region and Google's message configuration.</p>
         <h3>Advertising ID controls</h3>
         <p>You can reset or delete the advertising ID at any time in Android under <strong>Settings → Google → Ads</strong>. Deleting it means Google cannot use it to personalise ads for you, in this app or any other. The same screen is where you turn off ad personalisation across your device.</p>
         <p>Google's own explanations are worth reading directly: <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
@@ -138,12 +138,12 @@
         <h2>Permissions the app requests</h2>
         <p>For completeness, these are the permissions in the current build and what each one is for:</p>
         <div class="kv">
-          <div><dt>Internet</dt><dd>Loading the rewarded ad and contacting Google Play for purchases.</dd></div>
+          <div><dt>Internet</dt><dd>Loading interstitial ads and contacting Google Play for purchases.</dd></div>
           <div><dt>Network state</dt><dd>Knowing whether a connection exists before requesting an ad.</dd></div>
           <div><dt>Billing</dt><dd>Google Play Billing, for purchases and restore.</dd></div>
           <div><dt>Advertising ID</dt><dd>Declared by the ads SDK, for ad delivery and frequency capping.</dd></div>
           <div><dt>Vibrate</dt><dd>Haptic feedback on brick hits, which you can turn off in settings.</dd></div>
-          <div><dt>Wake lock</dt><dd>Keeping the screen on while a rewarded ad plays.</dd></div>
+          <div><dt>Wake lock</dt><dd>Supporting full-screen ad playback.</dd></div>
         </div>
         <p>None of these grants access to your files, location, contacts, camera or microphone.</p>
       </section>
