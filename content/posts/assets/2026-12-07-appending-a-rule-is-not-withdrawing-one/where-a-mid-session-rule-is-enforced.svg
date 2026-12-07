@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">Where a mid-session rule is enforced</title>
+  <desc id="figDesc">Two panels. Left, the prompt side: turn 1 is a user_input asking for a refund and the model agrees. Turn 2 carries a system_input step that removes the refund tool and adds an escalation tool while the top-level tools list stays unchanged, so the cache survives. Turn 3 asks for the refund again and the model declines because refunds are paused. Below, a note says a system_input step appends and cannot be removed, with the newest rule winning on conflict, and three chips read RULE APPENDS, NEVER REMOVED, MODEL DECIDES, with the caption THE TRANSCRIPT IS WHERE THE MODEL READS. Right, the executor side: a step proposes three points from the page, a quoted check verifies every point against the page text, a distinct check rejects two points that say the same thing, and on a failed check the run stops and the skill writes that it could not match the points back to the page so it is not going to quote them. Three chips read CODE DECIDES, STOP ENFORCED, TRACEABLE, with the caption THE EXECUTOR IS WHERE YOUR CODE DECIDES.</desc>
+  <style>
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .card { fill: #f3f5f6; stroke: #c4ccd4; stroke-width: 1; }
+    .card--stop { fill: #eef2f5; stroke: #1b3cff; stroke-width: 1.5; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: #5f6a76; }
+    .label--cobalt { fill: #1b3cff; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #46515f; }
+    .body--ink { fill: #0b1220; }
+    .note { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 10.5px; fill: #46515f; }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #0b1220; }
+    .chip-text { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #0b1220; }
+  </style>
+  <rect x="0" y="0" width="960" height="540" fill="#e9edf0"/>
+
+  <!-- LEFT PANEL: the prompt side -->
+  <rect class="panel" x="24" y="40" width="430" height="470" rx="12"/>
+  <text class="label" x="48" y="68">PROMPT SIDE</text>
+  <text class="label" x="430" y="68" text-anchor="end">GEMINI INTERACTIONS API</text>
+  <text class="body" x="48" y="88">What a system_input step changes</text>
+
+  <!-- turn 1 -->
+  <rect class="card" x="48" y="104" width="382" height="68" rx="10"/>
+  <text class="label label--cobalt" x="64" y="124">TURN 1</text>
+  <text class="body" x="64" y="142">user_input: Refund order 12345.</text>
+  <text class="body body--ink" x="64" y="160">model_output: I can issue that refund.</text>
+
+  <!-- turn 2: the system_input step -->
+  <rect class="card" x="48" y="182" width="382" height="86" rx="10"/>
+  <rect x="48" y="182" width="382" height="4" rx="2" fill="#1b3cff"/>
+  <text class="label label--cobalt" x="64" y="202">TURN 2 &#183; SYSTEM_INPUT</text>
+  <text class="body" x="64" y="220">This account is under billing review.</text>
+  <text class="body" x="64" y="238">removed_tools: issue_refund</text>
+  <text class="body" x="64" y="256">added_tools: create_escalation_ticket</text>
+
+  <!-- turn 3 -->
+  <rect class="card" x="48" y="278" width="382" height="68" rx="10"/>
+  <text class="label label--cobalt" x="64" y="298">TURN 3</text>
+  <text class="body" x="64" y="316">user_input: Refund order 12345 again.</text>
+  <text class="body body--ink" x="64" y="334">model_output: Refunds are paused here.</text>
+
+  <!-- the append rule -->
+  <rect class="card" x="48" y="356" width="382" height="64" rx="10"/>
+  <text class="label" x="64" y="376">THE APPEND RULE</text>
+  <text class="note" x="64" y="394">A system_input step stays in context for the rest of</text>
+  <text class="note" x="64" y="412">the session. On a conflict the newest rule wins.</text>
+
+  <rect x="48" y="432" width="118" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="107" y="447" text-anchor="middle">RULE APPENDS</text>
+  <rect x="174" y="432" width="132" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="240" y="447" text-anchor="middle">NEVER REMOVED</text>
+  <rect x="314" y="432" width="116" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="372" y="447" text-anchor="middle">MODEL DECIDES</text>
+
+  <text class="metric" x="48" y="480">THE TRANSCRIPT IS WHERE THE MODEL READS</text>
+
+  <!-- RIGHT PANEL: the executor side -->
+  <rect class="panel" x="506" y="40" width="430" height="470" rx="12"/>
+  <text class="label" x="530" y="68">EXECUTOR SIDE</text>
+  <text class="label" x="912" y="68" text-anchor="end">THIS SITE&#8217;S AGENT</text>
+  <text class="body" x="530" y="88">Where the rule actually holds</text>
+
+  <!-- step -->
+  <rect class="card" x="530" y="104" width="382" height="68" rx="10"/>
+  <text class="label label--cobalt" x="546" y="124">STEP &#183; PAGE.POINTS</text>
+  <text class="body" x="546" y="142">Proposes three points from the page.</text>
+  <text class="body" x="546" y="160">Nothing is quoted yet.</text>
+
+  <!-- check: quoted -->
+  <rect class="card" x="530" y="182" width="382" height="68" rx="10"/>
+  <text class="label label--cobalt" x="546" y="202">CHECK &#183; QUOTED</text>
+  <text class="body" x="546" y="220">Every point must appear in the page text.</text>
+  <text class="body" x="546" y="238">Checked against the page, not the model.</text>
+
+  <!-- check: distinct -->
+  <rect class="card" x="530" y="260" width="382" height="68" rx="10"/>
+  <text class="label label--cobalt" x="546" y="280">CHECK &#183; DISTINCT</text>
+  <text class="body" x="546" y="298">Two points that say the same thing fail.</text>
+  <text class="body" x="546" y="316">Checked before anything is composed.</text>
+
+  <!-- outcome -->
+  <rect class="card card--stop" x="530" y="338" width="382" height="92" rx="10"/>
+  <text class="label label--cobalt" x="546" y="358">ON A FAILED CHECK</text>
+  <text class="body" x="546" y="376">The run stops. The skill writes:</text>
+  <text class="note" x="546" y="396">&#8220;I could not match the points back to the page,</text>
+  <text class="note" x="546" y="412">so I am not going to quote them.&#8221;</text>
+
+  <rect x="530" y="440" width="126" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="593" y="455" text-anchor="middle">CODE DECIDES</text>
+  <rect x="664" y="440" width="134" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="731" y="455" text-anchor="middle">STOP ENFORCED</text>
+  <rect x="806" y="440" width="106" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="859" y="455" text-anchor="middle">TRACEABLE</text>
+
+  <text class="metric" x="530" y="480">THE EXECUTOR IS WHERE YOUR CODE DECIDES</text>
+</svg>

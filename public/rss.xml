@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Appending a Rule Is Not Withdrawing One</title>
+      <link>https://shobyde.com/posts/2026-12-07-appending-a-rule-is-not-withdrawing-one/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-07-appending-a-rule-is-not-withdrawing-one/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Gemini can append rules and swap tools mid-session without breaking the prompt cache, and the executor still has to authorize every call.</description>
+    </item>
     <item>
       <title>Voice Agents Break Where the Record Gets Written</title>
       <link>https://shobyde.com/posts/2026-12-04-voice-agents-break-where-the-record-gets-written/</link>
@@ -14,6 +22,14 @@
       <pubDate>Fri, 04 Dec 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>Across 213 voice-agent scenarios in nine languages, every system scored lower outside English and the errors clustered in the record.</description>
+    </item>
+    <item>
+      <title>This Week in Agents: One URI Per Agent</title>
+      <link>https://shobyde.com/posts/2026-12-04-this-week-in-agents-one-uri-per-agent/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-04-this-week-in-agents-one-uri-per-agent/</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 -0700</pubDate>
+      <category>news</category>
+      <description>Open weights and agent tooling moved the same way this week: less active overhead per model, and harnesses that surface what an agent may actually do.</description>
     </item>
     <item>
       <title>Color Is a Lookup, Spacing Is a Rule</title>
@@ -310,22 +326,6 @@
       <pubDate>Sat, 07 Nov 2026 08:00:00 -0700</pubDate>
       <category>tools</category>
       <description>Heretic 2.0 replaces abliteration with Arbitrary-Rank Ablation and rebuilds model modification around a plugin pipeline you can test and repeat.</description>
-    </item>
-    <item>
-      <title>This Week in Agents: Export Lists and Typed Streams</title>
-      <link>https://shobyde.com/posts/2026-11-06-this-week-in-agents-export-lists-and-typed-streams/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-06-this-week-in-agents-export-lists-and-typed-streams/</guid>
-      <pubDate>Fri, 06 Nov 2026 08:00:00 -0700</pubDate>
-      <category>news</category>
-      <description>The agent news this week was mostly infrastructure hardening: regulation reached for the weights themselves, and streaming settled into typed, queued, replayable protocols.</description>
-    </item>
-    <item>
-      <title>The proxy is not the boundary</title>
-      <link>https://shobyde.com/posts/2026-11-06-the-proxy-is-not-the-boundary/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-06-the-proxy-is-not-the-boundary/</guid>
-      <pubDate>Fri, 06 Nov 2026 08:00:00 -0700</pubDate>
-      <category>dev</category>
-      <description>An HN thread on running your own LLM proxy makes a point most agent stacks skip: the harness between you and the model is the real data boundary.</description>
     </item>
   </channel>
 </rss>

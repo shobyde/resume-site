@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-07-appending-a-rule-is-not-withdrawing-one",
+    "date": "2026-12-07",
+    "title": "Appending a Rule Is Not Withdrawing One",
+    "tag": "ui-direction",
+    "excerpt": "Gemini can append rules and swap tools mid-session without breaking the prompt cache, and the executor still has to authorize every call.",
+    "words": 349,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-04-voice-agents-break-where-the-record-gets-written",
     "date": "2026-12-04",
     "title": "Voice Agents Break Where the Record Gets Written",
@@ -13,8 +22,8 @@
     "date": "2026-12-04",
     "title": "This Week in Agents: One URI Per Agent",
     "tag": "news",
-    "excerpt": "Open weights and agent tooling dominated the week, and both moved in the same direction: models with less active overhead, and harnesses that surface what an agent is actually permitted to do.",
-    "words": 523,
+    "excerpt": "Open weights and agent tooling moved the same way this week: less active overhead per model, and harnesses that surface what an agent may actually do.",
+    "words": 521,
     "minutes": 3
   },
   {
