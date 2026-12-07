@@ -62,6 +62,9 @@ export default defineConfig({
         'circlosion-privacy': resolve(__dirname, 'circlosion/privacy/index.html'),
         'circlosion-terms': resolve(__dirname, 'circlosion/terms/index.html'),
         'circlosion-support': resolve(__dirname, 'circlosion/support/index.html'),
+        // Three candidate beds for the game's music, embedded so Sho can listen
+        // anywhere without the LAN page.
+        'circlosion-beds': resolve(__dirname, 'circlosion/beds/index.html'),
       },
     },
   },
