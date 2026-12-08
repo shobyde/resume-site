@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Read-Only Stops at the File Boundary</title>
+      <link>https://shobyde.com/posts/2026-12-08-read-only-stops-at-the-file-boundary/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-08-read-only-stops-at-the-file-boundary/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 -0700</pubDate>
+      <category>dev</category>
+      <description>OpenAI&#x27;s mcpfs mounts MCP servers over FUSE: tool schemas become readable files, while every call still leaves the mount with the backend&#x27;s credentials.</description>
+    </item>
     <item>
       <title>Appending a Rule Is Not Withdrawing One</title>
       <link>https://shobyde.com/posts/2026-12-07-appending-a-rule-is-not-withdrawing-one/</link>
@@ -318,14 +326,6 @@
       <pubDate>Sun, 08 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>Google&#x27;s A2UI is a declarative message format for agent-driven UIs, and the interesting part is not that agents can generate interfaces. It is the native-first constraint: the agent sends a blueprint of trusted components, and the client maps them to its own native widgets rather than running HTML in an iframe.</description>
-    </item>
-    <item>
-      <title>Heretic 2.0 makes model modification something you can test</title>
-      <link>https://shobyde.com/posts/2026-11-07-heretic-2-0-makes-model-modification-something-you-can-test/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-07-heretic-2-0-makes-model-modification-something-you-can-test/</guid>
-      <pubDate>Sat, 07 Nov 2026 08:00:00 -0700</pubDate>
-      <category>tools</category>
-      <description>Heretic 2.0 replaces abliteration with Arbitrary-Rank Ablation and rebuilds model modification around a plugin pipeline you can test and repeat.</description>
     </item>
   </channel>
 </rss>

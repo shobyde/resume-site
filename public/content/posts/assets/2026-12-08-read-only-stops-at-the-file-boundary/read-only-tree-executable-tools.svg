@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">Read-only covers the tree, not the tools inside it</title>
+  <desc id="figDesc">Left, inside a dashed boundary labelled MOUNT BOUNDARY, a read-only directory tree: /mnt/mcp with resources/foo/a/b/c, skills/demo/SKILL.md, and tools/do_stuff. The tools/do_stuff line is highlighted in cobalt, and an arrow labelled EXEC leaves that line, crosses the tree card and the dashed boundary, and points at the backend. A card below shows the tool's schema and description sitting in comments above the script, and says reading the file never calls the tool while running it does. A note says read-only covers the tree and the cached bytes, and three chips read NO FILE WRITES, TOOLS ARE EXECUTABLE, CREDENTIALS INHERITED. The caption reads READ-ONLY DESCRIBES THE FILES, NOT THE CAPABILITIES INSIDE THEM. Right, outside the boundary, a panel labelled THE BACKEND holds a card titled ONE MCP REQUEST: the script seals its arguments, the daemon sends the request, the result comes back to stdout, and every invocation sends its own. A second card titled THE CREDENTIALS says a process that can run the tool acts with the backend's MCP credentials, and that the tree is read-only while the call is not. Two chips read ONE REQUEST PER CALL and REMOTE SIDE EFFECTS. The caption reads THE MOUNT SHOWS THE CONTRACT, NOT THE CONSEQUENCES.</desc>
+  <style>
+    .boundary { fill: #fbfcfc; stroke: #1b3cff; stroke-width: 1.5; stroke-dasharray: 7 5; }
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .card { fill: #f3f5f6; stroke: #c4ccd4; stroke-width: 1; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: #5f6a76; }
+    .label--cobalt { fill: #1b3cff; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #46515f; }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; fill: #0b1220; }
+    .mono--cobalt { fill: #1b3cff; }
+    .note { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 10.5px; fill: #46515f; }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #0b1220; }
+    .chip-text { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #0b1220; }
+  </style>
+  <rect x="0" y="0" width="960" height="560" fill="#e9edf0"/>
+
+  <!-- LEFT: the mount boundary -->
+  <rect class="boundary" x="24" y="40" width="520" height="440" rx="12"/>
+  <text class="label label--cobalt" x="48" y="70">MOUNT BOUNDARY</text>
+  <text class="label" x="520" y="70" text-anchor="end">READ-ONLY FILES</text>
+  <text class="body" x="48" y="90">One MCP server, projected onto a directory</text>
+
+  <!-- the tree -->
+  <rect class="card" x="48" y="106" width="400" height="120" rx="10"/>
+  <text class="mono" x="64" y="128">/mnt/mcp</text>
+  <text class="mono" x="64" y="152">├── resources/foo/a/b/c</text>
+  <text class="mono" x="64" y="176">├── skills/demo/SKILL.md</text>
+  <text class="mono mono--cobalt" x="64" y="200">└── tools/do_stuff</text>
+
+  <!-- the exec arrow leaves the tree and crosses the boundary -->
+  <line x1="190" y1="200" x2="556" y2="200" stroke="#1b3cff" stroke-width="2"/>
+  <polygon points="556,193 570,200 556,207" fill="#1b3cff"/>
+  <text class="label label--cobalt" x="498" y="188" text-anchor="middle">EXEC</text>
+
+  <!-- the tool is a script with a schema in its comments -->
+  <rect class="card" x="48" y="242" width="472" height="112" rx="10"/>
+  <text class="label label--cobalt" x="64" y="264">TOOLS/DO_STUFF</text>
+  <text class="body" x="64" y="286">The schema and the description sit in comments</text>
+  <text class="body" x="64" y="306">above the script. Reading the file never calls</text>
+  <text class="body" x="64" y="326">the tool. Running it does.</text>
+
+  <text class="note" x="48" y="378">Read-only covers the tree and the cached bytes.</text>
+
+  <rect x="48" y="394" width="132" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="114" y="409" text-anchor="middle">NO FILE WRITES</text>
+  <rect x="192" y="394" width="150" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="267" y="409" text-anchor="middle">TOOLS ARE EXECUTABLE</text>
+  <rect x="348" y="394" width="148" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="422" y="409" text-anchor="middle">CREDENTIALS INHERITED</text>
+
+  <text class="metric" x="48" y="442">READ-ONLY DESCRIBES THE FILES</text>
+  <text class="metric" x="48" y="462">NOT THE CAPABILITIES INSIDE THEM</text>
+
+  <!-- RIGHT: outside the boundary -->
+  <rect class="panel" x="576" y="40" width="360" height="440" rx="12"/>
+  <text class="label label--cobalt" x="600" y="70">THE BACKEND</text>
+  <text class="label" x="912" y="70" text-anchor="end">OUTSIDE THE MOUNT</text>
+  <text class="body" x="600" y="90">What a tool call reaches</text>
+
+  <rect class="card" x="600" y="106" width="312" height="120" rx="10"/>
+  <text class="label label--cobalt" x="616" y="128">ONE MCP REQUEST</text>
+  <text class="body" x="616" y="150">The script seals its arguments, the</text>
+  <text class="body" x="616" y="170">daemon sends the request, and the</text>
+  <text class="body" x="616" y="190">result comes back to stdout.</text>
+  <text class="body" x="616" y="210">Every invocation sends its own.</text>
+
+  <rect class="card" x="600" y="242" width="312" height="112" rx="10"/>
+  <text class="label label--cobalt" x="616" y="264">THE CREDENTIALS</text>
+  <text class="body" x="616" y="286">A process that can run the tool acts</text>
+  <text class="body" x="616" y="306">with the backend's MCP credentials.</text>
+  <text class="body" x="616" y="326">The tree is read-only. The call is not.</text>
+
+  <rect x="600" y="394" width="148" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="674" y="409" text-anchor="middle">ONE REQUEST PER CALL</text>
+  <rect x="756" y="394" width="156" height="22" rx="6" fill="#e9edf0" stroke="#c4ccd4"/>
+  <text class="chip-text" x="834" y="409" text-anchor="middle">REMOTE SIDE EFFECTS</text>
+
+  <text class="metric" x="600" y="442">THE MOUNT SHOWS THE CONTRACT</text>
+  <text class="metric" x="600" y="462">NOT THE CONSEQUENCES</text>
+</svg>

@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-08-read-only-stops-at-the-file-boundary",
+    "date": "2026-12-08",
+    "title": "Read-Only Stops at the File Boundary",
+    "tag": "dev",
+    "excerpt": "OpenAI's mcpfs mounts MCP servers over FUSE: tool schemas become readable files, while every call still leaves the mount with the backend's credentials.",
+    "words": 342,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-07-appending-a-rule-is-not-withdrawing-one",
     "date": "2026-12-07",
     "title": "Appending a Rule Is Not Withdrawing One",
