@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Copy Was Also the Rule&#x27;s Input</title>
+      <link>https://shobyde.com/posts/2026-12-09-the-copy-was-also-the-rule-s-input/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-09-the-copy-was-also-the-rule-s-input/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 -0700</pubDate>
+      <category>dev</category>
+      <description>A rulebook for LLM slop landed this week, and running it against my own site turned up a disclosure that was load-bearing.</description>
+    </item>
     <item>
       <title>Read-Only Stops at the File Boundary</title>
       <link>https://shobyde.com/posts/2026-12-08-read-only-stops-at-the-file-boundary/</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 09 Nov 2026 08:00:00 -0700</pubDate>
       <category>project</category>
       <description>I built physics-based game engines from scratch in C++ at DigiPen, and the cohort took 3 of the 4 game design awards that year. That is the fact I can verify. What I want to talk about is why building the engine first was the right call for a student program, and what I would do differently now.</description>
-    </item>
-    <item>
-      <title>A2UI is a trust-boundary decision, not a styling preference</title>
-      <link>https://shobyde.com/posts/2026-11-08-a2ui-is-a-trust-boundary-decision-not-a-styling-preference/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-08-a2ui-is-a-trust-boundary-decision-not-a-styling-preference/</guid>
-      <pubDate>Sun, 08 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>Google&#x27;s A2UI is a declarative message format for agent-driven UIs, and the interesting part is not that agents can generate interfaces. It is the native-first constraint: the agent sends a blueprint of trusted components, and the client maps them to its own native widgets rather than running HTML in an iframe.</description>
     </item>
   </channel>
 </rss>

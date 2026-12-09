@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-09-the-copy-was-also-the-rule-s-input",
+    "date": "2026-12-09",
+    "title": "The Copy Was Also the Rule's Input",
+    "tag": "dev",
+    "excerpt": "A rulebook for LLM slop landed this week, and running it against my own site turned up a disclosure that was load-bearing.",
+    "words": 350,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-08-read-only-stops-at-the-file-boundary",
     "date": "2026-12-08",
     "title": "Read-Only Stops at the File Boundary",

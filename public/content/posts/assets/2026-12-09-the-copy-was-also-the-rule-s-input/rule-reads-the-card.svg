@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">A card's copy is also the rule's input</title>
+  <desc id="figDesc">Three panels in a row. Left panel, "THE CARD": the Boaz project card as it ships, with the subtitle "an in-browser assistant with no model" and the summary line "No model, no API key, nothing leaving the page." The two words "no model" and "no API key" are highlighted. The panel notes the card says it twice, once in the title and once in the summary. Middle panel, "THE RULE": the projects.privacy rule asks where a project keeps its data, and tests the card copy against seven words. Six are listed under "SIX PROMISES TO THE USER": no cloud, local, offline, on-device, private, nothing leaving. One is listed under "ONE IMPLEMENTATION DETAIL": no model, highlighted. Right panel, "THE OUTPUT": one shipped rule against four card copies. "AS SHIPPED" answers. "TITLE EDITED" answers, because the summary still carries the word. "SUMMARY REWRITTEN", with the line "Your data stays on your machine", matches nothing and the rule returns an empty string. "USER CLAIM KEPT", with the line "It stays on-device", answers, and six of the seven words are promises. A strip along the bottom, "THE AUDIT", records 18 mentions in visible copy across four surfaces: the boaz page 4 times, three lab pages 9 times, the labs hub once, and the home page 4 times. Beside it, the fix: put the promise on the card in the rule's own vocabulary, and stop leaning on the implementation detail to carry it.</desc>
+  <style>
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .card { fill: #f3f5f6; stroke: #c4ccd4; stroke-width: 1; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: #5f6a76; }
+    .label--cobalt { fill: #1b3cff; }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #0b1220; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #46515f; }
+    .body--ink { fill: #0b1220; }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; fill: #0b1220; }
+    .mono--cobalt { fill: #1b3cff; }
+    .mono--mute { fill: #5f6a76; }
+    .chip-text { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #fbfcfc; }
+    .chip-text--ink { fill: #0b1220; }
+  </style>
+  <rect x="0" y="0" width="960" height="520" fill="#e9edf0"/>
+
+  <!-- LEFT: the card -->
+  <rect class="panel" x="24" y="40" width="240" height="330" rx="12"/>
+  <text class="label label--cobalt" x="44" y="68">THE CARD</text>
+  <text class="label" x="244" y="68" text-anchor="end">WHAT A VISITOR SEES</text>
+  <text class="body" x="44" y="88">The Boaz project card, as shipped.</text>
+
+  <rect class="card" x="44" y="102" width="208" height="152" rx="10"/>
+  <text class="mono mono--cobalt" x="60" y="124">Boaz</text>
+  <text class="mono" x="60" y="146">an in-browser assistant</text>
+  <rect class="mark" x="57" y="152" width="90" height="17" rx="3" fill="#e4ff3d"/>
+  <text class="mono" x="60" y="164">with no model</text>
+  <rect class="mark" x="57" y="176" width="148" height="17" rx="3" fill="#e4ff3d"/>
+  <text class="mono" x="60" y="188">No model, no API key,</text>
+  <text class="mono" x="60" y="208">nothing leaving the page.</text>
+
+  <text class="body" x="44" y="282">The card says it twice: once in</text>
+  <text class="body" x="44" y="298">the title, once in the summary.</text>
+  <text class="metric" x="44" y="340">VISITOR-FACING COPY</text>
+
+  <!-- arrow: card into rule -->
+  <line x1="264" y1="205" x2="300" y2="205" stroke="#1b3cff" stroke-width="2"/>
+  <polygon points="292,199 300,205 292,211" fill="#1b3cff"/>
+
+  <!-- MIDDLE: the rule -->
+  <rect class="panel" x="300" y="40" width="240" height="330" rx="12"/>
+  <text class="label label--cobalt" x="320" y="68">THE RULE</text>
+  <text class="label" x="520" y="68" text-anchor="end">PROJECTS.PRIVACY</text>
+  <text class="body" x="320" y="88">It asks where a project keeps its</text>
+  <text class="body" x="320" y="104">data, then tests the card copy</text>
+  <text class="body" x="320" y="120">against seven words.</text>
+
+  <text class="label" x="320" y="146">SIX PROMISES TO THE USER</text>
+  <text class="mono" x="320" y="166">no cloud</text>
+  <text class="mono" x="320" y="184">local</text>
+  <text class="mono" x="320" y="202">offline</text>
+  <text class="mono" x="320" y="220">on-device</text>
+  <text class="mono" x="320" y="238">private</text>
+  <text class="mono" x="320" y="256">nothing leaving</text>
+
+  <text class="label" x="320" y="286">ONE IMPLEMENTATION DETAIL</text>
+  <rect class="mark" x="317" y="292" width="74" height="17" rx="3" fill="#e4ff3d"/>
+  <text class="mono" x="320" y="304">no model</text>
+
+  <text class="metric" x="320" y="340">THE WORD THAT MATCHES</text>
+
+  <!-- arrow: rule into output -->
+  <line x1="540" y1="205" x2="576" y2="205" stroke="#1b3cff" stroke-width="2"/>
+  <polygon points="568,199 576,205 568,211" fill="#1b3cff"/>
+
+  <!-- RIGHT: the output -->
+  <rect class="panel" x="576" y="40" width="360" height="330" rx="12"/>
+  <text class="label label--cobalt" x="596" y="68">THE OUTPUT</text>
+  <text class="label" x="916" y="68" text-anchor="end">ONE SHIPPED RULE</text>
+  <text class="body" x="596" y="88">Four card copies, four results.</text>
+
+  <text class="mono mono--cobalt" x="596" y="116">AS SHIPPED</text>
+  <rect class="chip" x="768" y="104" width="78" height="20" rx="4" fill="#1b3cff"/>
+  <text class="chip-text" x="807" y="118" text-anchor="middle">ANSWERS</text>
+  <text class="body" x="596" y="136">no model in the title, and in the summary.</text>
+
+  <text class="mono mono--cobalt" x="596" y="172">TITLE EDITED</text>
+  <rect class="chip" x="768" y="160" width="78" height="20" rx="4" fill="#1b3cff"/>
+  <text class="chip-text" x="807" y="174" text-anchor="middle">ANSWERS</text>
+  <text class="body" x="596" y="192">The summary still carries the word.</text>
+
+  <text class="mono mono--cobalt" x="596" y="228">SUMMARY REWRITTEN</text>
+  <rect class="chip" x="768" y="216" width="78" height="20" rx="4" fill="#e4ff3d"/>
+  <text class="chip-text chip-text--ink" x="807" y="230" text-anchor="middle">EMPTY</text>
+  <text class="body body--ink" x="596" y="248">"Your data stays on your machine"</text>
+  <text class="body" x="596" y="264">matches nothing, so the rule returns an empty string.</text>
+
+  <text class="mono mono--cobalt" x="596" y="300">USER CLAIM KEPT</text>
+  <rect class="chip" x="768" y="288" width="78" height="20" rx="4" fill="#1b3cff"/>
+  <text class="chip-text" x="807" y="302" text-anchor="middle">ANSWERS</text>
+  <text class="body body--ink" x="596" y="320">"It stays on-device" matches.</text>
+  <text class="body" x="596" y="336">Six of the seven words are promises to the user.</text>
+
+  <text class="metric" x="596" y="360">THE COPY DECIDES THE ANSWER</text>
+
+  <!-- BOTTOM: the audit and the fix -->
+  <rect class="panel" x="24" y="392" width="912" height="108" rx="12"/>
+  <text class="label label--cobalt" x="44" y="418">THE AUDIT</text>
+  <text class="label" x="916" y="418" text-anchor="end">WHAT I FOUND</text>
+  <text class="metric" x="44" y="442">18 MENTIONS IN VISIBLE COPY</text>
+  <text class="body" x="44" y="462">On four surfaces: /boaz/ (4), three lab pages (9), the labs hub (1), the home page (4).</text>
+  <text class="body" x="44" y="482">Each one tells the visitor how the thing is built, not what it does for them.</text>
+
+  <rect class="card" x="580" y="428" width="336" height="58" rx="8"/>
+  <text class="body body--ink" x="596" y="448">The fix: put the promise on the card in the</text>
+  <text class="body body--ink" x="596" y="464">rule's own vocabulary, and stop leaning on</text>
+  <text class="body body--ink" x="596" y="480">the implementation detail to carry it.</text>
+</svg>
