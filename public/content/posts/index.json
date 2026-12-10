@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-10-portability-is-a-property-of-the-binding",
+    "date": "2026-12-10",
+    "title": "Portability is a property of the binding",
+    "tag": "dev",
+    "excerpt": "My agent's manifest is the only part that crosses a process boundary, so I ran the counterfactual on the rules that are not in it.",
+    "words": 356,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-09-the-copy-was-also-the-rule-s-input",
     "date": "2026-12-09",
     "title": "The Copy Was Also the Rule's Input",

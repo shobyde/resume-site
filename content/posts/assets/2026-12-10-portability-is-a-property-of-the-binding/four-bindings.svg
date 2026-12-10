@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">Four bindings decide whether an agent rule travels</title>
+  <desc id="figDesc">Three panels in a row with arrows between them. Left panel, "FOUR BINDINGS": four rows showing where a rule's facts come from and how far each travels. Row one, asked(?T), the term the visitor typed, verdict TRAVELS. Row two, field(email, ?V), a value the host's page scan found, verdict TRAVELS IF THE HOST SCANS. Row three, toFacts(...), facts from a tool result the host ran, verdict ONLY IF THE HOST RUNS THE TOOL. Row four, DATA.contact, the host's own module with no scan needed, verdict DOES NOT TRAVEL. Middle panel, "THE RULE": the projects.stack rule written as project_stack(?P, ?S) :- uses(?P, ?S), project(?P, ?N), asked(?N), with the note that the rule is identical in both runs and only the host changes. It carries 15 answer rules, 5 Datalog rules and 1 skill. Right panel, "THE COUNTERFACTUAL": the same question, "what stack does Hobnob use", asked twice. With the host serving the tool the answer reads "Hobnob is built with Whisper (large-v3-turbo), Local GGUF LLMs, Live captions, macOS...". With the host ignoring the tool the engine returns a tool request, {"tool":"projects.list","arguments":{}}, and no answer at all. A strip along the bottom, "WHAT THE MANIFEST CARRIES", counts 31 capabilities, being 11 action, 11 query, 2 knowledge and 7 route, then 15 answer rules with 0 in the manifest, 5 Datalog rules with 0 in the manifest, and 1 skill with 0 in the manifest and not wired to the panel.</desc>
+  <style>
+    .canvas { fill: #e9edf0; }
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .strip { fill: #f3f5f6; stroke: #c4ccd4; stroke-width: 1; }
+    .card { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: #5f6a76; }
+    .label--cobalt { fill: #1b3cff; }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #0b1220; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #46515f; }
+    .body--ink { fill: #0b1220; }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; fill: #0b1220; }
+    .mono--cobalt { fill: #1b3cff; }
+    .mono--mute { fill: #5f6a76; }
+    .chip { fill: #e4ff3d; stroke: #c6e600; stroke-width: 1; }
+    .chip--cobalt { fill: #fbfcfc; stroke: #1b3cff; stroke-width: 1.2; }
+    .chip--ink { fill: #0b1220; stroke: #0b1220; stroke-width: 1; }
+    .chip-text { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #0b1220; }
+    .chip-text--cobalt { fill: #1b3cff; }
+    .chip-text--light { fill: #f4f6f7; }
+  </style>
+  <rect class="canvas" x="0" y="0" width="960" height="560"/>
+
+  <!-- LEFT: the four bindings -->
+  <rect class="panel" x="24" y="52" width="320" height="372" rx="12"/>
+  <text class="label label--cobalt" x="44" y="78">FOUR BINDINGS</text>
+  <text class="label" x="324" y="78" text-anchor="end">WHERE FACTS COME FROM</text>
+
+  <rect class="card" x="44" y="88" width="280" height="76" rx="8"/>
+  <text class="mono mono--cobalt" x="58" y="110">asked(?T)</text>
+  <text class="body" x="58" y="128">the term the visitor typed</text>
+  <rect class="chip" x="58" y="136" width="64" height="18" rx="4"/>
+  <text class="chip-text" x="90" y="149" text-anchor="middle">TRAVELS</text>
+
+  <rect class="card" x="44" y="172" width="280" height="76" rx="8"/>
+  <text class="mono mono--cobalt" x="58" y="194">field(email, ?V)</text>
+  <text class="body" x="58" y="212">a value the host's page scan found</text>
+  <rect class="chip chip--cobalt" x="58" y="220" width="183" height="18" rx="4"/>
+  <text class="chip-text chip-text--cobalt" x="149" y="233" text-anchor="middle">TRAVELS IF THE HOST SCANS</text>
+
+  <rect class="card" x="44" y="256" width="280" height="76" rx="8"/>
+  <text class="mono mono--cobalt" x="58" y="278">toFacts(...)</text>
+  <text class="body" x="58" y="296">facts from a tool result the host ran</text>
+  <rect class="chip chip--cobalt" x="58" y="304" width="221" height="18" rx="4"/>
+  <text class="chip-text chip-text--cobalt" x="168" y="317" text-anchor="middle">ONLY IF THE HOST RUNS THE TOOL</text>
+
+  <rect class="card" x="44" y="340" width="280" height="76" rx="8"/>
+  <text class="mono mono--cobalt" x="58" y="362">DATA.contact</text>
+  <text class="body" x="58" y="380">the host's own module, no scan needed</text>
+  <rect class="chip chip--ink" x="58" y="388" width="114" height="18" rx="4"/>
+  <text class="chip-text chip-text--light" x="115" y="401" text-anchor="middle">DOES NOT TRAVEL</text>
+
+  <!-- arrow: bindings into the rule -->
+  <line x1="344" y1="238" x2="368" y2="238" stroke="#1b3cff" stroke-width="2"/>
+  <polygon points="360,232 368,238 360,244" fill="#1b3cff"/>
+
+  <!-- MIDDLE: the rule -->
+  <rect class="panel" x="368" y="52" width="216" height="372" rx="12"/>
+  <text class="label label--cobalt" x="388" y="78">THE RULE</text>
+  <text class="label" x="564" y="78" text-anchor="end">PROJECTS.STACK</text>
+
+  <rect class="card" x="388" y="92" width="176" height="148" rx="8"/>
+  <text class="mono mono--mute" x="402" y="116">projects.stack</text>
+  <text class="mono" x="402" y="142">project_stack(?P, ?S)</text>
+  <text class="mono" x="402" y="162">:- uses(?P, ?S),</text>
+  <text class="mono" x="402" y="182">project(?P, ?N),</text>
+  <text class="mono" x="402" y="202">asked(?N).</text>
+
+  <text class="body body--ink" x="388" y="266">The rule is identical in</text>
+  <text class="body body--ink" x="388" y="284">both runs. The host is</text>
+  <text class="body body--ink" x="388" y="302">what changes.</text>
+
+  <text class="metric" x="388" y="342">15 ANSWER RULES</text>
+  <text class="body" x="388" y="364">5 DATALOG RULES</text>
+  <text class="body" x="388" y="386">1 SKILL</text>
+
+  <!-- arrow: the rule into the counterfactual -->
+  <line x1="584" y1="238" x2="608" y2="238" stroke="#1b3cff" stroke-width="2"/>
+  <polygon points="600,232 608,238 600,244" fill="#1b3cff"/>
+
+  <!-- RIGHT: the counterfactual -->
+  <rect class="panel" x="608" y="52" width="328" height="372" rx="12"/>
+  <text class="label label--cobalt" x="628" y="78">THE COUNTERFACTUAL</text>
+  <text class="label" x="916" y="78" text-anchor="end">ONE QUESTION, TWO HOSTS</text>
+
+  <rect class="card" x="628" y="92" width="288" height="150" rx="8"/>
+  <text class="mono mono--cobalt" x="642" y="116">HOST SERVES THE TOOL</text>
+  <text class="body" x="642" y="136">the question:</text>
+  <text class="mono" x="642" y="156">what stack does Hobnob use</text>
+  <text class="mono" x="642" y="182">Hobnob is built with Whisper</text>
+  <text class="mono" x="642" y="198">(large-v3-turbo), Local GGUF</text>
+  <text class="mono" x="642" y="214">LLMs, Live captions, macOS...</text>
+
+  <rect class="card" x="628" y="262" width="288" height="138" rx="8"/>
+  <text class="mono mono--cobalt" x="642" y="288">HOST IGNORES THE TOOL</text>
+  <text class="mono" x="642" y="314">"tool":"projects.list",</text>
+  <text class="mono" x="642" y="332">"arguments":{}}</text>
+  <text class="body" x="642" y="358">a tool request, and no</text>
+  <text class="body" x="642" y="376">answer at all.</text>
+
+  <!-- BOTTOM: what the manifest carries -->
+  <rect class="strip" x="24" y="440" width="912" height="104" rx="10"/>
+  <text class="label label--cobalt" x="44" y="464">WHAT THE MANIFEST CARRIES</text>
+  <text class="label" x="916" y="464" text-anchor="end">THE PART THAT CROSSES A BOUNDARY ALONE</text>
+
+  <text class="metric" x="44" y="494">31 CAPABILITIES</text>
+  <text class="metric" x="262" y="494">15 ANSWER RULES</text>
+  <text class="metric" x="480" y="494">5 DATALOG RULES</text>
+  <text class="metric" x="698" y="494">1 SKILL</text>
+
+  <text class="body" x="44" y="516">11 action, 11 query,</text>
+  <text class="body" x="44" y="534">2 knowledge, 7 route</text>
+  <text class="body" x="262" y="516">0 in the manifest.</text>
+  <text class="body" x="262" y="534">they live in knowledge.js</text>
+  <text class="body" x="480" y="516">0 in the manifest.</text>
+  <text class="body" x="480" y="534">same file, same block</text>
+  <text class="body" x="698" y="516">0 in the manifest.</text>
+  <text class="body" x="698" y="534">not wired to the panel</text>
+</svg>

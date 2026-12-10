@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Portability is a property of the binding</title>
+      <link>https://shobyde.com/posts/2026-12-10-portability-is-a-property-of-the-binding/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-10-portability-is-a-property-of-the-binding/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 -0700</pubDate>
+      <category>dev</category>
+      <description>My agent&#x27;s manifest is the only part that crosses a process boundary, so I ran the counterfactual on the rules that are not in it.</description>
+    </item>
     <item>
       <title>The Copy Was Also the Rule&#x27;s Input</title>
       <link>https://shobyde.com/posts/2026-12-09-the-copy-was-also-the-rule-s-input/</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 09 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>CopilotKit now ships a native Vue SDK over AG-UI, so one agent can drive React, Vue, React Native, or Angular frontends. The bet is on the protocol layer, not the components.</description>
-    </item>
-    <item>
-      <title>Building a Physics Engine From First Principles at DigiPen</title>
-      <link>https://shobyde.com/posts/2026-11-09-building-a-physics-engine-from-first-principles-at-digipen/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-09-building-a-physics-engine-from-first-principles-at-digipen/</guid>
-      <pubDate>Mon, 09 Nov 2026 08:00:00 -0700</pubDate>
-      <category>project</category>
-      <description>I built physics-based game engines from scratch in C++ at DigiPen, and the cohort took 3 of the 4 game design awards that year. That is the fact I can verify. What I want to talk about is why building the engine first was the right call for a student program, and what I would do differently now.</description>
     </item>
   </channel>
 </rss>
