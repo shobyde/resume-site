@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">A call id and a capability id are not the same key</title>
+  <desc id="figDesc">Two panels. Left panel, "CALL ID", what the protocol gives: two rows, call_a and call_b, each with three chips reading running, progress and final, under the note that each result names the call it belongs to, so two calls to the same tool can be open at once and the second result cannot overwrite the first. Right panel, "CAPABILITY ID", what my engine has: a transcript with a visitor message, a dashed window labelled "read from here" that holds a dropped result "projects.list -> Whisper, Local GGUF" and a read result "projects.list -> SQLite", then a second visitor message after which the window resets; one slot per tool, and the last result for it wins. A strip along the bottom, "WHAT THE SHIPPED ENGINE DOES", lists three results from scripts/check_open_call.mjs: a running result is read as data, so there is no plan and no mention of running, and with a payload in it the engine answers anyway; a late result falls out of the window; and two results means the second replaces the first, so Whisper is gone and the answer is "Hobnob is built with SQLite." The strip also records 3 call states, running, done and failed, with 2 writes to the state, one at build and one at finish, and 1 slot per tool where the last result wins.</desc>
+  <style>
+    .canvas { fill: #e9edf0; }
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .strip { fill: #f3f5f6; stroke: #c4ccd4; stroke-width: 1; }
+    .card { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1; }
+    .row { fill: #f3f5f6; stroke: #c4ccd4; stroke-width: 1; }
+    .row--dead { fill: #f3f5f6; stroke: #8c97a3; stroke-width: 1; stroke-dasharray: 3 3; }
+    .row--live { fill: #e4ff3d; stroke: #c6e600; stroke-width: 1; }
+    .window { fill: none; stroke: #1b3cff; stroke-width: 1.2; stroke-dasharray: 4 3; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: #5f6a76; }
+    .label--cobalt { fill: #1b3cff; }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #0b1220; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #46515f; }
+    .body--ink { fill: #0b1220; }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; fill: #0b1220; }
+    .mono--cobalt { fill: #1b3cff; }
+    .mono--mute { fill: #5f6a76; }
+    .chip { fill: #e4ff3d; stroke: #c6e600; stroke-width: 1; }
+    .chip--cobalt { fill: #fbfcfc; stroke: #1b3cff; stroke-width: 1.2; }
+    .chip--ink { fill: #0b1220; stroke: #0b1220; stroke-width: 1; }
+    .chip-text { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #0b1220; }
+    .chip-text--cobalt { fill: #1b3cff; }
+    .chip-text--light { fill: #f4f6f7; }
+  </style>
+  <rect class="canvas" x="0" y="0" width="960" height="640"/>
+
+  <!-- LEFT: the call keyed channel -->
+  <rect class="panel" x="24" y="52" width="436" height="404" rx="12"/>
+  <text class="label label--cobalt" x="44" y="78">CALL ID</text>
+  <text class="label" x="440" y="78" text-anchor="end">WHAT THE PROTOCOL GIVES</text>
+  <text class="body" x="44" y="102">each call keeps its own row</text>
+
+  <rect class="card" x="44" y="116" width="396" height="96" rx="8"/>
+  <text class="mono mono--cobalt" x="58" y="141">call_a</text>
+  <rect class="chip" x="140" y="126" width="88" height="22" rx="4"/>
+  <text class="chip-text" x="184" y="141" text-anchor="middle">running</text>
+  <rect class="chip chip--cobalt" x="236" y="126" width="88" height="22" rx="4"/>
+  <text class="chip-text chip-text--cobalt" x="280" y="141" text-anchor="middle">progress</text>
+  <rect class="chip chip--ink" x="332" y="126" width="88" height="22" rx="4"/>
+  <text class="chip-text chip-text--light" x="376" y="141" text-anchor="middle">final</text>
+  <text class="mono mono--mute" x="58" y="176">the call stays open across turns</text>
+  <text class="body" x="58" y="196">a result names the call it belongs to.</text>
+
+  <rect class="card" x="44" y="220" width="396" height="96" rx="8"/>
+  <text class="mono mono--cobalt" x="58" y="245">call_b</text>
+  <rect class="chip" x="140" y="230" width="88" height="22" rx="4"/>
+  <text class="chip-text" x="184" y="245" text-anchor="middle">running</text>
+  <rect class="chip chip--cobalt" x="236" y="230" width="88" height="22" rx="4"/>
+  <text class="chip-text chip-text--cobalt" x="280" y="245" text-anchor="middle">progress</text>
+  <rect class="chip chip--ink" x="332" y="230" width="88" height="22" rx="4"/>
+  <text class="chip-text chip-text--light" x="376" y="245" text-anchor="middle">final</text>
+  <text class="mono mono--mute" x="58" y="280">two calls to the same tool,</text>
+  <text class="body" x="58" y="300">both open at the same time.</text>
+
+  <text class="metric" x="44" y="346">2 CALLS, 2 SLOTS</text>
+  <text class="body" x="44" y="368">each result carries the id of the call it belongs to.</text>
+  <text class="body" x="44" y="386">the second result cannot overwrite the first.</text>
+
+  <!-- RIGHT: the capability keyed channel -->
+  <rect class="panel" x="484" y="52" width="452" height="404" rx="12"/>
+  <text class="label label--cobalt" x="504" y="78">CAPABILITY ID</text>
+  <text class="label" x="916" y="78" text-anchor="end">WHAT MY ENGINE HAS</text>
+  <text class="body" x="504" y="102">each tool has one slot, rebuilt each turn</text>
+
+  <rect class="card" x="504" y="116" width="412" height="232" rx="8"/>
+  <rect class="row" x="524" y="126" width="372" height="26" rx="5"/>
+  <text class="mono" x="536" y="144">visitor: what stack does Hobnob use</text>
+
+  <rect class="window" x="516" y="158" width="388" height="112" rx="8"/>
+  <text class="mono mono--mute" x="536" y="172">read from here</text>
+
+  <rect class="row row--dead" x="524" y="182" width="372" height="26" rx="5"/>
+  <text class="mono mono--mute" x="536" y="200">projects.list -&gt; Whisper, Local GGUF</text>
+  <text class="mono mono--mute" x="884" y="200" text-anchor="end">dropped</text>
+
+  <rect class="row row--live" x="524" y="214" width="372" height="26" rx="5"/>
+  <text class="mono" x="536" y="232">projects.list -&gt; SQLite</text>
+  <text class="mono mono--cobalt" x="884" y="232" text-anchor="end">read</text>
+
+  <rect class="row" x="524" y="278" width="372" height="26" rx="5"/>
+  <text class="mono" x="536" y="296">visitor: who is he</text>
+  <text class="mono mono--mute" x="884" y="296" text-anchor="end">the window resets</text>
+
+  <text class="metric" x="504" y="372">1 SLOT PER TOOL</text>
+  <rect class="chip chip--ink" x="504" y="384" width="118" height="20" rx="4"/>
+  <text class="chip-text chip-text--light" x="563" y="398" text-anchor="middle">projects.list</text>
+  <text class="body" x="634" y="398">the last result for it wins</text>
+  <text class="body" x="504" y="428">the window is the messages after the visitor's last one.</text>
+
+  <!-- BOTTOM: what the shipped engine does -->
+  <rect class="strip" x="24" y="472" width="912" height="152" rx="10"/>
+  <text class="label label--cobalt" x="44" y="496">WHAT THE SHIPPED ENGINE DOES</text>
+  <text class="label" x="916" y="496" text-anchor="end">SCRIPTS/CHECK_OPEN_CALL.MJS</text>
+
+  <text class="mono mono--cobalt" x="44" y="524">1. A RUNNING RESULT</text>
+  <text class="body" x="44" y="546">read as data. no plan, no</text>
+  <text class="body" x="44" y="564">mention of running. with a</text>
+  <text class="body" x="44" y="582">payload, it answers anyway.</text>
+
+  <text class="mono mono--cobalt" x="340" y="524">2. A LATE RESULT</text>
+  <text class="body" x="340" y="546">the transcript still holds it.</text>
+  <text class="body" x="340" y="564">the window has moved on, so the</text>
+  <text class="body" x="340" y="582">engine does not read it.</text>
+
+  <text class="mono mono--cobalt" x="636" y="524">3. TWO RESULTS</text>
+  <text class="body" x="636" y="546">the second replaces the first.</text>
+  <text class="body" x="636" y="564">Whisper is gone and the answer</text>
+  <text class="body" x="636" y="582">is "Hobnob is built with SQLite."</text>
+
+  <text class="metric" x="44" y="612">3 CALL STATES</text>
+  <text class="body" x="160" y="612">running, done, failed</text>
+  <text class="metric" x="340" y="612">2 WRITES</text>
+  <text class="body" x="430" y="612">one at build, one at finish</text>
+  <text class="metric" x="636" y="612">1 SLOT PER TOOL</text>
+  <text class="body" x="780" y="612">last result wins</text>
+</svg>

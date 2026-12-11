@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Call ID and a Capability ID Are Not the Same Key</title>
+      <link>https://shobyde.com/posts/2026-12-11-a-call-id-and-a-capability-id-are-not-the-same-key/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-11-a-call-id-and-a-capability-id-are-not-the-same-key/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Anthropic&#x27;s async tools shipped this week, and every result they send carries the id of the call it belongs to.</description>
+    </item>
     <item>
       <title>Portability is a property of the binding</title>
       <link>https://shobyde.com/posts/2026-12-10-portability-is-a-property-of-the-binding/</link>
@@ -318,14 +326,6 @@
       <pubDate>Tue, 10 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>The conversation stream and the activity stream are different things, and conflating them is why agent UIs feel broken.</description>
-    </item>
-    <item>
-      <title>CopilotKit&#x27;s Vue SDK Is a Bet on the Protocol Layer</title>
-      <link>https://shobyde.com/posts/2026-11-09-copilotkit-s-vue-sdk-is-a-bet-on-the-protocol-layer/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-09-copilotkit-s-vue-sdk-is-a-bet-on-the-protocol-layer/</guid>
-      <pubDate>Mon, 09 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>CopilotKit now ships a native Vue SDK over AG-UI, so one agent can drive React, Vue, React Native, or Angular frontends. The bet is on the protocol layer, not the components.</description>
     </item>
   </channel>
 </rss>

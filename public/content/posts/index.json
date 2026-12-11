@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-11-a-call-id-and-a-capability-id-are-not-the-same-key",
+    "date": "2026-12-11",
+    "title": "A Call ID and a Capability ID Are Not the Same Key",
+    "tag": "ui-direction",
+    "excerpt": "Anthropic's async tools shipped this week, and every result they send carries the id of the call it belongs to.",
+    "words": 339,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-10-portability-is-a-property-of-the-binding",
     "date": "2026-12-10",
     "title": "Portability is a property of the binding",
