@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-11-this-week-in-agents-prove-it-then-publish-it",
+    "date": "2026-12-11",
+    "title": "This Week in Agents: Prove It, Then Publish It",
+    "tag": "news",
+    "excerpt": "A prompt injection shipped on every GitLab issue page, a coding agent ships with a signed, verifiable ledger, and US drafts would make a quantized derivative a frontier model.",
+    "words": 558,
+    "minutes": 3
+  },
+  {
     "slug": "2026-12-11-a-call-id-and-a-capability-id-are-not-the-same-key",
     "date": "2026-12-11",
     "title": "A Call ID and a Capability ID Are Not the Same Key",
