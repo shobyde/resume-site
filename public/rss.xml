@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>An Editable Figure Needs Names</title>
+      <link>https://shobyde.com/posts/2026-12-12-an-editable-figure-needs-names/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-12-an-editable-figure-needs-names/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Qwen-SVG argues for editable output, so I audited my own figures and found that not one of their parts can be named.</description>
+    </item>
     <item>
       <title>This Week in Agents: Prove It, Then Publish It</title>
       <link>https://shobyde.com/posts/2026-12-11-this-week-in-agents-prove-it-then-publish-it/</link>
@@ -318,14 +326,6 @@
       <pubDate>Thu, 12 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>KVARK Sparkle 1.1 is a 27B document Q&amp;A model that declines 91.5% of unanswerable questions, released under Apache 2.0.</description>
-    </item>
-    <item>
-      <title>Agent Memory Is a Diff Problem, Not a Graph Problem</title>
-      <link>https://shobyde.com/posts/2026-11-11-agent-memory-is-a-diff-problem-not-a-graph-problem/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-11-agent-memory-is-a-diff-problem-not-a-graph-problem/</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>Rendering an agent&#x27;s memory as a graph is a debugging move, and the diff view is the part that matters.</description>
     </item>
   </channel>
 </rss>

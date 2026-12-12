@@ -19,5 +19,6 @@ public/*
 !public/_redirects
 scripts/__pycache__/
 .worktrees/
+.tmp-token-scope/
 
 .boaz/

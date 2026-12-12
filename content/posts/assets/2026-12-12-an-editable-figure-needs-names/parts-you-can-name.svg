@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 672" width="960" height="672" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">An editable figure needs names</title>
+  <desc id="figDesc">Two panels above a strip. Left panel, "AN EDITABLE FIGURE", showing three cards, each wrapped in its own group with an id on it: a part rectangle beside the id cue-strip and the note that the strip is what you can recolor; id legend for the key you can swap; id footer for the note you can rewrite. Below them, the note that a part you can name is the difference, not the file format, and that the selector reaches one group rather than the whole file. Right panel, "WHAT MY FIGURES ARE", showing a grid of thirteen small figure thumbnails each filled with label bars, then three counts: 471 text labels in 682 drawn elements, 2 groups across all 13 figures, and 0 ids, so no part can be named. A strip along the bottom, "WHAT THE BROWSER DOES WITH THE PALETTE", records three results measured in Chromium from scripts/check_img_token_scope.py: inlined in the page the token resolves to rgb(27, 60, 255); referenced by an img tag it resolves to rgb(0, 0, 0); with a literal fallback in the var() it resolves to rgb(27, 60, 255) again. The strip also records the audit: name a part, and check it carries its own defaults, with the script check_figure_editable_names.py failing if the numbers drift.</desc>
+  <style>
+    .canvas { fill: var(--canvas, #e9edf0); }
+    .panel { fill: var(--surface, #fbfcfc); stroke: var(--line, #c4ccd4); stroke-width: 1.5; }
+    .strip { fill: var(--canvas-2, #f3f5f6); stroke: var(--line, #c4ccd4); stroke-width: 1; }
+    .card { fill: var(--surface, #fbfcfc); stroke: var(--line, #c4ccd4); stroke-width: 1; }
+    .part { fill: var(--cobalt, #1b3cff); stroke: var(--cobalt-deep, #0d27c7); stroke-width: 1; }
+    .thumb { fill: var(--surface, #fbfcfc); stroke: var(--line, #c4ccd4); stroke-width: 1; }
+    .bar { fill: var(--line-strong, #8c97a3); }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: var(--mute, #5f6a76); }
+    .label--cobalt { fill: var(--cobalt, #1b3cff); }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: var(--ink, #0b1220); }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: var(--dim, #46515f); }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; fill: var(--ink, #0b1220); }
+    .mono--cobalt { fill: var(--cobalt, #1b3cff); }
+  </style>
+  <rect class="canvas" x="0" y="0" width="960" height="672"/>
+
+  <!-- LEFT: what an editable figure looks like -->
+  <g id="editable-panel">
+    <rect class="panel" x="24" y="52" width="436" height="404" rx="12"/>
+    <text class="label label--cobalt" x="44" y="78">AN EDITABLE FIGURE</text>
+    <text class="label" x="440" y="78" text-anchor="end">WHAT EDITABLE MEANS</text>
+    <text class="body" x="44" y="102">one group per part, one id per group</text>
+
+    <g id="part-cue">
+      <rect class="card" x="44" y="118" width="396" height="56" rx="8"/>
+      <rect class="part" x="58" y="134" width="40" height="24" rx="3"/>
+      <text class="mono mono--cobalt" x="112" y="142">id="cue-strip"</text>
+      <text class="body" x="112" y="160">the strip you can recolor</text>
+    </g>
+
+    <g id="part-legend">
+      <rect class="card" x="44" y="186" width="396" height="56" rx="8"/>
+      <rect class="part" x="58" y="202" width="40" height="24" rx="3"/>
+      <text class="mono mono--cobalt" x="112" y="210">id="legend"</text>
+      <text class="body" x="112" y="228">the key you can swap</text>
+    </g>
+
+    <g id="part-footer">
+      <rect class="card" x="44" y="254" width="396" height="56" rx="8"/>
+      <rect class="part" x="58" y="270" width="40" height="24" rx="3"/>
+      <text class="mono mono--cobalt" x="112" y="278">id="footer"</text>
+      <text class="body" x="112" y="296">the note you can rewrite</text>
+    </g>
+
+    <text class="metric" x="44" y="336">A PART YOU CAN NAME</text>
+    <text class="body" x="44" y="358">structure is the difference, not the file format.</text>
+    <text class="body" x="44" y="378">the selector reaches one group, not the whole file.</text>
+  </g>
+
+  <!-- RIGHT: what my figures actually are -->
+  <g id="my-figures-panel">
+    <rect class="panel" x="484" y="52" width="452" height="404" rx="12"/>
+    <text class="label label--cobalt" x="504" y="78">WHAT MY FIGURES ARE</text>
+    <text class="label" x="916" y="78" text-anchor="end">13 FIGURES, BEFORE THIS ONE</text>
+    <text class="body" x="504" y="102">hand-authored, then audited</text>
+
+    <g id="figure-grid">
+      <rect class="thumb" x="504" y="118" width="72" height="52" rx="6"/>
+      <rect class="bar" x="514" y="128" width="52" height="4" rx="2"/>
+      <rect class="bar" x="514" y="138" width="40" height="4" rx="2"/>
+      <rect class="bar" x="514" y="148" width="46" height="4" rx="2"/>
+      <rect class="bar" x="514" y="158" width="28" height="4" rx="2"/>
+
+      <rect class="thumb" x="589" y="118" width="72" height="52" rx="6"/>
+      <rect class="bar" x="599" y="128" width="44" height="4" rx="2"/>
+      <rect class="bar" x="599" y="138" width="52" height="4" rx="2"/>
+      <rect class="bar" x="599" y="148" width="34" height="4" rx="2"/>
+      <rect class="bar" x="599" y="158" width="48" height="4" rx="2"/>
+
+      <rect class="thumb" x="674" y="118" width="72" height="52" rx="6"/>
+      <rect class="bar" x="684" y="128" width="50" height="4" rx="2"/>
+      <rect class="bar" x="684" y="138" width="36" height="4" rx="2"/>
+      <rect class="bar" x="684" y="148" width="52" height="4" rx="2"/>
+      <rect class="bar" x="684" y="158" width="42" height="4" rx="2"/>
+
+      <rect class="thumb" x="759" y="118" width="72" height="52" rx="6"/>
+      <rect class="bar" x="769" y="128" width="38" height="4" rx="2"/>
+      <rect class="bar" x="769" y="138" width="48" height="4" rx="2"/>
+      <rect class="bar" x="769" y="148" width="30" height="4" rx="2"/>
+      <rect class="bar" x="769" y="158" width="44" height="4" rx="2"/>
+
+      <rect class="thumb" x="844" y="118" width="72" height="52" rx="6"/>
+      <rect class="bar" x="854" y="128" width="46" height="4" rx="2"/>
+      <rect class="bar" x="854" y="138" width="30" height="4" rx="2"/>
+      <rect class="bar" x="854" y="148" width="52" height="4" rx="2"/>
+      <rect class="bar" x="854" y="158" width="36" height="4" rx="2"/>
+
+      <rect class="thumb" x="504" y="182" width="72" height="52" rx="6"/>
+      <rect class="bar" x="514" y="192" width="32" height="4" rx="2"/>
+      <rect class="bar" x="514" y="202" width="50" height="4" rx="2"/>
+      <rect class="bar" x="514" y="212" width="40" height="4" rx="2"/>
+      <rect class="bar" x="514" y="222" width="44" height="4" rx="2"/>
+
+      <rect class="thumb" x="589" y="182" width="72" height="52" rx="6"/>
+      <rect class="bar" x="599" y="192" width="48" height="4" rx="2"/>
+      <rect class="bar" x="599" y="202" width="36" height="4" rx="2"/>
+      <rect class="bar" x="599" y="212" width="52" height="4" rx="2"/>
+      <rect class="bar" x="599" y="222" width="30" height="4" rx="2"/>
+
+      <rect class="thumb" x="674" y="182" width="72" height="52" rx="6"/>
+      <rect class="bar" x="684" y="192" width="42" height="4" rx="2"/>
+      <rect class="bar" x="684" y="202" width="50" height="4" rx="2"/>
+      <rect class="bar" x="684" y="212" width="34" height="4" rx="2"/>
+      <rect class="bar" x="684" y="222" width="46" height="4" rx="2"/>
+
+      <rect class="thumb" x="759" y="182" width="72" height="52" rx="6"/>
+      <rect class="bar" x="769" y="192" width="54" height="4" rx="2"/>
+      <rect class="bar" x="769" y="202" width="28" height="4" rx="2"/>
+      <rect class="bar" x="769" y="212" width="46" height="4" rx="2"/>
+      <rect class="bar" x="769" y="222" width="40" height="4" rx="2"/>
+
+      <rect class="thumb" x="844" y="182" width="72" height="52" rx="6"/>
+      <rect class="bar" x="854" y="192" width="40" height="4" rx="2"/>
+      <rect class="bar" x="854" y="202" width="46" height="4" rx="2"/>
+      <rect class="bar" x="854" y="212" width="38" height="4" rx="2"/>
+      <rect class="bar" x="854" y="222" width="52" height="4" rx="2"/>
+
+      <rect class="thumb" x="504" y="246" width="72" height="52" rx="6"/>
+      <rect class="bar" x="514" y="256" width="48" height="4" rx="2"/>
+      <rect class="bar" x="514" y="266" width="34" height="4" rx="2"/>
+      <rect class="bar" x="514" y="276" width="52" height="4" rx="2"/>
+      <rect class="bar" x="514" y="286" width="42" height="4" rx="2"/>
+
+      <rect class="thumb" x="589" y="246" width="72" height="52" rx="6"/>
+      <rect class="bar" x="599" y="256" width="36" height="4" rx="2"/>
+      <rect class="bar" x="599" y="266" width="50" height="4" rx="2"/>
+      <rect class="bar" x="599" y="276" width="44" height="4" rx="2"/>
+      <rect class="bar" x="599" y="286" width="30" height="4" rx="2"/>
+
+      <rect class="thumb" x="674" y="246" width="72" height="52" rx="6"/>
+      <rect class="bar" x="684" y="256" width="52" height="4" rx="2"/>
+      <rect class="bar" x="684" y="266" width="40" height="4" rx="2"/>
+      <rect class="bar" x="684" y="276" width="28" height="4" rx="2"/>
+      <rect class="bar" x="684" y="286" width="46" height="4" rx="2"/>
+    </g>
+
+    <text class="metric" x="504" y="322">471 TEXT LABELS</text>
+    <text class="body" x="616" y="322">in 682 drawn elements</text>
+    <text class="metric" x="504" y="344">2 GROUPS</text>
+    <text class="body" x="580" y="344">across all 13 figures</text>
+    <text class="metric" x="504" y="366">0 IDS</text>
+    <text class="body" x="560" y="366">so no part can be named</text>
+    <text class="body" x="504" y="396">you cannot recolor one label without reading the file.</text>
+  </g>
+
+  <!-- BOTTOM: what the browser does with the palette -->
+  <g id="browser-strip">
+    <rect class="strip" x="24" y="472" width="912" height="176" rx="10"/>
+    <text class="label label--cobalt" x="44" y="496">WHAT THE BROWSER DOES WITH THE PALETTE</text>
+    <text class="label" x="916" y="496" text-anchor="end">SCRIPTS/CHECK_IMG_TOKEN_SCOPE.PY</text>
+
+    <text class="mono mono--cobalt" x="44" y="524">1. INLINED IN THE PAGE</text>
+    <text class="body" x="44" y="546">the token resolves.</text>
+    <text class="metric" x="44" y="572">rgb(27, 60, 255)</text>
+    <text class="body" x="44" y="594">the host document's own --cobalt.</text>
+
+    <text class="mono mono--cobalt" x="340" y="524">2. REFERENCED BY AN IMG</text>
+    <text class="body" x="340" y="546">the token does not reach it.</text>
+    <text class="metric" x="340" y="572">rgb(0, 0, 0)</text>
+    <text class="body" x="340" y="594">a separate document, no variables.</text>
+
+    <text class="mono mono--cobalt" x="636" y="524">3. WITH A LITERAL FALLBACK</text>
+    <text class="body" x="636" y="546">the token resolves again.</text>
+    <text class="metric" x="636" y="572">rgb(27, 60, 255)</text>
+    <text class="body" x="636" y="594">var(--cobalt, #1b3cff) inside the figure.</text>
+
+    <text class="metric" x="44" y="622">THE AUDIT</text>
+    <text class="body" x="140" y="622">name a part, and check it carries its own defaults</text>
+    <text class="metric" x="636" y="622">SCRIPT</text>
+    <text class="body" x="700" y="622">check_figure_editable_names.py</text>
+  </g>
+</svg>
