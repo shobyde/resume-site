@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Search Query Is Also Model Output</title>
+      <link>https://shobyde.com/posts/2026-12-13-a-search-query-is-also-model-output/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-13-a-search-query-is-also-model-output/</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Search smuggling shows a generated search query can carry a model&#x27;s guess into its evidence, so agent UIs should treat queries as untrusted output.</description>
+    </item>
     <item>
       <title>An Editable Figure Needs Names</title>
       <link>https://shobyde.com/posts/2026-12-12-an-editable-figure-needs-names/</link>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 13 Nov 2026 08:00:00 -0700</pubDate>
       <category>tools</category>
       <description>NVIDIA Nemotron 3.5 Bolt ships 74B total parameters with 9B active, quantized down to 2-bit, sized to fit 24GB, with Unsloth GGUFs and Ollama/LM Studio support on day one. The headline is 74B. The useful numbers are 9B active, 22GB of weights, and a 1.7GB vision projector.</description>
-    </item>
-    <item>
-      <title>KVARK Sparkle 1.1 Makes Refusal a UI State</title>
-      <link>https://shobyde.com/posts/2026-11-12-kvark-sparkle-1-1-makes-refusal-a-ui-state/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-12-kvark-sparkle-1-1-makes-refusal-a-ui-state/</guid>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>KVARK Sparkle 1.1 is a 27B document Q&amp;A model that declines 91.5% of unanswerable questions, released under Apache 2.0.</description>
     </item>
   </channel>
 </rss>

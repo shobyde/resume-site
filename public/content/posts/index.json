@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-13-a-search-query-is-also-model-output",
+    "date": "2026-12-13",
+    "title": "A Search Query Is Also Model Output",
+    "tag": "ui-direction",
+    "excerpt": "Search smuggling shows a generated search query can carry a model's guess into its evidence, so agent UIs should treat queries as untrusted output.",
+    "words": 312,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-12-an-editable-figure-needs-names",
     "date": "2026-12-12",
     "title": "An Editable Figure Needs Names",
