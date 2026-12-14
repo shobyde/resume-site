@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-14-the-scraper-was-the-interface",
+    "date": "2026-12-14",
+    "title": "The Scraper Was the Interface",
+    "tag": "project",
+    "excerpt": "When AR BookFind switched to Razor Pages, one scraper file absorbed the change so the quiz app's parent-review flow never had to move.",
+    "words": 864,
+    "minutes": 4
+  },
+  {
     "slug": "2026-12-14-the-byte-count-cannot-measure-a-search-miss",
     "date": "2026-12-14",
     "title": "The Byte Count Cannot Measure a Search Miss",

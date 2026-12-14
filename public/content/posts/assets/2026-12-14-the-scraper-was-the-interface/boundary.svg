@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">The compatibility boundary around arfetch.py</title>
+  <desc id="desc">A rewritten upstream site (ASP.NET Core Razor Pages) is parsed by a rewritten arfetch.py, which emits the same lbl-key dictionary the app already consumed, so app.py is unchanged.</desc>
+  <style>
+    text { font-family: var(--sans, 'Archivo, Arial, sans-serif'); }
+    .mono { font-family: var(--mono, 'IBM Plex Mono, monospace'); }
+    .panel { fill: var(--surface, #fbfcfc); stroke: var(--line-strong, #8c97a3); stroke-width: 1.5; }
+    .panel--old { fill: var(--ink-bg, #0b1220); stroke: var(--ink, #0b1220); }
+    .card { fill: var(--canvas-2, #f3f5f6); stroke: var(--line, #c4ccd4); stroke-width: 1; }
+    .card--acid { fill: var(--acid, #e4ff3d); stroke: var(--acid-deep, #c6e600); }
+    .strip { fill: var(--canvas-2, #f3f5f6); stroke: var(--line, #c4ccd4); stroke-width: 1; }
+    .heading { font-size: 15px; font-weight: 700; letter-spacing: 0.06em; fill: var(--ink, #0b1220); }
+    .heading--light { font-size: 15px; font-weight: 700; letter-spacing: 0.06em; fill: var(--ink-fg, #f4f6f7); }
+    .label { font-size: 12px; fill: var(--ink-2, #1b2635); }
+    .label--light { font-size: 12px; fill: var(--ink-dim, #a9b4c1); }
+    .code { font-size: 11.5px; fill: var(--cobalt-deep, #0d27c7); }
+    .code--light { font-size: 11.5px; fill: var(--acid, #e4ff3d); }
+    .metric { font-size: 12px; letter-spacing: 0.04em; fill: var(--dim, #46515f); }
+    .eyebrow { font-size: 10.5px; letter-spacing: 0.1em; fill: var(--mute, #5f6a76); }
+    .connector { stroke: var(--cobalt, #1b3cff); stroke-width: 2; fill: none; }
+    .arrow { fill: var(--cobalt, #1b3cff); }
+    .strike { stroke: var(--dim, #46515f); stroke-width: 1.5; }
+    .strike-text { font-size: 11px; fill: var(--mute, #5f6a76); }
+  </style>
+
+  <rect class="strip" x="24" y="12" width="952" height="24" rx="3"/>
+  <text class="eyebrow mono" x="34" y="28">ONE FILE ABSORBED THE CHANGE</text>
+
+  <!-- Panel 1: upstream -->
+  <rect class="panel" x="24" y="42" width="290" height="300" rx="4"/>
+  <text class="heading mono" x="42" y="70">UPSTREAM</text>
+  <text class="label" x="42" y="94">arbookfind.com rewrote its site</text>
+
+  <rect class="card" x="42" y="110" width="254" height="40" rx="3"/>
+  <text class="strike-text mono" x="54" y="127">UserType.aspx</text>
+  <line class="strike" x1="52" y1="123" x2="128" y2="123"/>
+  <text class="strike-text mono" x="54" y="143">bookdetail.aspx?q=...</text>
+  <line class="strike" x1="52" y1="139" x2="176" y2="139"/>
+
+  <rect class="card card--acid" x="42" y="166" width="254" height="76" rx="3"/>
+  <text class="label" x="54" y="188">ASP.NET Core Razor Pages</text>
+  <text class="code mono" x="54" y="209">GET /UserType → token</text>
+  <text class="code mono" x="54" y="228">POST /UserType?handler=Select</text>
+
+  <rect class="card" x="42" y="258" width="254" height="68" rx="3"/>
+  <text class="code mono" x="54" y="280">GET /Search?q=...</text>
+  <text class="code mono" x="54" y="299">GET /BookDetail/&lt;id&gt;</text>
+  <text class="label" x="54" y="317">.result-item / .bd-attr-table</text>
+
+  <!-- Panel 2: adapter -->
+  <rect class="panel" x="355" y="42" width="290" height="300" rx="4"/>
+  <text class="heading mono" x="373" y="70">arfetch.py</text>
+  <text class="label" x="373" y="94">the rewritten scraper</text>
+
+  <rect class="card" x="373" y="110" width="254" height="40" rx="3"/>
+  <text class="code mono" x="385" y="135">new_session()  → token + Teacher</text>
+
+  <rect class="card" x="373" y="166" width="254" height="76" rx="3"/>
+  <text class="code mono" x="385" y="191">search_books()  → dict fields</text>
+  <text class="code mono" x="385" y="212">book_detail()   → lbl* keys</text>
+  <text class="code mono" x="385" y="231">quiz_and_points()</text>
+
+  <rect class="card" x="373" y="258" width="254" height="68" rx="3"/>
+  <text class="label" x="385" y="280">public API kept identical</text>
+  <text class="label" x="385" y="301">html.unescape on every field</text>
+  <text class="label" x="385" y="319">detail_path passed through</text>
+
+  <!-- Panel 3: consumer -->
+  <rect class="panel panel--old" x="686" y="42" width="290" height="300" rx="4"/>
+  <text class="heading--light mono" x="704" y="70">app.py</text>
+  <text class="label--light" x="704" y="94">the consumer, unchanged</text>
+
+  <rect class="card" x="704" y="110" width="254" height="102" rx="3"/>
+  <text class="code mono" x="716" y="135">clean['lblBookTitle']</text>
+  <text class="code mono" x="716" y="156">info['quiz_no']</text>
+  <text class="code mono" x="716" y="177">info['points']</text>
+  <text class="code mono" x="716" y="198">request.values['detail']</text>
+
+  <rect class="card" x="704" y="228" width="254" height="98" rx="3"/>
+  <text class="label" x="716" y="252">INSERT into books</text>
+  <text class="label" x="716" y="274">gen_quiz() → pending</text>
+  <text class="label" x="716" y="296">parent approves</text>
+  <text class="label" x="716" y="315">kid takes the quiz</text>
+
+  <!-- connectors: panel right edge to next panel left edge -->
+  <line class="connector" x1="314" y1="192" x2="355" y2="192"/>
+  <polygon class="arrow" points="355,192 348,188 348,196"/>
+  <line class="connector" x1="645" y1="192" x2="686" y2="192"/>
+  <polygon class="arrow" points="686,192 679,188 679,196"/>
+
+  <!-- bottom strip -->
+  <rect class="strip" x="24" y="366" width="952" height="66" rx="3"/>
+  <text class="label" x="42" y="391">Old endpoints 404. New markup, new session flow. The lbl* dictionary stayed the same.</text>
+  <text class="metric mono" x="42" y="416">4 SCRAPE FUNCTIONS REWRITTEN  ·  0 CONSUMER CALLS CHANGED  ·  3 RETRIES  ·  60% PASS</text>
+</svg>

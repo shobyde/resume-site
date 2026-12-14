@@ -8,6 +8,14 @@
     <lastBuildDate>Mon, 14 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Scraper Was the Interface</title>
+      <link>https://shobyde.com/posts/2026-12-14-the-scraper-was-the-interface/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-14-the-scraper-was-the-interface/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>When AR BookFind switched to Razor Pages, one scraper file absorbed the change so the quiz app&#x27;s parent-review flow never had to move.</description>
+    </item>
+    <item>
       <title>The Byte Count Cannot Measure a Search Miss</title>
       <link>https://shobyde.com/posts/2026-12-14-the-byte-count-cannot-measure-a-search-miss/</link>
       <guid isPermaLink="true">https://shobyde.com/posts/2026-12-14-the-byte-count-cannot-measure-a-search-miss/</guid>
@@ -318,14 +326,6 @@
       <pubDate>Sat, 14 Nov 2026 08:00:00 -0700</pubDate>
       <category>tools</category>
       <description>Perplexity released Decider v1.3 (26B) and Decider Flash (5B) as open-weight Apache 2.0 classification models built for agents.</description>
-    </item>
-    <item>
-      <title>This Week in Agents: The 24GB Ceiling</title>
-      <link>https://shobyde.com/posts/2026-11-13-this-week-in-agents-the-24gb-ceiling/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-13-this-week-in-agents-the-24gb-ceiling/</guid>
-      <pubDate>Fri, 13 Nov 2026 08:00:00 -0700</pubDate>
-      <category>news</category>
-      <description>Open weights cleared a desk-level constraint this week: a 74B model that fits 24GB, self-hostable decision models, and A2UI 1.0. The news I kept covers two responses to a VRAM ceiling, plus a frontend release that consolidates the agent-UI conventions the blog has been tracking for a month.</description>
     </item>
   </channel>
 </rss>
