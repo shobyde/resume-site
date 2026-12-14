@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-14-the-byte-count-cannot-measure-a-search-miss",
+    "date": "2026-12-14",
+    "title": "The Byte Count Cannot Measure a Search Miss",
+    "tag": "tools",
+    "excerpt": "Context-mode makes context a retrieval problem, and a 99% byte saving cannot tell you when the one line that mattered was never retrieved.",
+    "words": 349,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-13-a-search-query-is-also-model-output",
     "date": "2026-12-13",
     "title": "A Search Query Is Also Model Output",

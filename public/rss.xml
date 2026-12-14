@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Byte Count Cannot Measure a Search Miss</title>
+      <link>https://shobyde.com/posts/2026-12-14-the-byte-count-cannot-measure-a-search-miss/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-14-the-byte-count-cannot-measure-a-search-miss/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>Context-mode makes context a retrieval problem, and a 99% byte saving cannot tell you when the one line that mattered was never retrieved.</description>
+    </item>
     <item>
       <title>A Search Query Is Also Model Output</title>
       <link>https://shobyde.com/posts/2026-12-13-a-search-query-is-also-model-output/</link>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 13 Nov 2026 08:00:00 -0700</pubDate>
       <category>news</category>
       <description>Open weights cleared a desk-level constraint this week: a 74B model that fits 24GB, self-hostable decision models, and A2UI 1.0. The news I kept covers two responses to a VRAM ceiling, plus a frontend release that consolidates the agent-UI conventions the blog has been tracking for a month.</description>
-    </item>
-    <item>
-      <title>Nemotron 3.5 Bolt Fits 24GB by Making the Active Path Small</title>
-      <link>https://shobyde.com/posts/2026-11-13-nemotron-3-5-bolt-fits-24gb-by-making-the-active-path-small/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-13-nemotron-3-5-bolt-fits-24gb-by-making-the-active-path-small/</guid>
-      <pubDate>Fri, 13 Nov 2026 08:00:00 -0700</pubDate>
-      <category>tools</category>
-      <description>NVIDIA Nemotron 3.5 Bolt ships 74B total parameters with 9B active, quantized down to 2-bit, sized to fit 24GB, with Unsloth GGUFs and Ollama/LM Studio support on day one. The headline is 74B. The useful numbers are 9B active, 22GB of weights, and a 1.7GB vision projector.</description>
     </item>
   </channel>
 </rss>
