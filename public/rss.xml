@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>An Injection&#x27;s Verdict Belongs to the Host</title>
+      <link>https://shobyde.com/posts/2026-12-15-an-injection-s-verdict-belongs-to-the-host/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-15-an-injection-s-verdict-belongs-to-the-host/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 -0700</pubDate>
+      <category>dev</category>
+      <description>The same injected instruction can be benign or dangerous depending on runtime context, so string matching alone cannot decide what to block.</description>
+    </item>
     <item>
       <title>The Scraper Was the Interface</title>
       <link>https://shobyde.com/posts/2026-12-14-the-scraper-was-the-interface/</link>
@@ -318,14 +326,6 @@
       <pubDate>Sat, 14 Nov 2026 08:00:00 -0700</pubDate>
       <category>project</category>
       <description>Generated interfaces fail by omission, and nothing in the stack notices.</description>
-    </item>
-    <item>
-      <title>Split the Decision Out of the Agent</title>
-      <link>https://shobyde.com/posts/2026-11-14-split-the-decision-out-of-the-agent/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-14-split-the-decision-out-of-the-agent/</guid>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 -0700</pubDate>
-      <category>tools</category>
-      <description>Perplexity released Decider v1.3 (26B) and Decider Flash (5B) as open-weight Apache 2.0 classification models built for agents.</description>
     </item>
   </channel>
 </rss>

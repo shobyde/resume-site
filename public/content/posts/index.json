@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-15-an-injection-s-verdict-belongs-to-the-host",
+    "date": "2026-12-15",
+    "title": "An Injection's Verdict Belongs to the Host",
+    "tag": "dev",
+    "excerpt": "The same injected instruction can be benign or dangerous depending on runtime context, so string matching alone cannot decide what to block.",
+    "words": 334,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-14-the-scraper-was-the-interface",
     "date": "2026-12-14",
     "title": "The Scraper Was the Interface",
