@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">Where the answer keys land</title>
+  <desc id="figDesc">Two panels. Left, a bar chart of the answer key across all 35 approved quiz questions: letter A 8 times, B 17 times, C 6 times, D 4 times, against a uniform expectation of 8.75 each. A dashed line marks the uniform expectation, and only the B bar crosses it. Right, the key order in the two quizzes where guessing one letter passes. The Hunger Games runs A B A C B B B B B B, so always-B scores 7 of 10 = 70% and clears the 60% pass mark for 15 AR points. On the Banks of Plum Creek runs B B C B B, so always-B scores 4 of 5 = 80% and clears the same mark for 8 points. Together that is 23 of the 47 AR points on offer, reachable without reading either book.</desc>
+  <style>
+    .panel { fill: #fbfcfc; stroke: #c4ccd4; stroke-width: 1.5; }
+    .bar { fill: #f3f5f6; stroke: #8c97a3; stroke-width: 1; }
+    .bar--hot { fill: #1b3cff; stroke: #1b3cff; stroke-width: 1; }
+    .chip { fill: #e9edf0; stroke: #c4ccd4; stroke-width: 1; }
+    .label { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.1em; fill: #5f6a76; }
+    .label--cobalt { fill: #1b3cff; }
+    .body { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 11px; fill: #46515f; }
+    .note { font-family: 'Archivo', 'Arial Narrow', system-ui, sans-serif; font-size: 10.5px; fill: #46515f; }
+    .key { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.06em; fill: #0b1220; }
+    .key--on { fill: #f4f6f7; }
+    .value { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #0b1220; }
+    .tick { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9px; letter-spacing: 0.08em; fill: #5f6a76; }
+    .metric { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #0b1220; }
+    .chip-text { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: 0.06em; fill: #0b1220; }
+  </style>
+  <rect x="0" y="0" width="960" height="540" fill="#e9edf0"/>
+
+  <!-- LEFT PANEL: key distribution -->
+  <rect class="panel" x="24" y="40" width="430" height="470" rx="12"/>
+  <text class="label" x="48" y="68">WHERE THE KEYS LAND</text>
+  <text class="label" x="430" y="68" text-anchor="end">5 QUIZZES, 35 QUESTIONS</text>
+  <text class="body" x="48" y="88">Key letter across every approved question</text>
+
+  <text class="label" x="223.25" y="132" text-anchor="middle">UNIFORM 8.75</text>
+  <line x1="223.25" y1="140" x2="223.25" y2="318" stroke="#8c97a3" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <text class="value label--cobalt" x="64" y="166">A</text>
+  <rect class="bar" x="92" y="148" width="120" height="26" rx="4"/>
+  <text class="value" x="430" y="166" text-anchor="end">8</text>
+
+  <text class="value label--cobalt" x="64" y="210">B</text>
+  <rect class="bar--hot" x="92" y="192" width="255" height="26" rx="4"/>
+  <text class="value" x="430" y="210" text-anchor="end">17</text>
+
+  <text class="value label--cobalt" x="64" y="254">C</text>
+  <rect class="bar" x="92" y="236" width="90" height="26" rx="4"/>
+  <text class="value" x="430" y="254" text-anchor="end">6</text>
+
+  <text class="value label--cobalt" x="64" y="298">D</text>
+  <rect class="bar" x="92" y="280" width="60" height="26" rx="4"/>
+  <text class="value" x="430" y="298" text-anchor="end">4</text>
+
+  <text class="note" x="48" y="344">B is the key 17 of 35 times.</text>
+  <text class="note" x="48" y="366">49% of questions, against 8.75 each.</text>
+  <text class="note" x="48" y="388">The review screen shows the run of B.</text>
+
+  <rect class="chip" x="48" y="420" width="98" height="22" rx="6"/>
+  <text class="chip-text" x="97" y="435" text-anchor="middle">NOT UNIFORM</text>
+  <rect class="chip" x="156" y="420" width="91" height="22" rx="6"/>
+  <text class="chip-text" x="201.5" y="435" text-anchor="middle">ONE LETTER</text>
+  <rect class="chip" x="257" y="420" width="138" height="22" rx="6"/>
+  <text class="chip-text" x="326" y="435" text-anchor="middle">THE REVIEW SEES IT</text>
+
+  <text class="metric" x="48" y="480">THE PASS MARK MEASURES THE MODEL, NOT THE CHILD</text>
+
+  <!-- RIGHT PANEL: what guessing one letter earns -->
+  <rect class="panel" x="506" y="40" width="430" height="470" rx="12"/>
+  <text class="label" x="530" y="68">WHAT GUESSING ONE LETTER EARNS</text>
+  <text class="label" x="912" y="68" text-anchor="end">APP.PY</text>
+  <text class="body" x="530" y="88">Key order in the two quizzes where it pays</text>
+
+  <text class="label" x="530" y="118">THE HUNGER GAMES &#183; 15 AR POINTS</text>
+  <rect class="bar" x="530" y="130" width="34" height="30" rx="5"/>
+  <text class="key" x="547" y="150" text-anchor="middle">A</text>
+  <rect class="bar--hot" x="568" y="130" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="585" y="150" text-anchor="middle">B</text>
+  <rect class="bar" x="606" y="130" width="34" height="30" rx="5"/>
+  <text class="key" x="623" y="150" text-anchor="middle">A</text>
+  <rect class="bar" x="644" y="130" width="34" height="30" rx="5"/>
+  <text class="key" x="661" y="150" text-anchor="middle">C</text>
+  <rect class="bar--hot" x="682" y="130" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="699" y="150" text-anchor="middle">B</text>
+  <rect class="bar--hot" x="720" y="130" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="737" y="150" text-anchor="middle">B</text>
+  <rect class="bar--hot" x="758" y="130" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="775" y="150" text-anchor="middle">B</text>
+  <rect class="bar--hot" x="796" y="130" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="813" y="150" text-anchor="middle">B</text>
+  <rect class="bar--hot" x="834" y="130" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="851" y="150" text-anchor="middle">B</text>
+  <rect class="bar--hot" x="872" y="130" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="889" y="150" text-anchor="middle">B</text>
+
+  <text class="note" x="530" y="176">ALWAYS-B: 7 OF 10 = 70%, CLEARS THE 60% MARK</text>
+  <rect class="bar" x="530" y="188" width="376" height="18" rx="4"/>
+  <rect x="530" y="188" width="263.2" height="18" rx="4" fill="#e4ff3d" stroke="#0b1220" stroke-width="1"/>
+  <text class="value" x="785.2" y="201" text-anchor="end">70%</text>
+  <text class="tick" x="906" y="201" text-anchor="end">100%</text>
+  <line x1="755.6" y1="182" x2="755.6" y2="212" stroke="#0b1220" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text class="label" x="755.6" y="228" text-anchor="middle">60% PASS MARK</text>
+
+  <text class="label" x="530" y="248">ON THE BANKS OF PLUM CREEK &#183; 8 AR POINTS</text>
+  <rect class="bar--hot" x="530" y="260" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="547" y="280" text-anchor="middle">B</text>
+  <rect class="bar--hot" x="568" y="260" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="585" y="280" text-anchor="middle">B</text>
+  <rect class="bar" x="606" y="260" width="34" height="30" rx="5"/>
+  <text class="key" x="623" y="280" text-anchor="middle">C</text>
+  <rect class="bar--hot" x="644" y="260" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="661" y="280" text-anchor="middle">B</text>
+  <rect class="bar--hot" x="682" y="260" width="34" height="30" rx="5"/>
+  <text class="key key--on" x="699" y="280" text-anchor="middle">B</text>
+
+  <text class="note" x="530" y="306">ALWAYS-B: 4 OF 5 = 80%, CLEARS THE 60% MARK</text>
+  <rect class="bar" x="530" y="318" width="376" height="18" rx="4"/>
+  <rect x="530" y="318" width="300.8" height="18" rx="4" fill="#e4ff3d" stroke="#0b1220" stroke-width="1"/>
+  <text class="value" x="822.8" y="331" text-anchor="end">80%</text>
+  <text class="tick" x="906" y="331" text-anchor="end">100%</text>
+  <line x1="755.6" y1="312" x2="755.6" y2="342" stroke="#0b1220" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text class="label" x="755.6" y="358" text-anchor="middle">60% PASS MARK</text>
+
+  <rect class="chip" x="530" y="420" width="171" height="22" rx="6"/>
+  <text class="chip-text" x="615.5" y="435" text-anchor="middle">ALWAYS-B PASSES 2 OF 5</text>
+  <rect class="chip" x="711" y="420" width="104" height="22" rx="6"/>
+  <text class="chip-text" x="763" y="435" text-anchor="middle">23 AR POINTS</text>
+
+  <text class="metric" x="530" y="480">23 POINTS REACHABLE WITHOUT READING</text>
+</svg>

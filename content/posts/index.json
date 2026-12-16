@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-16-skydive-puts-the-interrupt-inside-the-task",
+    "date": "2026-12-16",
+    "title": "Skydive Puts the Interrupt Inside the Task",
+    "tag": "ui-direction",
+    "excerpt": "OpenAI's Skydive replaces the screenshot loop with a live video feed, and that changes where a user can interrupt an agent.",
+    "words": 292,
+    "minutes": 1
+  },
+  {
     "slug": "2026-12-15-an-injection-s-verdict-belongs-to-the-host",
     "date": "2026-12-15",
     "title": "An Injection's Verdict Belongs to the Host",
