@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Display Decides the Interrupt</title>
+      <link>https://shobyde.com/posts/2026-12-17-the-display-decides-the-interrupt/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-17-the-display-decides-the-interrupt/</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Google&#x27;s background computer use runs in a virtual display, which changes the interruption contract from Skydive&#x27;s shared-screen model.</description>
+    </item>
     <item>
       <title>Skydive Puts the Interrupt Inside the Task</title>
       <link>https://shobyde.com/posts/2026-12-16-skydive-puts-the-interrupt-inside-the-task/</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 16 Nov 2026 08:00:00 -0700</pubDate>
       <category>project</category>
       <description>The most useful feature I shipped this year is a single shortcut: Ctrl+Alt+R (Cmd+Alt+R on macOS). Press it from anywhere on the desktop and Hobnob starts recording a meeting. No window to find, no click target, no &quot;open the app first&quot; step. The hard part was never the shortcut. It was deciding where the trigger lives in the architecture, and what it is allowed to do.</description>
-    </item>
-    <item>
-      <title>Manus Side Chat Is a State Boundary, Not a Layout Choice</title>
-      <link>https://shobyde.com/posts/2026-11-15-manus-side-chat-is-a-state-boundary-not-a-layout-choice/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-15-manus-side-chat-is-a-state-boundary-not-a-layout-choice/</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>Manus Side chat lets you ask questions beside the main task without cluttering the thread, and the interesting part is the state boundary it implies.</description>
     </item>
   </channel>
 </rss>

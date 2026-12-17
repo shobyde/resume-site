@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-17-the-display-decides-the-interrupt",
+    "date": "2026-12-17",
+    "title": "The Display Decides the Interrupt",
+    "tag": "ui-direction",
+    "excerpt": "Google's background computer use runs in a virtual display, which changes the interruption contract from Skydive's shared-screen model.",
+    "words": 294,
+    "minutes": 1
+  },
+  {
     "slug": "2026-12-16-skydive-puts-the-interrupt-inside-the-task",
     "date": "2026-12-16",
     "title": "Skydive Puts the Interrupt Inside the Task",
