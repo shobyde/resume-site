@@ -1,0 +1,11 @@
+# A Context Gauge in the Composer Is the Wrong Scope
+Tag: ui-direction
+Subtitle: A context-window gauge belongs in the app's status bar, not in the message composer where Agentic UI puts it.
+---
+A React and TypeScript design system called [Agentic UI](https://tympanus.net/codrops/discover/agentic-ui/) shipped this week for chat threads, agent questions and data tables. It has the expected components: a composer with warning, error and drop states, a Questionnaire card agents show before proceeding, step lists for plans, collapsed tool calls. The one that caught my eye is a context-window gauge, a ring that goes amber at 75% and red at 100%, with a hover card for tokens and cost, sitting next to Attach, Dictate and Send.
+
+I think it is in the wrong place. Context belongs to the whole conversation, and often to more than one: retrieved files, system prompts, tool results and the agent's scratch work all consume it. The composer is where I write the next message. A conversation-wide gauge there implies I can fix the problem by editing that message, and usually I cannot. When context runs low I want to act on the session: trim an attachment, start a fresh thread, ask the agent to summarize. Those belong with the thread list, not the send button.
+
+The number is also misleading. The docs say the ring shows how much of the window the chat has used, but the useful question is how much room a reply still needs, and which consumed tokens are load-bearing. A thread at 90% that is mostly cached system prompt is in better shape than one at 60% full of conflicting tool output. One percentage collapses both into one color, and the amber at 75% trains users to panic at a threshold with no fixed meaning.
+
+None of this makes the component useless. As a signal that a thread is getting long, a ring is fine, and shipping the docs as Markdown with `llms.txt` and a JSON manifest makes the system legible to the agents that must use it. I would move the gauge out of the composer and show estimated room for the next reply instead of a raw share of the window. The component is well built. I just do not want it teaching users that a context problem is something they edit away one message at a time.

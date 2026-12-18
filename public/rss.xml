@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Context Gauge in the Composer Is the Wrong Scope</title>
+      <link>https://shobyde.com/posts/2026-12-18-a-context-gauge-in-the-composer-is-the-wrong-scope/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-18-a-context-gauge-in-the-composer-is-the-wrong-scope/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>A context-window gauge belongs in the app&#x27;s status bar, not in the message composer where Agentic UI puts it.</description>
+    </item>
     <item>
       <title>The Display Decides the Interrupt</title>
       <link>https://shobyde.com/posts/2026-12-17-the-display-decides-the-interrupt/</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 16 Nov 2026 08:00:00 -0700</pubDate>
       <category>tools</category>
       <description>MoE models that slightly exceed VRAM no longer fail to load, because ggml v1.0 can cache the less-used experts in host RAM.</description>
-    </item>
-    <item>
-      <title>A Global Hotkey Is a State Boundary, Not a Shortcut</title>
-      <link>https://shobyde.com/posts/2026-11-16-a-global-hotkey-is-a-state-boundary-not-a-shortcut/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-16-a-global-hotkey-is-a-state-boundary-not-a-shortcut/</guid>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 -0700</pubDate>
-      <category>project</category>
-      <description>The most useful feature I shipped this year is a single shortcut: Ctrl+Alt+R (Cmd+Alt+R on macOS). Press it from anywhere on the desktop and Hobnob starts recording a meeting. No window to find, no click target, no &quot;open the app first&quot; step. The hard part was never the shortcut. It was deciding where the trigger lives in the architecture, and what it is allowed to do.</description>
     </item>
   </channel>
 </rss>
