@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Chat Smells in That UI Gist Are State Bugs</title>
+      <link>https://shobyde.com/posts/2026-12-19-the-chat-smells-in-that-ui-gist-are-state-bugs/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-19-the-chat-smells-in-that-ui-gist-are-state-bugs/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>The LLM UI Smells gist is mostly taste advice, but its chat-specific points are state bugs, and my own thread renderer commits the worst one.</description>
+    </item>
     <item>
       <title>This Week in Agents: The Mechanism Is the Limit</title>
       <link>https://shobyde.com/posts/2026-12-18-this-week-in-agents-the-mechanism-is-the-limit/</link>
@@ -318,14 +326,6 @@
       <pubDate>Wed, 18 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>assistant-ui ships Radix-style primitives for AI chat instead of a finished widget, and that choice says more about where agent UI is heading than the feature list does.</description>
-    </item>
-    <item>
-      <title>Submit Guards Move Browser Safety Out of the Model</title>
-      <link>https://shobyde.com/posts/2026-11-17-submit-guards-move-browser-safety-out-of-the-model/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-17-submit-guards-move-browser-safety-out-of-the-model/</guid>
-      <pubDate>Tue, 17 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>Turbo-Browser-MCP now blocks form submissions until an explicit guard clears, which moves the safety check from the model&#x27;s judgment into the interface layer.</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-19-the-chat-smells-in-that-ui-gist-are-state-bugs",
+    "date": "2026-12-19",
+    "title": "The Chat Smells in That UI Gist Are State Bugs",
+    "tag": "ui-direction",
+    "excerpt": "The LLM UI Smells gist is mostly taste advice, but its chat-specific points are state bugs, and my own thread renderer commits the worst one.",
+    "words": 265,
+    "minutes": 1
+  },
+  {
     "slug": "2026-12-18-this-week-in-agents-the-mechanism-is-the-limit",
     "date": "2026-12-18",
     "title": "This Week in Agents: The Mechanism Is the Limit",
