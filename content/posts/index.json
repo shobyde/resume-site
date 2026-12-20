@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-20-the-reconciler-is-the-part-of-generative-ui-worth-copying",
+    "date": "2026-12-20",
+    "title": "The Reconciler Is the Part of Generative UI Worth Copying",
+    "tag": "ui-direction",
+    "excerpt": "OpenAI's Intelligent UI post shows the piece generative-UI libraries still miss: keeping a widget's state alive while the model rewrites it mid-stream.",
+    "words": 429,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-19-the-chat-smells-in-that-ui-gist-are-state-bugs",
     "date": "2026-12-19",
     "title": "The Chat Smells in That UI Gist Are State Bugs",
