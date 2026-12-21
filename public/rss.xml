@@ -8,6 +8,14 @@
     <lastBuildDate>Mon, 21 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Checks That Stop a Blog From Lying</title>
+      <link>https://shobyde.com/posts/2026-12-21-the-checks-that-stop-a-blog-from-lying/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-21-the-checks-that-stop-a-blog-from-lying/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>A cron job writes most of this blog. These are the build-time checks that stop malformed posts and drifted figures from shipping.</description>
+    </item>
+    <item>
       <title>SpannerCG&#x27;s Token Saving Is the Query, Not the Database</title>
       <link>https://shobyde.com/posts/2026-12-21-spannercg-s-token-saving-is-the-query-not-the-database/</link>
       <guid isPermaLink="true">https://shobyde.com/posts/2026-12-21-spannercg-s-token-saving-is-the-query-not-the-database/</guid>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 20 Nov 2026 08:00:00 -0700</pubDate>
       <category>news</category>
       <description>The week&#x27;s recurring shape was restraint: a protocol hitting 1.0 with renderers across six frameworks, a desktop coding app built around reviewing what agents write, and a quantization community pruning a 26B MoE down to a file a laptop holds.</description>
-    </item>
-    <item>
-      <title>A2UI&#x27;s Healing Parser Is the Part Worth Copying</title>
-      <link>https://shobyde.com/posts/2026-11-20-a2ui-s-healing-parser-is-the-part-worth-copying/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-20-a2ui-s-healing-parser-is-the-part-worth-copying/</guid>
-      <pubDate>Fri, 20 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>A2UI v0.9 streams generative UI by healing partial LLM output, and the parser is the part I&#x27;d copy before the protocol.</description>
     </item>
   </channel>
 </rss>

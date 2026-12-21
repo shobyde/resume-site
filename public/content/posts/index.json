@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-21-the-checks-that-stop-a-blog-from-lying",
+    "date": "2026-12-21",
+    "title": "The Checks That Stop a Blog From Lying",
+    "tag": "project",
+    "excerpt": "A cron job writes most of this blog. These are the build-time checks that stop malformed posts and drifted figures from shipping.",
+    "words": 817,
+    "minutes": 4
+  },
+  {
     "slug": "2026-12-21-spannercg-s-token-saving-is-the-query-not-the-database",
     "date": "2026-12-21",
     "title": "SpannerCG's Token Saving Is the Query, Not the Database",
