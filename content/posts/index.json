@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-21-spannercg-s-token-saving-is-the-query-not-the-database",
+    "date": "2026-12-21",
+    "title": "SpannerCG's Token Saving Is the Query, Not the Database",
+    "tag": "tools",
+    "excerpt": "SpannerCG's 50% token claim is really about graph queries replacing grep, a saving its local SQLite ancestor claims is even larger.",
+    "words": 335,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-20-the-reconciler-is-the-part-of-generative-ui-worth-copying",
     "date": "2026-12-20",
     "title": "The Reconciler Is the Part of Generative UI Worth Copying",

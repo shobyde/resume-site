@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SpannerCG&#x27;s Token Saving Is the Query, Not the Database</title>
+      <link>https://shobyde.com/posts/2026-12-21-spannercg-s-token-saving-is-the-query-not-the-database/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-21-spannercg-s-token-saving-is-the-query-not-the-database/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>SpannerCG&#x27;s 50% token claim is really about graph queries replacing grep, a saving its local SQLite ancestor claims is even larger.</description>
+    </item>
     <item>
       <title>The Reconciler Is the Part of Generative UI Worth Copying</title>
       <link>https://shobyde.com/posts/2026-12-20-the-reconciler-is-the-part-of-generative-ui-worth-copying/</link>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 20 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>A2UI v0.9 streams generative UI by healing partial LLM output, and the parser is the part I&#x27;d copy before the protocol.</description>
-    </item>
-    <item>
-      <title>Three-Store State Split Is the Part of Gemini Chat&#x27;s Rebuild Worth Copying</title>
-      <link>https://shobyde.com/posts/2026-11-19-three-store-state-split-is-the-part-of-gemini-chat-s-rebuild/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-19-three-store-state-split-is-the-part-of-gemini-chat-s-rebuild/</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>Three-store state split is the part of Gemini Chat&#x27;s 100M-user frontend rebuild worth copying into your own agent UI.</description>
     </item>
   </channel>
 </rss>
