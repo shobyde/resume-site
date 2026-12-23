@@ -952,3 +952,78 @@ p { text-wrap: pretty; }
 
 .page--home { padding-bottom: 8rem; }
 @media (max-width: 600px) { .page--home { padding-bottom: 9rem; } }
+
+/* Wide-screen reading scale. Keep the existing compact layout on laptops
+   and phones. Relative type/measure preserve browser text-size preferences
+   and the full-bleed bands stay full width; only their content is bounded. */
+@media screen and (min-width: 1440px) {
+  html {
+    font-size: clamp(100%, calc(62.5% + 0.5vw), 137.5%);
+  }
+  :root {
+    --rail: clamp(236px, 14.75rem, 330px);
+    --gutter: clamp(2.8rem, 3vw, 3.5rem);
+    --record-width: 80rem;
+  }
+  body { font-size: 1.0625rem; }
+
+  .page--home main > section,
+  .page--home > .footer {
+    padding-inline: max(var(--gutter), calc((100% - var(--record-width)) / 2));
+  }
+
+  /* The profile and section intros share an editorial grid rather than
+     sending the secondary column to the far edge of an ultrawide display. */
+  .page--home .section__head,
+  .page--home .about__grid {
+    max-width: 70rem;
+    grid-template-columns: minmax(0, 1fr) minmax(17rem, 0.65fr);
+    gap: 3rem;
+  }
+  .page--home .about__body { max-width: 65ch; }
+  .page--home .section__title { line-height: 0.98; }
+
+  .rail .rail__link { font-size: 0.74rem; min-height: 2.75rem; }
+  .rail :is(.rail__role, .rail__status-row dt, .rail__ask span, .rail__ask small) {
+    font-size: 0.65rem;
+  }
+  .rail .rail__status-row dd { font-size: 0.85rem; }
+  .rail__mark { width: 2.05rem; height: 2.05rem; }
+
+  .page :is(.hero__meta, .hero__note, .hero__label, .section__label,
+    .side-table__row dt, .about__quote cite, .work-head,
+    .project-card__index, .project-card__lead-tag, .project-card__meta,
+    .project-card__link, .project-card__toggle, .project-card__details h4,
+    .register__stat span, .register__links a, .register__quote cite,
+    .manifest__label, .manifest__row, .manifest__more, .viewer__label,
+    .viewer__tab, .viewer__json summary, .register__caption,
+    .career-chart__label, .career-chart__axis, .tl-item__period,
+    .tl-item__tag, .tl-item__org, .spec-head, .spec-row__count,
+    .blog__stats, .writing__all a, .log-head, .log-row time,
+    .log-row__tag, .log-lead__meta, .log-lead__cta, .contact__row dt,
+    .footer__links a, .footer__meta) {
+    font-size: 0.68rem;
+  }
+  .page :is(.tag, .spec-row__tags span) { font-size: 0.72rem; }
+  .page :is(.section__sub, .project-card__summary, .project-card__details p,
+    .register__body, .tl-item__bullets li, .log-lead__excerpt, .log-row__title,
+    .contact__note, .footer__colophon) {
+    font-size: 1rem;
+  }
+  .page :is(.side-table__row dd, .contact__row dd, .project-card__details li) {
+    font-size: 0.95rem;
+  }
+  .page .btn { font-size: 0.72rem; min-height: 2.875rem; }
+
+  /* Scale the fixed starter dock with the type; it remains a dock, not
+     a floating chat panel, and its suggestions still scroll horizontally. */
+  .agent .agent__launcher {
+    width: min(56rem, calc(100vw - var(--rail) - 3rem));
+  }
+  .agent :is(.agent__launcher-suggest button, .agent__launcher-power) {
+    font-size: 0.66rem;
+  }
+  .agent .agent__launcher-suggest button { min-height: 1.9rem; }
+  .agent .agent__launcher-input { font-size: 0.85rem; }
+  .agent .agent__launcher-send { width: 2.4rem; height: 2.4rem; }
+}

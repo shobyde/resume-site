@@ -57,6 +57,11 @@ no-JS visitors get the same work, history, stack, log, and contact record.
   holds the brand, section index, current role/base/last-filed status, and an
   Ask link to `/thread/`. A vertical acid line on its right edge is the reading
   progress.
+- Wide desktop (1440 CSS pixels and above): scale relative type and the rail
+  gradually up to a 22px root at the default browser text size. Keep the bands
+  full bleed while centering their content at a maximum of 80rem; align section
+  intros and profile columns within a 70rem reading grid. Small metadata and
+  dock controls scale with body copy rather than remaining miniature labels.
 - Tablet and phone: the rail becomes a compact top strip with the brand and a
   horizontally scrollable index. The Ask link is hidden; the Thread link in the
   index is the route.
