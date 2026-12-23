@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-23-terminal-locators-make-a-prompt-assertable",
+    "date": "2026-12-23",
+    "title": "Terminal Locators Make a Prompt Assertable",
+    "tag": "tools",
+    "excerpt": "Microsoft's rewrite of tui-test gives coding agents locators over a live pty, turning terminal state into something you can assert on instead of scrape.",
+    "words": 339,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-22-a-quiet-stream-does-not-prove-an-access-check",
     "date": "2026-12-22",
     "title": "A Quiet Stream Does Not Prove an Access Check",

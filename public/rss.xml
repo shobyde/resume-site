@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Terminal Locators Make a Prompt Assertable</title>
+      <link>https://shobyde.com/posts/2026-12-23-terminal-locators-make-a-prompt-assertable/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-23-terminal-locators-make-a-prompt-assertable/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>Microsoft&#x27;s rewrite of tui-test gives coding agents locators over a live pty, turning terminal state into something you can assert on instead of scrape.</description>
+    </item>
     <item>
       <title>A Quiet Stream Does Not Prove an Access Check</title>
       <link>https://shobyde.com/posts/2026-12-22-a-quiet-stream-does-not-prove-an-access-check/</link>
@@ -318,14 +326,6 @@
       <pubDate>Sun, 22 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>A2UI 1.0 has agents emit interactive screens, forms and charts, rendered by your own native components, with bidirectional function calls and streaming.</description>
-    </item>
-    <item>
-      <title>Vibe Puts the Review Surface Inside the Agent</title>
-      <link>https://shobyde.com/posts/2026-11-21-vibe-puts-the-review-surface-inside-the-agent/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-21-vibe-puts-the-review-surface-inside-the-agent/</guid>
-      <pubDate>Sat, 21 Nov 2026 08:00:00 -0700</pubDate>
-      <category>tools</category>
-      <description>Mistral Vibe merges Le Chat and a coding agent into a desktop app with parallel local and remote agents, diff review, and 100+ MCP tools, paired with the 1T-parameter open-weight Mistral Large 4.</description>
     </item>
   </channel>
 </rss>
