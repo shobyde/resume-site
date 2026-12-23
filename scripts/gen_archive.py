@@ -176,7 +176,8 @@ def page(posts: list[dict]) -> str:
     archive_css = """
 .archive-head { padding: 0.4rem 0 1.8rem; border-bottom: 1.5px solid var(--ink); }
 .archive-kicker { font-family: var(--mono); font-size: 0.56rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.8rem; }
-.archive-head h1 { font-size: clamp(2.6rem, 6.5vw, 5.4rem); line-height: 0.86; letter-spacing: -0.055em; max-width: 12ch; }
+.archive-head h1 { font-size: clamp(2.6rem, 6.5vw, 5.4rem); line-height: 0.98; letter-spacing: -0.055em; max-width: 12ch; }
+.archive-head h1 .mark { display: inline-block; max-inline-size: 100%; line-height: 1; margin-block: 0.24em 0.04em; padding: 0.06em; overflow-wrap: anywhere; }
 .archive-head .lede { margin-top: 1rem; }
 h2 { font-size: clamp(1.5rem, 3vw, 2.3rem); line-height: 0.94; letter-spacing: -0.04em; }
 .eyebrow { display: inline-flex; align-items: center; gap: 0.45rem; font-family: var(--mono); font-size: 0.56rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cobalt); margin: 0 0 0.6rem; }
