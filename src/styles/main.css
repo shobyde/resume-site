@@ -379,6 +379,23 @@ p { text-wrap: pretty; }
   max-width: 16ch;
 }
 .hero__title .mark { display: inline; }
+/* Filled display marks need their own line box. Inline backgrounds follow
+   font metrics and can paint over the preceding line of tight display type.
+   Keep unfilled section-title accents inline. */
+.page--home .hero__title,
+.register .register__title,
+.contact .contact__title,
+.thread-welcome .thread-welcome__title {
+  line-height: 0.98;
+}
+:is(.page--home .hero__title, .register__title, .contact__title, .thread-welcome__title) .mark {
+  display: inline-block;
+  max-inline-size: 100%;
+  line-height: 1;
+  margin-block: 0.24em 0.04em;
+  padding: 0.06em;
+  overflow-wrap: anywhere;
+}
 .hero__lede {
   max-width: 52ch;
   margin-top: clamp(1.3rem, 2.5vw, 2rem);
@@ -859,7 +876,6 @@ p { text-wrap: pretty; }
 
 @media (max-width: 980px) {
   :root { --gutter: clamp(1rem, 4vw, 2rem); }
-  .hero__title .mark { line-height: 1.14; padding: 0.03em 0.06em; }
   html { scroll-padding-top: 7rem; }
   .rail {
     position: sticky;
@@ -912,8 +928,6 @@ p { text-wrap: pretty; }
   .hero__meta span:nth-child(2) { display: none; }
   .hero__title { font-size: clamp(2.45rem, 11.5vw, 3.8rem); line-height: 0.94; max-width: 11ch; }
   .thread-turn { scroll-margin-top: 8rem; }
-  .hero__title .mark { line-height: 1.2; padding: 0.04em 0.06em; }
-  .contact__title .mark { line-height: 1.14; }
   .hero__actions .btn { flex: 1 1 auto; }
   .hero__stats { grid-template-columns: 1fr 1fr; }
   .hero__stat { padding: 0.9rem 0.8rem 1rem; }
