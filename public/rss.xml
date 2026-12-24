@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Skill Leaderboard Is an Install Surface</title>
+      <link>https://shobyde.com/posts/2026-12-24-a-skill-leaderboard-is-an-install-surface/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-24-a-skill-leaderboard-is-an-install-surface/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0700</pubDate>
+      <category>dev</category>
+      <description>JFrog&#x27;s LeaderboardCoup shows that when installing a skill runs a script, a ranking built on anonymous install counts becomes part of the attack.</description>
+    </item>
     <item>
       <title>Terminal Locators Make a Prompt Assertable</title>
       <link>https://shobyde.com/posts/2026-12-23-terminal-locators-make-a-prompt-assertable/</link>
@@ -318,14 +326,6 @@
       <pubDate>Sun, 22 Nov 2026 08:00:00 -0700</pubDate>
       <category>project</category>
       <description>Readback 0.2.0 adds the Accelerated Reader catalog, stars, goals, badges, stickers, and a log that accepts books with no quiz.</description>
-    </item>
-    <item>
-      <title>A2UI 1.0 Keeps the Agent Out of the DOM</title>
-      <link>https://shobyde.com/posts/2026-11-22-a2ui-1-0-keeps-the-agent-out-of-the-dom/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-22-a2ui-1-0-keeps-the-agent-out-of-the-dom/</guid>
-      <pubDate>Sun, 22 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>A2UI 1.0 has agents emit interactive screens, forms and charts, rendered by your own native components, with bidirectional function calls and streaming.</description>
     </item>
   </channel>
 </rss>

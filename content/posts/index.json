@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-24-a-skill-leaderboard-is-an-install-surface",
+    "date": "2026-12-24",
+    "title": "A Skill Leaderboard Is an Install Surface",
+    "tag": "dev",
+    "excerpt": "JFrog's LeaderboardCoup shows that when installing a skill runs a script, a ranking built on anonymous install counts becomes part of the attack.",
+    "words": 329,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-23-terminal-locators-make-a-prompt-assertable",
     "date": "2026-12-23",
     "title": "Terminal Locators Make a Prompt Assertable",
