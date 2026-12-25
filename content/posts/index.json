@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-25-this-week-in-agents-the-lever-outside-the-weights",
+    "date": "2026-12-25",
+    "title": "This Week in Agents: The Lever Outside the Weights",
+    "tag": "news",
+    "excerpt": "Mistral's harness upgrade, a 26B model packed into 4.8 GB, and Claude's password sign-in each move the lever outside model weights.",
+    "words": 409,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-25-a-200-with-no-json-is-still-a-failed-call",
     "date": "2026-12-25",
     "title": "A 200 With No JSON Is Still a Failed Call",

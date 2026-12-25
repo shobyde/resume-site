@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 25 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>This Week in Agents: The Lever Outside the Weights</title>
+      <link>https://shobyde.com/posts/2026-12-25-this-week-in-agents-the-lever-outside-the-weights/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-25-this-week-in-agents-the-lever-outside-the-weights/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 -0700</pubDate>
+      <category>news</category>
+      <description>Mistral&#x27;s harness upgrade, a 26B model packed into 4.8 GB, and Claude&#x27;s password sign-in each move the lever outside model weights.</description>
+    </item>
+    <item>
       <title>A 200 With No JSON Is Still a Failed Call</title>
       <link>https://shobyde.com/posts/2026-12-25-a-200-with-no-json-is-still-a-failed-call/</link>
       <guid isPermaLink="true">https://shobyde.com/posts/2026-12-25-a-200-with-no-json-is-still-a-failed-call/</guid>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 23 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>LangChain&#x27;s new frontend SDK hands you durable thread state, tool-call lifecycle, interrupts, and checkpoint history instead of a chat widget, which is the right layer for agent UI to live at.</description>
-    </item>
-    <item>
-      <title>An On-Device Assistant That Never Touches the DOM</title>
-      <link>https://shobyde.com/posts/2026-11-23-an-on-device-assistant-that-never-touches-the-dom/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-23-an-on-device-assistant-that-never-touches-the-dom/</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 -0700</pubDate>
-      <category>project</category>
-      <description>An on-device assistant that never touches the DOM, and the two engines it falls back through.</description>
     </item>
   </channel>
 </rss>
