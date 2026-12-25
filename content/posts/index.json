@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-25-a-200-with-no-json-is-still-a-failed-call",
+    "date": "2026-12-25",
+    "title": "A 200 With No JSON Is Still a Failed Call",
+    "tag": "dev",
+    "excerpt": "Claude's `schema_enforcement_failed` stop reason shows why a 200 response with no usable JSON still needs a failure path in the caller.",
+    "words": 330,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-24-a-skill-leaderboard-is-an-install-surface",
     "date": "2026-12-24",
     "title": "A Skill Leaderboard Is an Install Surface",
