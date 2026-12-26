@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hy4.1-flash Spends 63.5B Parameters on a Lookup Table</title>
+      <link>https://shobyde.com/posts/2026-12-26-hy4-1-flash-spends-63-5b-parameters-on-a-lookup-table/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-26-hy4-1-flash-spends-63-5b-parameters-on-a-lookup-table/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 -0700</pubDate>
+      <category>tools</category>
+      <description>Tencent&#x27;s Hy4.1-flash puts 63.5B parameters in an n-gram lookup table, a bet that memorization belongs in a hash table rather than in attention.</description>
+    </item>
     <item>
       <title>This Week in Agents: The Lever Outside the Weights</title>
       <link>https://shobyde.com/posts/2026-12-25-this-week-in-agents-the-lever-outside-the-weights/</link>
@@ -318,14 +326,6 @@
       <pubDate>Tue, 24 Nov 2026 08:00:00 -0700</pubDate>
       <category>dev</category>
       <description>client-agent turned this site&#x27;s manifest into 113 questions and found four phrases two capabilities still fight over.</description>
-    </item>
-    <item>
-      <title>LangChain&#x27;s Frontend SDK Hands You State, Not a Chat Widget</title>
-      <link>https://shobyde.com/posts/2026-11-23-langchain-s-frontend-sdk-hands-you-state-not-a-chat-widget/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-23-langchain-s-frontend-sdk-hands-you-state-not-a-chat-widget/</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>LangChain&#x27;s new frontend SDK hands you durable thread state, tool-call lifecycle, interrupts, and checkpoint history instead of a chat widget, which is the right layer for agent UI to live at.</description>
     </item>
   </channel>
 </rss>

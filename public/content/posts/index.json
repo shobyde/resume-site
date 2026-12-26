@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-26-hy4-1-flash-spends-63-5b-parameters-on-a-lookup-table",
+    "date": "2026-12-26",
+    "title": "Hy4.1-flash Spends 63.5B Parameters on a Lookup Table",
+    "tag": "tools",
+    "excerpt": "Tencent's Hy4.1-flash puts 63.5B parameters in an n-gram lookup table, a bet that memorization belongs in a hash table rather than in attention.",
+    "words": 268,
+    "minutes": 1
+  },
+  {
     "slug": "2026-12-25-this-week-in-agents-the-lever-outside-the-weights",
     "date": "2026-12-25",
     "title": "This Week in Agents: The Lever Outside the Weights",
