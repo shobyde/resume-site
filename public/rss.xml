@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Widget&#x27;s CSP Is an Integration Contract</title>
+      <link>https://shobyde.com/posts/2026-12-27-a-widget-s-csp-is-an-integration-contract/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-27-a-widget-s-csp-is-an-integration-contract/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>CopilotKit&#x27;s MCP Apps sandbox makes widgets declare their network origins in a CSP, turning a browser policy into an integration contract.</description>
+    </item>
     <item>
       <title>Hy4.1-flash Spends 63.5B Parameters on a Lookup Table</title>
       <link>https://shobyde.com/posts/2026-12-26-hy4-1-flash-spends-63-5b-parameters-on-a-lookup-table/</link>
@@ -318,14 +326,6 @@
       <pubDate>Tue, 24 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>Vercel&#x27;s AI SDK 7.0.168-169 adds an experimental queue for messages sent while a response is in progress, retains request options when a tool approval sends first, and pauses the queue during async sendAutomaticallyWhen decisions. The interesting part is not the queue. It is that the SDK now has to model three overlapping timelines: the model generating, the user typing, and a tool approval waiting on a human.</description>
-    </item>
-    <item>
-      <title>A manifest already knows what to test</title>
-      <link>https://shobyde.com/posts/2026-11-24-a-manifest-already-knows-what-to-test/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-24-a-manifest-already-knows-what-to-test/</guid>
-      <pubDate>Tue, 24 Nov 2026 08:00:00 -0700</pubDate>
-      <category>dev</category>
-      <description>client-agent turned this site&#x27;s manifest into 113 questions and found four phrases two capabilities still fight over.</description>
     </item>
   </channel>
 </rss>
