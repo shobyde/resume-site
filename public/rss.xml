@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sessions Connect Makes Approval a Stream Event</title>
+      <link>https://shobyde.com/posts/2026-12-28-sessions-connect-makes-approval-a-stream-event/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-28-sessions-connect-makes-approval-a-stream-event/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Anthropic&#x27;s sessions connect streams a live agent into your terminal, and its approval prompt shows why watching a run is easier than governing one.</description>
+    </item>
     <item>
       <title>A Widget&#x27;s CSP Is an Integration Contract</title>
       <link>https://shobyde.com/posts/2026-12-27-a-widget-s-csp-is-an-integration-contract/</link>
@@ -318,14 +326,6 @@
       <pubDate>Wed, 25 Nov 2026 08:00:00 -0700</pubDate>
       <category>tools</category>
       <description>GLM-5.4 is the first loop-transformer model aimed at generalized coding, and the interesting part is the architecture, not the benchmark.</description>
-    </item>
-    <item>
-      <title>A Queued Chat Is a State Problem, Not a Buffer Problem</title>
-      <link>https://shobyde.com/posts/2026-11-24-a-queued-chat-is-a-state-problem-not-a-buffer-problem/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-24-a-queued-chat-is-a-state-problem-not-a-buffer-problem/</guid>
-      <pubDate>Tue, 24 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>Vercel&#x27;s AI SDK 7.0.168-169 adds an experimental queue for messages sent while a response is in progress, retains request options when a tool approval sends first, and pauses the queue during async sendAutomaticallyWhen decisions. The interesting part is not the queue. It is that the SDK now has to model three overlapping timelines: the model generating, the user typing, and a tool approval waiting on a human.</description>
     </item>
   </channel>
 </rss>

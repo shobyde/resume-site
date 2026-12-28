@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-28-sessions-connect-makes-approval-a-stream-event",
+    "date": "2026-12-28",
+    "title": "Sessions Connect Makes Approval a Stream Event",
+    "tag": "ui-direction",
+    "excerpt": "Anthropic's sessions connect streams a live agent into your terminal, and its approval prompt shows why watching a run is easier than governing one.",
+    "words": 293,
+    "minutes": 1
+  },
+  {
     "slug": "2026-12-27-a-widget-s-csp-is-an-integration-contract",
     "date": "2026-12-27",
     "title": "A Widget's CSP Is an Integration Contract",

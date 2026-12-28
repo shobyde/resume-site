@@ -1,0 +1,10 @@
+# Sessions Connect Makes Approval a Stream Event
+Tag: ui-direction
+Subtitle: Anthropic's sessions connect streams a live agent into your terminal, and its approval prompt shows why watching a run is easier than governing one.
+---
+---
+Anthropic shipped `ant beta:sessions connect` on December 26 as day 26 of Advent of Claude. It attaches a local terminal to a running Managed Agents session, loads the transcript, follows it live, and lets you send a message, interrupt, or allow and deny a pending tool call with a reason. Ctrl+C detaches while the session keeps running. Compared with polling event logs or opening the Console, that is a useful way to watch a run. The `Allow tool call?` prompt is what makes it more than a viewer.
+
+The approval path has the harder contract. In the [sessions connect docs](https://platform.claude.com/docs/en/cli-sdks-libraries/cli/sessions-connect), a denial goes back as a `user.tool_confirmation` event with an optional `deny_message`. In the [event stream docs](https://platform.claude.com/docs/en/managed-agents/events-and-streaming), a session waiting on that answer goes idle with `stop_reason: requires_action`. A stream delivers only events emitted after it opens, so reconnecting means listing the full history and skipping event IDs you have already seen. Miss the pause or drop the confirmation channel and the agent sits waiting for a person who detached. The terminal is a thin client over an event stream; the pause and the confirmation event do the governing.
+
+I have the same split in this site's assistant. `src/thread.js` creates the conversation with `confirm: async () => true` because the capabilities exposed there are read-only, so nothing needs a gate. The React binding in `@shobyde/boaz` takes the other route: `confirm` returns a promise, parks the request in `pendingRef`, and waits for the host to call `settle`. That promise is the approval surface. A live transcript tells you what the agent did. Letting a human stop it before an action runs requires a host that can keep the session open and route an answer back into the stream.
