@@ -9,6 +9,15 @@
     "minutes": 1
   },
   {
+    "slug": "2026-12-28-one-pass-per-book-the-points-ledger-in-a-homeschool-quiz-app",
+    "date": "2026-12-28",
+    "title": "One Pass Per Book: The Points Ledger in a Homeschool Quiz App",
+    "tag": "project",
+    "excerpt": "A homeschool AR quiz app where the model drafts questions, a parent approves them, and the points ledger pays out only once per book.",
+    "words": 832,
+    "minutes": 4
+  },
+  {
     "slug": "2026-12-27-a-widget-s-csp-is-an-integration-contract",
     "date": "2026-12-27",
     "title": "A Widget's CSP Is an Integration Contract",

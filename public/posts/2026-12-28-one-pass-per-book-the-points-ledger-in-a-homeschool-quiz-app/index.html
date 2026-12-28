@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>One Pass Per Book: The Points Ledger in a Homeschool Quiz App - Sho Byde</title>
+<meta name="description" content="A homeschool AR quiz app where the model drafts questions, a parent approves them, and the points ledger pays out only once per book." />
+<link rel="canonical" href="https://shobyde.com/posts/2026-12-28-one-pass-per-book-the-points-ledger-in-a-homeschool-quiz-app/" />
+<meta name="theme-color" content="#e9edf0" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="/rss.xml" />
+<script defer src="/assets/outbound.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<meta name="author" content="Sho Byde" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="One Pass Per Book: The Points Ledger in a Homeschool Quiz App" />
+<meta property="og:description" content="A homeschool AR quiz app where the model drafts questions, a parent approves them, and the points ledger pays out only once per book." />
+<meta property="og:url" content="https://shobyde.com/posts/2026-12-28-one-pass-per-book-the-points-ledger-in-a-homeschool-quiz-app/" />
+<meta property="og:site_name" content="shobyde.com" />
+<meta property="article:published_time" content="2026-12-28T08:00:00-07:00" />
+<meta property="article:author" content="Sho Byde" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="One Pass Per Book: The Points Ledger in a Homeschool Quiz App" />
+<meta name="twitter:description" content="A homeschool AR quiz app where the model drafts questions, a parent approves them, and the points ledger pays out only once per book." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "One Pass Per Book: The Points Ledger in a Homeschool Quiz App",
+  "description": "A homeschool AR quiz app where the model drafts questions, a parent approves them, and the points ledger pays out only once per book.",
+  "url": "https://shobyde.com/posts/2026-12-28-one-pass-per-book-the-points-ledger-in-a-homeschool-quiz-app/",
+  "datePublished": "2026-12-28T08:00:00-07:00",
+  "author": {"@type": "Person", "name": "Sho Byde", "url": "https://shobyde.com/"},
+  "keywords": "project"
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="shobyde.com log" href="https://shobyde.com/rss.xml" />
+<style>
+:root {
+  --canvas: #e9edf0;
+  --canvas-2: #f3f5f6;
+  --surface: #fbfcfc;
+  --ink: #0b1220;
+  --ink-2: #1b2635;
+  --dim: #46515f;
+  --mute: #5f6a76;
+  --line: #c4ccd4;
+  --line-strong: #8c97a3;
+  --cobalt: #1b3cff;
+  --cobalt-deep: #0d27c7;
+  --acid: #e4ff3d;
+  --acid-deep: #c6e600;
+  --ink-bg: #0b1220;
+  --ink-fg: #f4f6f7;
+  --ink-dim: #a9b4c1;
+  --display: 'Archivo', 'Arial Narrow', system-ui, sans-serif;
+  --sans: 'Archivo', system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --gutter: clamp(1.15rem, 4vw, 2.6rem);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { overflow-x: clip; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  background-color: var(--canvas);
+  background-image:
+    linear-gradient(to right, rgba(11, 18, 32, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 18, 32, 0.032) 1px, transparent 1px);
+  background-size: 64px 64px;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--acid); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 3px; }
+a { color: inherit; }
+img, svg { max-width: 100%; height: auto; }
+button, input, select { font: inherit; color: inherit; }
+.mono { font-family: var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.mark { background: var(--acid); color: var(--ink); padding: 0 0.06em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.wrap { width: min(1120px, calc(100% - (var(--gutter) * 2))); margin: 0 auto; }
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1.5px solid var(--ink);
+  margin-bottom: 2.2rem;
+}
+.back, .brand {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.back { color: var(--dim); }
+.back:hover { color: var(--cobalt); }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--display);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.03em;
+}
+.brand::before {
+  content: "SB";
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  background: var(--acid);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+h1, h2, h3, h4 {
+  font-family: var(--display);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+.lede { max-width: 58ch; color: var(--dim); font-size: 1rem; line-height: 1.6; }
+.tag {
+  display: inline-block;
+  border: 1px solid var(--line-strong);
+  padding: 0.1rem 0.34rem 0.13rem;
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dim);
+  line-height: 1.35;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: var(--ink); color: var(--ink-fg); }
+.footer {
+  margin-top: 3rem;
+  border-top: 1.5px solid var(--ink);
+  padding: 1rem 0 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1.2rem;
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+.footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
+.footer a:hover { color: var(--cobalt); }
+.prose { max-width: 68ch; font-size: 1.02rem; line-height: 1.75; color: var(--ink-2); }
+.prose p { margin-bottom: 1rem; }
+.prose h2 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 0.98;
+  margin: 2rem 0 0.7rem;
+  max-width: 26ch;
+}
+.prose h3 { font-size: 1.2rem; margin: 1.6rem 0 0.5rem; text-transform: none; letter-spacing: -0.02em; }
+.prose ul, .prose ol { margin: 0 0 1rem 1.1rem; display: grid; gap: 0.35rem; }
+.prose li { padding-left: 0.15rem; }
+.prose li::marker { color: var(--cobalt); }
+.prose strong { color: var(--ink); font-weight: 600; }
+.prose em { font-style: italic; }
+.prose a { color: var(--cobalt); text-decoration: none; border-bottom: 1px solid currentColor; }
+.prose a:hover { color: var(--cobalt-deep); }
+.prose code {
+  font-family: var(--mono);
+  font-size: 0.82em;
+  color: var(--cobalt-deep);
+  background: var(--canvas-2);
+  border: 1px solid var(--line);
+  padding: 0.05em 0.3em;
+}
+.prose pre {
+  background: var(--ink-bg);
+  color: var(--ink-fg);
+  border: 1px solid var(--ink);
+  padding: 0.85rem 0.95rem;
+  overflow-x: auto;
+  margin: 1.1rem 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.65;
+}
+.prose pre code { background: none; border: 0; color: inherit; padding: 0; font-size: inherit; }
+.prose img { border: 1px solid var(--line); margin: 1rem 0; }
+.prose blockquote {
+  margin: 1.2rem 0;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--dim);
+}
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  .top { margin-bottom: 1.6rem; }
+  .footer { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+.post-head { padding-bottom: 1.35rem; border-bottom: 1.5px solid var(--ink); margin-bottom: 1.6rem; }
+.post-meta { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.65rem; }
+.post-title { font-size: clamp(2.15rem, 5vw, 4rem); line-height: 0.9; letter-spacing: -0.05em; max-width: 24ch; }
+.post-lede { margin-top: 0.8rem; max-width: 60ch; color: var(--dim); font-size: 0.98rem; line-height: 1.6; }
+.beta-cta { margin: 2.6rem 0 1.4rem; padding: 1.15rem 1.25rem; border: 1.5px solid var(--ink); background: #f3f5f6; }
+.beta-eyebrow { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.45rem; }
+.beta-line { font-size: 0.95rem; line-height: 1.5; max-width: 48ch; }
+.beta-button { display: inline-block; margin-top: 0.85rem; padding: 0.55rem 0.9rem; background: var(--ink); color: #e9edf0; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+.beta-button:hover { background: var(--cobalt); color: #fff; }
+.post-foot { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1.4rem; font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.post-foot a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--cobalt); }
+.post-foot a:hover { color: var(--cobalt); }
+@media (max-width: 620px) { .post-title { font-size: clamp(2rem, 10vw, 3rem); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Site">
+    <a class="back" href="/">&larr; shobyde.com</a>
+    <a class="brand" href="/">Sho Byde</a>
+  </nav>
+  <main>
+  <article>
+    <header class="post-head">
+      <p class="post-meta">2026-12-28 / project / by Sho Byde</p>
+      <h1 class="post-title">One Pass Per Book: The Points Ledger in a Homeschool Quiz App</h1>
+      <p class="post-lede">A homeschool AR quiz app where the model drafts questions, a parent approves them, and the points ledger pays out only once per book.</p>
+    </header>
+    <div class="prose">
+      <p>I already wrote about the parent gate and the AR BookFind scraper for this app. What I left out is the part that breaks under real use: scoring a retest when a kid already passed the book. That is where a quiz generator becomes a ledger, and where I made the most interesting compromise in <code>~/apps/ar-quiz/app.py</code>.</p>
+<p>The obvious way to award points is to check whether this attempt passed and add the book's AR points. That works until a child retakes a quiz for fun. Nothing in the UI stops a retake. <code>/take/&lt;book_id&gt;</code> looks up the latest approved quiz for the book, and <code>templates/take.html</code> posts the form to <code>/submit/&lt;quiz_id&gt;</code>. If <code>submit()</code> credited points on every pass, three retests of a 16-point book would quietly turn it into 48 points. On a home server, the ledger has to enforce itself.</p>
+<h2>Paying the difference instead of the full amount</h2>
+<p><code>submit()</code> scores the submitted letters against <code>questions</code>, computes <code>passed = (score / total) &gt;= PASS_THRESHOLD</code> (default 0.6 from <code>ARQUIZ_PASS_THRESHOLD</code>), and only then reads the book's points. Before inserting the attempt, it queries <code>SUM(points_earned)</code> for that reader and book where <code>passed=1</code>, then sets <code>pts = max(0.0, pts - already)</code>. The first pass gets the full 16 points. A second pass gets 0. The attempt row still lands in <code>attempts</code> with its score and <code>passed=1</code>, so the child sees stars and the history stays honest while the points total does not move.</p>
+<p>One consequence surprised me at first. Improving from a 60% pass to 100% on the same book earns no extra points, because <code>max(0, 0 - 0)</code> is 0. I think that is right: AR points belong to the book, and <code>attempt_stars()</code> already scores accuracy separately at 0.9, 0.7, and the pass threshold. Two numbers measure two things.</p>
+<p>The live <code>arquiz.db</code> shows why the rule matters. Reader 2 passed book 11 (<code>Catching Fire</code>, 16 points) three times on 2026-12-02, scoring 9, 8, and 8 out of 10. The first attempt earned 16.0 points; both later passes earned 0.0. A unit test against a fresh temporary database cannot show this, because the bug only appears across multiple attempts over days.</p>
+<h2>The sticker edge case</h2>
+<p>The reward UI has a second idea of "first pass," and it does not reuse the ledger query. On a pass, <code>submit()</code> checks for prior passing attempts on the same reader and book, excluding the current row with <code>id != (SELECT MAX(id) FROM attempts)</code>, and only sets <code>new_sticker</code> when that count is zero. Compare that with the points query: points are scoped to <code>reader_id</code> and <code>book_id</code>, while the sticker check reaches for a global <code>MAX(id)</code>. Under normal household use the two agree. If two readers submit at the same moment, they need not.</p>
+<p>This is the trade-off I would fix first. <code>db()</code> opens one <code>sqlite3</code> connection per request and closes it in <code>teardown_appcontext</code>; the database is in <code>delete</code> journal mode. The read-then-insert in <code>submit()</code> has no explicit transaction. Two simultaneous requests from the same reader and book can both read <code>already = 0</code> and both award full points. Three kids on one LAN make that unlikely, but I would rather not lean on likelihood. Wrapping the points calculation and the insert in <code>BEGIN IMMEDIATE</code> makes the ledger atomic without changing the schema.</p>
+<h2>What the parent still has to catch</h2>
+<p>Points are the mechanical part. The harder problem is trusting a generated comprehension quiz. <code>gen_quiz()</code> sends the title, author, and AR level to <code>glm-5.3-flash</code> over OpenCode Go, retries three times with a two-second sleep, strips markdown fences, and slices from the first <code>[</code> to the last <code>]</code> before parsing JSON. Those retries carry real weight: the model sometimes spends its token budget on reasoning and returns empty content. Quizzes land with <code>status='pending'</code>, and <code>/take/&lt;book_id&gt;</code> only selects <code>status='approved'</code>.</p>
+<p><code>templates/review.html</code> prints the full question list with the answer key marked, plus approve, regenerate, and reject buttons. That is where I catch a distractor that puts the wrong character in a scene. It is also where I see a statistical problem the app does not fix. Among the five approved quizzes in <code>arquiz.db</code>, one 10-question quiz has 7 answers on B, and another has 4 on A and 4 on D. <code>templates/take.html</code> renders choices in stored order, and <code>submit()</code> compares the submitted letter to <code>q["answer"]</code>. Nothing shuffles choices or remaps the answer. A kid who spots the bias can beat the quiz without reading the book.</p>
+<p>Shuffling in <code>gen_quiz()</code> would fix new quizzes, but stored quizzes keep their original letter keys, and <code>review.html</code> highlights the answer by matching that letter. Fixing both means migrating <code>quizzes.questions</code>, which is why I have not done it. That is the question I keep coming back to: can a generated quiz measure reading comprehension when the answer distribution itself is a giveaway? I can gate what the model publishes and make the points ledger conservative. Making the questions themselves reliable still takes a parent reading every one.</p>
+    </div>
+    <aside class="beta-cta">
+      <p class="beta-eyebrow">Also from me</p>
+      <p class="beta-line">Circlosion is a circular brick breaker for Android. You turn the phone, the ring turns with you, and the paddle is the only wall.</p>
+      <a class="beta-button" href="/circlosion/?src=blog">Join the Android beta</a>
+    </aside>
+    <footer class="post-foot">
+      <a href="/">&larr; Back to shobyde.com</a>
+      <a href="/archive/">All writing</a>
+    </footer>
+  </article>
+  </main>
+</div>
+</body>
+</html>
