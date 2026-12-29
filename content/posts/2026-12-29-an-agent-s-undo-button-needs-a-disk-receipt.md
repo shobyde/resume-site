@@ -1,0 +1,11 @@
+# An Agent's Undo Button Needs a Disk Receipt
+Tag: ui-direction
+Subtitle: belay's step-level undo for Claude Code and Codex records disk changes after every tool call, which is the part an agent transcript cannot give you.
+---
+An agent's final message can say "all tests passed" while a dependency installs a git hook on disk. [belay](https://getbelay.dev/) is built around that gap. It writes a line after each tool call showing what changed on disk, flags unexpected paths, and lets you roll back a single step with `/belay:undo`. The Apache-2.0 tool is the one in today's briefing with the clearest implication for agent frontends, because it treats reversibility as a property of the filesystem rather than a feature of the chat.
+
+I have the same problem in a smaller form in this site's publishing loop. `git add` uses explicit paths on purpose: abandoned draft asset directories sit untracked under `content/posts/assets/`, including one from December 7 that no post references. A `git clean -fdx` would delete that directory along with anything else gitignored, and git gives you nothing back. belay's examples scale that failure up, with `npm install` adding `.git/hooks/pre-push` while the assistant reports only passing tests, and a dependency reading `.env` before calling `curl` with an API key. Its research page reports 833 notable events in 2,520 agent runs, 216 of them missing from a final message. Those are the vendor's numbers, but the mechanism is plain: inspect the disk after each step and compare that with the model's summary.
+
+The [RepoDiet benchmark](https://arxiv.org/abs/2612.39207) shows the mirror image on the delete side. Across 164 tasks, 56.8% of first-round patches removed every required unit, yet 81.6% of the ones that passed the safety gate also deleted extra code. Knowing what to take out and knowing when to stop are separate skills, and the same goes for rollback. belay says it catches careless changes, not a process running as you that tries to fool it, leaves no record outside the project directory, and keeps no copy of `.env` or files over 10 MiB. I would build the step receipt first and the undo button second, since the receipt is what tells you whether there is anything to put back.
+
+Sources: https://getbelay.dev/ and https://arxiv.org/abs/2612.39207

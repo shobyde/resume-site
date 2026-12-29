@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-29-an-agent-s-undo-button-needs-a-disk-receipt",
+    "date": "2026-12-29",
+    "title": "An Agent's Undo Button Needs a Disk Receipt",
+    "tag": "ui-direction",
+    "excerpt": "belay's step-level undo for Claude Code and Codex records disk changes after every tool call, which is the part an agent transcript cannot give you.",
+    "words": 341,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-28-sessions-connect-makes-approval-a-stream-event",
     "date": "2026-12-28",
     "title": "Sessions Connect Makes Approval a Stream Event",

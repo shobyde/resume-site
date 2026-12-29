@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>An Agent&#x27;s Undo Button Needs a Disk Receipt</title>
+      <link>https://shobyde.com/posts/2026-12-29-an-agent-s-undo-button-needs-a-disk-receipt/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-29-an-agent-s-undo-button-needs-a-disk-receipt/</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>belay&#x27;s step-level undo for Claude Code and Codex records disk changes after every tool call, which is the part an agent transcript cannot give you.</description>
+    </item>
     <item>
       <title>Sessions Connect Makes Approval a Stream Event</title>
       <link>https://shobyde.com/posts/2026-12-28-sessions-connect-makes-approval-a-stream-event/</link>
@@ -14,6 +22,14 @@
       <pubDate>Mon, 28 Dec 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>Anthropic&#x27;s sessions connect streams a live agent into your terminal, and its approval prompt shows why watching a run is easier than governing one.</description>
+    </item>
+    <item>
+      <title>One Pass Per Book: The Points Ledger in a Homeschool Quiz App</title>
+      <link>https://shobyde.com/posts/2026-12-28-one-pass-per-book-the-points-ledger-in-a-homeschool-quiz-app/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2026-12-28-one-pass-per-book-the-points-ledger-in-a-homeschool-quiz-app/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 -0700</pubDate>
+      <category>project</category>
+      <description>A homeschool AR quiz app where the model drafts questions, a parent approves them, and the points ledger pays out only once per book.</description>
     </item>
     <item>
       <title>A Widget&#x27;s CSP Is an Integration Contract</title>
@@ -310,22 +326,6 @@
       <pubDate>Fri, 27 Nov 2026 08:00:00 -0700</pubDate>
       <category>news</category>
       <description>Three releases this week moved the agent stack toward things you can actually run: an image generator with 3B active parameters, a text model trained to fit a quantization target, and a front end reduced to a single HTML file.</description>
-    </item>
-    <item>
-      <title>AG-UI&#x27;s Envelope Is the Easy Part</title>
-      <link>https://shobyde.com/posts/2026-11-26-ag-ui-s-envelope-is-the-easy-part/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-26-ag-ui-s-envelope-is-the-easy-part/</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:00 -0700</pubDate>
-      <category>ui-direction</category>
-      <description>AG-UI standardizes typed events between agents and frontends, and the interesting part is whether that actually removes work or just moves it.</description>
-    </item>
-    <item>
-      <title>GLM-5.4&#x27;s loop transformer bets refinement over depth</title>
-      <link>https://shobyde.com/posts/2026-11-25-glm-5-4-s-loop-transformer-bets-refinement-over-depth/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-25-glm-5-4-s-loop-transformer-bets-refinement-over-depth/</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 -0700</pubDate>
-      <category>tools</category>
-      <description>GLM-5.4 is the first loop-transformer model aimed at generalized coding, and the interesting part is the architecture, not the benchmark.</description>
     </item>
   </channel>
 </rss>
