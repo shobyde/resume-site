@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-12-30-a-browser-preview-cannot-test-a-native-app",
+    "date": "2026-12-30",
+    "title": "A Browser Preview Cannot Test a Native App",
+    "tag": "ui-direction",
+    "excerpt": "Codex Cloud's iPhone preview makes prototyping fast, but a browser rendering of a native app cannot test the runtime you will ship.",
+    "words": 345,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-29-an-agent-s-undo-button-needs-a-disk-receipt",
     "date": "2026-12-29",
     "title": "An Agent's Undo Button Needs a Disk Receipt",
