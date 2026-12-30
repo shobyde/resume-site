@@ -19,7 +19,7 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 function playArena() {
   if (!arena.hasAttribute('src')) arena.src = arenaLoopUrl;
   arena.play().catch(() => {
-    // The poster remains visible if the browser blocks automatic playback.
+    // The poster remains visible if the browser blocks playback.
   });
 }
 
@@ -34,8 +34,7 @@ reducedMotion.addEventListener('change', (event) => {
   if (event.matches) arena.pause();
 });
 
-if (!reducedMotion.matches) {
-  playArena();
+if (!reducedMotion.matches && 'IntersectionObserver' in window) {
   const cards = document.querySelector('.guide-grid');
   const observer = new IntersectionObserver(([entry]) => {
     if (entry.isIntersecting) {

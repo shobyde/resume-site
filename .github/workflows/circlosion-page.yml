@@ -1,0 +1,37 @@
+name: Circlosion marketing page
+
+on:
+  pull_request:
+    paths:
+      - 'circlosion/**'
+      - 'public/og-circlosion.png'
+      - 'scripts/check_circlosion_page.py'
+      - '.github/workflows/circlosion-page.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: npm ci
+      - run: npm run build
+      - run: pip install playwright==1.56.1
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_circlosion_page.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: circlosion-page-preview
+          path: artifacts/circlosion/
+          retention-days: 1
+          if-no-files-found: ignore
