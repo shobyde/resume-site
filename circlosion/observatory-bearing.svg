@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Original Circlosion instrument engraving. A hollow brass bearing, three ice latches, no external art. -->
+  <defs>
+    <linearGradient id="brass" x1="0.10" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#f3d89b"/>
+      <stop offset="0.22" stop-color="#b18445"/>
+      <stop offset="0.44" stop-color="#604329"/>
+      <stop offset="0.61" stop-color="#ad8551"/>
+      <stop offset="0.78" stop-color="#e7bf79"/>
+      <stop offset="1" stop-color="#5d422a"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0.06" y1="0.10" x2="0.90" y2="0.90">
+      <stop offset="0" stop-color="#314151"/>
+      <stop offset="0.45" stop-color="#101c28"/>
+      <stop offset="0.80" stop-color="#172b39"/>
+      <stop offset="1" stop-color="#4d4840"/>
+    </linearGradient>
+    <linearGradient id="latch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eed5a0"/>
+      <stop offset="0.28" stop-color="#ab8550"/>
+      <stop offset="0.32" stop-color="#6f5031"/>
+      <stop offset="0.76" stop-color="#362c25"/>
+      <stop offset="1" stop-color="#cba36c"/>
+    </linearGradient>
+    <linearGradient id="crystal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ebfbff"/>
+      <stop offset="0.55" stop-color="#85d5e6"/>
+      <stop offset="1" stop-color="#3e778c"/>
+    </linearGradient>
+  </defs>
+  <!-- Dark chamfer gives the polished rim real depth, not a luminous outline. All layers are annuli. -->
+  <circle cx="256" cy="256" r="245" fill="none" stroke="#080d14" stroke-width="19"/>
+  <circle cx="256" cy="256" r="241.5" fill="none" stroke="url(#brass)" stroke-width="16"/>
+  <circle cx="256" cy="256" r="241.5" fill="none" stroke="#f8dea4" stroke-width="0.75" opacity="0.65"/>
+  <circle cx="256" cy="256" r="230.5" fill="none" stroke="url(#steel)" stroke-width="13"/>
+  <circle cx="256" cy="256" r="236.5" fill="none" stroke="#2a1c17" stroke-width="2.2" opacity="0.9"/>
+  <circle cx="256" cy="256" r="224.5" fill="none" stroke="#07101a" stroke-width="4.5"/>
+  <circle cx="256" cy="256" r="222.5" fill="none" stroke="#bea16d" stroke-width="1.2" opacity="0.82"/>
+  <!-- Engraver's four ruling arcs; asymmetric reflected light. -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 31 165 A 243 243 0 0 1 165 31" stroke="#fff0c7" stroke-width="1.8" opacity="0.74"/>
+    <path d="M 349 33 A 243 243 0 0 1 430 87" stroke="#e0b36c" stroke-width="1.2" opacity="0.60"/>
+    <path d="M 474 364 A 243 243 0 0 1 359 476" stroke="#e0b36c" stroke-width="1.9" opacity="0.46"/>
+    <path d="M 37 359 A 243 243 0 0 0 99 443" stroke="#b18449" stroke-width="1.2" opacity="0.42"/>
+  </g>
+  <!-- Three separately engraved latches at 120°: these are the reward slots. -->
+  <g id="three-latches" stroke-linejoin="round">
+    <g>
+      <path d="M226 18 L286 18 L280 32 L269 38 L265 59 L256 67 L247 59 L243 38 L232 32 Z" fill="#0a121b" stroke="#080b11" stroke-width="4"/>
+      <path d="M229 17 L283 17 L278 30 L267 36 L263 57 L256 63 L249 57 L245 36 L234 30 Z" fill="url(#latch)" stroke="#d4b27a" stroke-width="1.6"/>
+      <path d="M256 27 L264 40 L256 55 L248 40 Z" fill="url(#crystal)" stroke="#152c3b" stroke-width="1.5"/>
+      <path d="M256 28 L256 54 L248 40 Z" fill="#effbff" opacity="0.39"/>
+      <path d="M234 23 L244 23 M268 23 L278 23 M239 30 L243 30 M269 30 L273 30" fill="none" stroke="#f9e3be" stroke-width="1.2" opacity="0.7"/>
+      <path d="M248 60 L256 63 L264 60" fill="none" stroke="#e0b56c" stroke-width="1.6"/>
+    </g>
+    <g transform="rotate(120 256 256)">
+      <path d="M226 18 L286 18 L280 32 L269 38 L265 59 L256 67 L247 59 L243 38 L232 32 Z" fill="#0a121b" stroke="#080b11" stroke-width="4"/>
+      <path d="M229 17 L283 17 L278 30 L267 36 L263 57 L256 63 L249 57 L245 36 L234 30 Z" fill="url(#latch)" stroke="#d4b27a" stroke-width="1.6"/>
+      <path d="M256 27 L264 40 L256 55 L248 40 Z" fill="url(#crystal)" stroke="#152c3b" stroke-width="1.5"/>
+      <path d="M256 28 L256 54 L248 40 Z" fill="#effbff" opacity="0.39"/>
+      <path d="M234 23 L244 23 M268 23 L278 23 M239 30 L243 30 M269 30 L273 30" fill="none" stroke="#f9e3be" stroke-width="1.2" opacity="0.7"/>
+      <path d="M248 60 L256 63 L264 60" fill="none" stroke="#e0b56c" stroke-width="1.6"/>
+    </g>
+    <g transform="rotate(240 256 256)">
+      <path d="M226 18 L286 18 L280 32 L269 38 L265 59 L256 67 L247 59 L243 38 L232 32 Z" fill="#0a121b" stroke="#080b11" stroke-width="4"/>
+      <path d="M229 17 L283 17 L278 30 L267 36 L263 57 L256 63 L249 57 L245 36 L234 30 Z" fill="url(#latch)" stroke="#d4b27a" stroke-width="1.6"/>
+      <path d="M256 27 L264 40 L256 55 L248 40 Z" fill="url(#crystal)" stroke="#152c3b" stroke-width="1.5"/>
+      <path d="M256 28 L256 54 L248 40 Z" fill="#effbff" opacity="0.39"/>
+      <path d="M234 23 L244 23 M268 23 L278 23 M239 30 L243 30 M269 30 L273 30" fill="none" stroke="#f9e3be" stroke-width="1.2" opacity="0.7"/>
+      <path d="M248 60 L256 63 L264 60" fill="none" stroke="#e0b56c" stroke-width="1.6"/>
+    </g>
+  </g>
+  <!-- Deliberately sparse engraved index marks: repeated in three dial sectors rather than 36 equal sparkles. -->
+  <g fill="none" stroke="#d8bd89" stroke-width="1.5" opacity="0.70">
+    <g id="rulings">
+      <path d="M256 18 L256 24" transform="rotate(18 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(30 256 256)"/>
+      <path d="M256 18 L256 27" transform="rotate(42 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(54 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(66 256 256)"/>
+      <path d="M256 18 L256 27" transform="rotate(78 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(90 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(102 256 256)"/>
+    </g>
+    <g transform="rotate(120 256 256)">
+      <path d="M256 18 L256 24" transform="rotate(18 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(30 256 256)"/>
+      <path d="M256 18 L256 27" transform="rotate(42 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(54 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(66 256 256)"/>
+      <path d="M256 18 L256 27" transform="rotate(78 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(90 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(102 256 256)"/>
+    </g>
+    <g transform="rotate(240 256 256)">
+      <path d="M256 18 L256 24" transform="rotate(18 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(30 256 256)"/>
+      <path d="M256 18 L256 27" transform="rotate(42 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(54 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(66 256 256)"/>
+      <path d="M256 18 L256 27" transform="rotate(78 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(90 256 256)"/>
+      <path d="M256 18 L256 24" transform="rotate(102 256 256)"/>
+    </g>
+  </g>
+</svg>

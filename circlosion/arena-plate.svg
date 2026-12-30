@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Circlosion precision arena plate</title>
+  <defs>
+    <radialGradient id="field" cx="50%" cy="45%" r="58%">
+      <stop offset="0" stop-color="#152131"/>
+      <stop offset=".52" stop-color="#111826"/>
+      <stop offset=".86" stop-color="#0a111c"/>
+      <stop offset="1" stop-color="#080d18"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#263746"/>
+      <stop offset=".46" stop-color="#131b2d"/>
+      <stop offset=".72" stop-color="#0a1321"/>
+      <stop offset="1" stop-color="#263346"/>
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="383" fill="#080d18"/>
+  <circle cx="384" cy="384" r="377" fill="url(#field)"/>
+  <circle cx="384" cy="384" r="375" fill="none" stroke="url(#edge)" stroke-width="10"/>
+  <circle cx="384" cy="384" r="363" fill="none" stroke="#283548" stroke-width="1.8" opacity=".72"/>
+  <circle cx="384" cy="384" r="351" fill="none" stroke="#101929" stroke-width="4"/>
+  <circle cx="384" cy="384" r="347" fill="none" stroke="#233143" stroke-width="1.2" opacity=".55"/>
+  <!-- Tiny optical edge arcs: a recessed celestial instrument, not a
+       second playable rim. Restrained, asymmetrical reflected light. -->
+  <path d="M 100 155 A 365 365 0 0 1 274 37" fill="none" stroke="#407b88" stroke-width="3" opacity=".35" stroke-linecap="round"/>
+  <path d="M 494 731 A 365 365 0 0 0 668 613" fill="none" stroke="#645b91" stroke-width="3" opacity=".32" stroke-linecap="round"/>
+  <!-- Engraved guide courses are intentionally dimmer than the live bricks. -->
+  <g fill="none" stroke="#263346" stroke-width="1.4" opacity=".35">
+    <circle cx="384" cy="384" r="133"/>
+    <circle cx="384" cy="384" r="190"/>
+    <circle cx="384" cy="384" r="247"/>
+    <circle cx="384" cy="384" r="304"/>
+  </g>
+  <g fill="none" stroke="#060b0e" stroke-width="2.2" opacity=".4">
+    <circle cx="384" cy="384" r="136"/>
+    <circle cx="384" cy="384" r="193"/>
+    <circle cx="384" cy="384" r="250"/>
+    <circle cx="384" cy="384" r="307"/>
+  </g>
+  <g stroke="#293748" stroke-width="1.2" stroke-linecap="round" opacity=".20">
+    <path d="M525.00 384.00 L718.00 384.00"/>
+    <path d="M506.11 454.50 L673.25 551.00"/>
+    <path d="M454.50 506.11 L551.00 673.25"/>
+    <path d="M384.00 525.00 L384.00 718.00"/>
+    <path d="M313.50 506.11 L217.00 673.25"/>
+    <path d="M261.89 454.50 L94.75 551.00"/>
+    <path d="M243.00 384.00 L50.00 384.00"/>
+    <path d="M261.89 313.50 L94.75 217.00"/>
+    <path d="M313.50 261.89 L217.00 94.75"/>
+    <path d="M384.00 243.00 L384.00 50.00"/>
+    <path d="M454.50 261.89 L551.00 94.75"/>
+    <path d="M506.11 313.50 L673.25 217.00"/>
+  </g>
+  <!-- Small perimeter mounting slots never enter the playable brick field. -->
+  <g fill="#26343c" opacity=".8">
+    <rect x="732.03" y="476.93" width="11" height="3.6" rx="1.8" transform="rotate(105.00 737.53 478.73)"/>
+    <rect x="637.30" y="641.00" width="11" height="3.6" rx="1.8" transform="rotate(135.00 642.80 642.80)"/>
+    <rect x="473.23" y="735.73" width="11" height="3.6" rx="1.8" transform="rotate(165.00 478.73 737.53)"/>
+    <rect x="283.77" y="735.73" width="11" height="3.6" rx="1.8" transform="rotate(195.00 289.27 737.53)"/>
+    <rect x="119.70" y="641.00" width="11" height="3.6" rx="1.8" transform="rotate(225.00 125.20 642.80)"/>
+    <rect x="24.97" y="476.93" width="11" height="3.6" rx="1.8" transform="rotate(255.00 30.47 478.73)"/>
+    <rect x="24.97" y="287.47" width="11" height="3.6" rx="1.8" transform="rotate(285.00 30.47 289.27)"/>
+    <rect x="119.70" y="123.40" width="11" height="3.6" rx="1.8" transform="rotate(315.00 125.20 125.20)"/>
+    <rect x="283.77" y="28.67" width="11" height="3.6" rx="1.8" transform="rotate(345.00 289.27 30.47)"/>
+    <rect x="473.23" y="28.67" width="11" height="3.6" rx="1.8" transform="rotate(375.00 478.73 30.47)"/>
+    <rect x="637.30" y="123.40" width="11" height="3.6" rx="1.8" transform="rotate(405.00 642.80 125.20)"/>
+    <rect x="732.03" y="287.47" width="11" height="3.6" rx="1.8" transform="rotate(435.00 737.53 289.27)"/>
+  </g>
+</svg>
