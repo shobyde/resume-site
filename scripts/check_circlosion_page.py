@@ -46,6 +46,12 @@ with sync_playwright() as p:
         assert page.locator(".hero-instrument img").evaluate_all(
             "(imgs)=>imgs.every(i=>i.complete&&i.naturalWidth>0)"
         ), width
+        assert page.locator('.hero-instrument img, .cache-art img').evaluate_all("""imgs=>imgs.every(i=>{
+            const b=i.getBoundingClientRect(), parent=i.parentElement.getBoundingClientRect();
+            return Math.abs(b.width-b.height)<1 && b.top>=parent.top-1 &&
+              b.bottom<=parent.bottom+1 && b.left>=parent.left-1 && b.right<=parent.right+1;
+        })"""), f"Art overlaps nearby copy at {width}"
+        assert page.locator('.arena-preview img').evaluate("(i)=>i.complete&&i.naturalWidth>0")
         assert page.locator("h1").inner_text().replace("\n", " ").lower() == "break the orbit."
         assert page.locator("#development").inner_text().lower().find("in development") != -1
         assert "not all in the currently available Play beta yet" in page.locator("#development").inner_text()
