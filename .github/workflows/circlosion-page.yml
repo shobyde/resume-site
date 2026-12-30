@@ -25,7 +25,7 @@ jobs:
           python-version: '3.11'
       - run: npm ci
       - run: npm run build
-      - run: pip install playwright==1.56.1
+      - run: pip install playwright==1.56.0
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/check_circlosion_page.py
       - uses: actions/upload-artifact@v4
