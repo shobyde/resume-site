@@ -1,5 +1,5 @@
-# Canvas-Pulse Gives Agent-Built UIs a Feedback Loop
-Tag: ui-direction
+# This Week in Agents: Runtime Evidence
+Tag: news
 Subtitle: Canvas-Pulse turns browser checks into structured feedback an agent can use while it builds a UI.
 ---
 The useful part of [Canvas-Pulse](https://github.com/gurneev-singh/canvas-pulse-mcp) is not that it gives an agent another screenshot. It gives the agent a repeatable way to ask whether its last change survived contact with a browser.
