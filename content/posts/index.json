@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2027-01-01-canvas-pulse-gives-agent-built-uis-a-feedback-loop",
+    "date": "2027-01-01",
+    "title": "Canvas-Pulse Gives Agent-Built UIs a Feedback Loop",
+    "tag": "ui-direction",
+    "excerpt": "Canvas-Pulse turns browser checks into structured feedback an agent can use while it builds a UI.",
+    "words": 338,
+    "minutes": 2
+  },
+  {
     "slug": "2026-12-30-a-browser-preview-cannot-test-a-native-app",
     "date": "2026-12-30",
     "title": "A Browser Preview Cannot Test a Native App",

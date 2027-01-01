@@ -5,8 +5,16 @@
     <link>https://shobyde.com/</link>
     <description>Engineering notes on agent UIs, protocols, and the tools behind them.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:00:00 -0700</lastBuildDate>
     <atom:link href="https://shobyde.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Canvas-Pulse Gives Agent-Built UIs a Feedback Loop</title>
+      <link>https://shobyde.com/posts/2027-01-01-canvas-pulse-gives-agent-built-uis-a-feedback-loop/</link>
+      <guid isPermaLink="true">https://shobyde.com/posts/2027-01-01-canvas-pulse-gives-agent-built-uis-a-feedback-loop/</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 -0700</pubDate>
+      <category>ui-direction</category>
+      <description>Canvas-Pulse turns browser checks into structured feedback an agent can use while it builds a UI.</description>
+    </item>
     <item>
       <title>A Browser Preview Cannot Test a Native App</title>
       <link>https://shobyde.com/posts/2026-12-30-a-browser-preview-cannot-test-a-native-app/</link>
@@ -318,14 +326,6 @@
       <pubDate>Sat, 28 Nov 2026 08:00:00 -0700</pubDate>
       <category>ui-direction</category>
       <description>Nemilia ships as one HTML file: drag-and-drop agent pipelines, MCP tools, client-side RAG, and WebGPU-hosted local models, with no backend and no build step.</description>
-    </item>
-    <item>
-      <title>Trust in the Validation Harness, Not the Rewrite</title>
-      <link>https://shobyde.com/posts/2026-11-27-trust-in-the-validation-harness-not-the-rewrite/</link>
-      <guid isPermaLink="true">https://shobyde.com/posts/2026-11-27-trust-in-the-validation-harness-not-the-rewrite/</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 -0700</pubDate>
-      <category>tools</category>
-      <description>Anthropic moved its Messages API from Python to Rust, with Claude writing the first draft in about a week and agent teams validating it against live traffic.</description>
     </item>
   </channel>
 </rss>

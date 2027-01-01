@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://shobyde.com/</loc><lastmod>2026-12-30T08:00:00-07:00</lastmod></url>
-<url><loc>https://shobyde.com/archive/</loc><lastmod>2026-12-30T08:00:00-07:00</lastmod></url>
-<url><loc>https://shobyde.com/boaz/</loc><lastmod>2026-12-30T08:00:00-07:00</lastmod></url>
-<url><loc>https://shobyde.com/circlosion/</loc><lastmod>2026-12-30T08:00:00-07:00</lastmod></url>
-<url><loc>https://shobyde.com/circlosion/privacy/</loc><lastmod>2026-12-30T08:00:00-07:00</lastmod></url>
-<url><loc>https://shobyde.com/circlosion/terms/</loc><lastmod>2026-12-30T08:00:00-07:00</lastmod></url>
-<url><loc>https://shobyde.com/circlosion/support/</loc><lastmod>2026-12-30T08:00:00-07:00</lastmod></url>
+<url><loc>https://shobyde.com/</loc><lastmod>2027-01-01T08:00:00-07:00</lastmod></url>
+<url><loc>https://shobyde.com/archive/</loc><lastmod>2027-01-01T08:00:00-07:00</lastmod></url>
+<url><loc>https://shobyde.com/boaz/</loc><lastmod>2027-01-01T08:00:00-07:00</lastmod></url>
+<url><loc>https://shobyde.com/circlosion/</loc><lastmod>2027-01-01T08:00:00-07:00</lastmod></url>
+<url><loc>https://shobyde.com/circlosion/privacy/</loc><lastmod>2027-01-01T08:00:00-07:00</lastmod></url>
+<url><loc>https://shobyde.com/circlosion/terms/</loc><lastmod>2027-01-01T08:00:00-07:00</lastmod></url>
+<url><loc>https://shobyde.com/circlosion/support/</loc><lastmod>2027-01-01T08:00:00-07:00</lastmod></url>
+<url><loc>https://shobyde.com/posts/2027-01-01-canvas-pulse-gives-agent-built-uis-a-feedback-loop/</loc><lastmod>2027-01-01T08:00:00-07:00</lastmod></url>
 <url><loc>https://shobyde.com/posts/2026-12-30-a-browser-preview-cannot-test-a-native-app/</loc><lastmod>2026-12-30T08:00:00-07:00</lastmod></url>
 <url><loc>https://shobyde.com/posts/2026-12-29-an-agent-s-undo-button-needs-a-disk-receipt/</loc><lastmod>2026-12-29T08:00:00-07:00</lastmod></url>
 <url><loc>https://shobyde.com/posts/2026-12-28-sessions-connect-makes-approval-a-stream-event/</loc><lastmod>2026-12-28T08:00:00-07:00</lastmod></url>
