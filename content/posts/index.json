@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2027-01-02-mid-conversation-instructions-are-a-state-transition",
+    "date": "2027-01-02",
+    "title": "Mid-Conversation Instructions Are a State Transition",
+    "tag": "ui-direction",
+    "excerpt": "Google\u2019s Gemini API now lets an application change system instructions and tools without restarting the conversation.",
+    "words": 275,
+    "minutes": 1
+  },
+  {
     "slug": "2027-01-01-this-week-in-agents-runtime-evidence",
     "date": "2027-01-01",
     "title": "This Week in Agents: Runtime Evidence",
